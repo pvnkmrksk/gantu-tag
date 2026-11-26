@@ -16,7 +16,7 @@ PROJECTS = (
     ("hagalu/hagalu_v9_s6", 101.86, {"J1"}),
     ("hagalu-fold-square/hagalu_v9_fold_square", 105.23, {"J1"}),
     ("hagalu-fold-rect/hagalu_v9_fold_rect", 115.55, {"J1"}),
-    ("irulu-337/irulu_v9_337", 103.168695, {"J1"}),
+    ("irulu-337/irulu_v9_337", 103.095355, {"J1"}),
 )
 
 

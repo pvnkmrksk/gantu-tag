@@ -11,6 +11,7 @@ V9 = Path(__file__).resolve().parent
 NEGATIVE_CAP_RADIUS = 1.35
 CELL_ALIGNMENT = 0.15
 WASHER_HOLE_RADIUS = 0.90
+POSITIVE_MASK_WEB = 0.10
 FOLDS = (
     ("square", 95.05, 99.38, 105.23, 7.24, 2),
     ("rect", 100.11, 104.44, 115.55, 4.82, 1),
@@ -19,6 +20,13 @@ FOLDS = (
 
 def point(vector):
     return pcbnew.ToMM(vector.x), pcbnew.ToMM(vector.y)
+
+
+def front_mask_shape(pad, extra=0):
+    shape = pcbnew.SHAPE_POLY_SET()
+    expansion = pad.GetSolderMaskExpansion(pcbnew.F_Mask) + pcbnew.FromMM(extra)
+    pad.TransformShapeToPolygon(shape, pcbnew.F_Cu, expansion, 500, pcbnew.ERROR_OUTSIDE)
+    return shape
 
 
 def check_cell():
@@ -36,7 +44,8 @@ def check_cell():
     assert margin > 0
 
     antenna = board.FindFootprintByReference("AE1")
-    for pad, net in ((cell.FindPadByNumber("1"), "VCC"), (antenna.FindPadByNumber("1"), "/RF")):
+    positive = cell.FindPadByNumber("1")
+    for pad, net in ((positive, "VCC"), (antenna.FindPadByNumber("1"), "/RF")):
         assert pad.GetNetname() == net
         assert pad.IsOnLayer(pcbnew.F_Cu) and pad.IsOnLayer(pcbnew.F_Mask)
 
@@ -47,8 +56,19 @@ def check_cell():
     assert exposed_bottom == [("BT1", "2")], f"Unexpected bottom mask openings {exposed_bottom}"
     vias = [item for item in board.GetTracks() if isinstance(item, pcbnew.PCB_VIA)]
     assert all(via.IsTented(False) for via in vias), "Irulu has an exposed underside via"
+    keepout = front_mask_shape(positive, POSITIVE_MASK_WEB)
+    for footprint in board.GetFootprints():
+        for pad in footprint.Pads():
+            if not pad.IsOnLayer(pcbnew.F_Mask) or pad.m_Uuid == positive.m_Uuid:
+                continue
+            overlap = pcbnew.SHAPE_POLY_SET(keepout)
+            overlap.BooleanIntersection(front_mask_shape(pad))
+            assert overlap.Area() == 0, (
+                f"Insufficient mask web from BT1.1 to {footprint.GetReference()}.{pad.GetNumber()}"
+            )
     print(f"Irulu has one underside opening and {len(vias)} tented vias. "
-          f"The washer opening stays {margin:.2f} mm inside the negative cap at maximum placement error.")
+          f"The washer opening stays {margin:.2f} mm inside the negative cap at maximum placement error. "
+          f"The positive land has at least {POSITIVE_MASK_WEB:.2f} mm of solder-mask web.")
 
 
 def touches_band(low, high, start, end):
