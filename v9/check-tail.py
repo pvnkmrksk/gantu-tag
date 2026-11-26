@@ -13,8 +13,10 @@ import pcbnew
 
 
 PROJECTS = (
-    ("hagalu/hagalu_v9_s6", 103.53, {"J1", "TP1", "TP2"}),
-    ("irulu-337/irulu_v9_337", 103.295, {"J1", "JP1"}),
+    ("hagalu/hagalu_v9_s6", 101.86, {"J1"}),
+    ("hagalu-fold-square/hagalu_v9_fold_square", 105.23, {"J1"}),
+    ("hagalu-fold-rect/hagalu_v9_fold_rect", 115.55, {"J1"}),
+    ("irulu-337/irulu_v9_337", 103.168695, {"J1"}),
 )
 
 
@@ -25,6 +27,15 @@ def check_tail(source, cut_y, tail_references, kicad, work):
     removed = {fp.GetReference() for fp in footprints if fp.GetPosition().y >= cut}
     if removed != tail_references:
         sys.exit(f"{source.stem} cut at Y={cut_y} mm removes {sorted(removed)}")
+
+    ground_planes = [
+        zone for zone in board.Zones()
+        if zone.GetZoneName() == "Monopole ground return" and zone.GetNetname() == "GND"
+    ]
+    if len(ground_planes) != 1 or not ground_planes[0].IsFilled():
+        sys.exit(f"{source.stem} needs a filled monopole ground plane")
+    if ground_planes[0].GetBoundingBox().GetBottom() >= cut:
+        sys.exit(f"{source.stem} monopole ground plane extends into the cut")
 
     for footprint in footprints:
         if footprint.GetReference() in tail_references:

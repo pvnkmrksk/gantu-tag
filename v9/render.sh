@@ -24,5 +24,7 @@ render_pair() {
 }
 
 render_pair hagalu/hagalu_v9_s6.kicad_pcb hagalu-s6
+render_pair hagalu-fold-square/hagalu_v9_fold_square.kicad_pcb hagalu-fold-square
+render_pair hagalu-fold-rect/hagalu_v9_fold_rect.kicad_pcb hagalu-fold-rect
 render_pair irulu-337/irulu_v9_337.kicad_pcb irulu-337
 render_pair irulu-large-cell/irulu_v9_large_cell.kicad_pcb irulu-larger-cell

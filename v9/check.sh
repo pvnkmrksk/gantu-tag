@@ -30,6 +30,8 @@ check_project() {
 }
 
 check_project hagalu/hagalu_v9_s6
+check_project hagalu-fold-square/hagalu_v9_fold_square
+check_project hagalu-fold-rect/hagalu_v9_fold_rect
 check_project irulu-337/irulu_v9_337
 check_project irulu-large-cell/irulu_v9_large_cell
 

@@ -436,289 +436,288 @@
 				)
 			)
 		)
-		(symbol
-		  "Device:Crystal_GND24"
-		  (pin_names
-		    (offset 1.016)
-		    (hide yes)
-		  )
-		  (exclude_from_sim no)
-		  (in_bom yes)
-		  (on_board yes)
-		  (in_pos_files yes)
-		  (duplicate_pin_numbers_are_jumpers no)
-		  (property "Reference" "Y"
-		    (at 3.175 5.08 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		      (justify left)
-		    )
-		  )
-		  (property "Value" "Crystal_GND24"
-		    (at 3.175 3.175 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		      (justify left)
-		    )
-		  )
-		  (property "Footprint" ""
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Datasheet" ""
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "Description" "Four pin crystal, GND on pins 2 and 4"
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
-		    (at 0 -12.7 0)
-		    (show_name yes)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
-		    (at 0 -15.24 0)
-		    (show_name yes)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "ki_keywords" "quartz ceramic resonator oscillator"
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (property "ki_fp_filters" "Crystal*"
-		    (at 0 0 0)
-		    (show_name no)
-		    (do_not_autoplace no)
-		    (hide yes)
-		    (effects
-		      (font
-		        (size 1.27 1.27)
-		      )
-		    )
-		  )
-		  (symbol "Crystal_GND24_0_1"
-		    (polyline
-		      (pts
-		        (xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
-		      )
-		      (stroke
-		        (width 0)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy -2.54 0) (xy -2.032 0)
-		      )
-		      (stroke
-		        (width 0)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
-		      )
-		      (stroke
-		        (width 0)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy -2.032 -1.27) (xy -2.032 1.27)
-		      )
-		      (stroke
-		        (width 0.508)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (rectangle
-		      (start -1.143 2.54)
-		      (end 1.143 -2.54)
-		      (stroke
-		        (width 0.3048)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy 0 -3.81) (xy 0 -3.556)
-		      )
-		      (stroke
-		        (width 0)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy 2.032 0) (xy 2.54 0)
-		      )
-		      (stroke
-		        (width 0)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		    (polyline
-		      (pts
-		        (xy 2.032 -1.27) (xy 2.032 1.27)
-		      )
-		      (stroke
-		        (width 0.508)
-		        (type default)
-		      )
-		      (fill
-		        (type none)
-		      )
-		    )
-		  )
-		  (symbol "Crystal_GND24_1_1"
-		    (pin passive line
-		      (at -3.81 0 0)
-		      (length 1.27)
-		      (name "1"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "1"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		    (pin passive line
-		      (at 0 -5.08 90)
-		      (length 1.27)
-		      (name "G"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "2"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		    (pin passive line
-		      (at 3.81 0 180)
-		      (length 1.27)
-		      (name "3"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "3"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		    (pin passive line
-		      (at 0 -5.08 90)
-		      (length 1.27)
-		      (hide yes)
-		      (name "G"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		      (number "4"
-		        (effects
-		          (font
-		            (size 1.27 1.27)
-		          )
-		        )
-		      )
-		    )
-		  )
-		  (embedded_fonts no)
+		(symbol "Device:Crystal_GND24"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at 3.175 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "Crystal_GND24"
+				(at 3.175 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Four pin crystal, GND on pins 2 and 4"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S3.3" "The rectangle is not a symbol body but a graphical element"
+				(at 0 -12.7 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property private "KLC_S4.1" "Some pins are on 50mil grid to make the symbol small"
+				(at 0 -15.24 0)
+				(show_name yes)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quartz ceramic resonator oscillator"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Crystal*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_0_1"
+				(polyline
+					(pts
+						(xy -2.54 2.286) (xy -2.54 3.556) (xy 2.54 3.556) (xy 2.54 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.032 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.286) (xy -2.54 -3.556) (xy 2.54 -3.556) (xy 2.54 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -1.27) (xy -2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.143 2.54)
+					(end 1.143 -2.54)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.81) (xy 0 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 -1.27) (xy 2.032 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Crystal_GND24_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 1.27)
+					(hide yes)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
 		)
 		(symbol "Device:D_Photo"
 			(pin_numbers hide)
@@ -2179,6 +2178,10 @@
 		(at 133.35 109.22)
 		(uuid "c66d602f-2a77-48ed-a744-a6ed7c2d12fc")
 	)
+	(no_connect
+		(at 133.35 106.68)
+		(uuid "0a5c4dd6-b0df-449d-a0f1-d783fc5122cd")
+	)
 	(wire
 		(pts
 			(xy 133.35 91.44) (xy 130.81 91.44)
@@ -2631,16 +2634,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 81.28) (xy 248.92 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af506234-0166-4204-a7d7-b16f6c907c6b")
-	)
-	(wire
-		(pts
 			(xy 71.12 205.74) (xy 66.04 205.74)
 		)
 		(stroke
@@ -2719,60 +2712,6 @@
 		)
 		(uuid "8cae4797-6499-4edd-81ac-fe5a05237b11")
 	)
-	(wire
-		(pts
-			(xy 266.7 195.58) (xy 266.7 198.12)
-		)
-		(uuid "404bf87f-a24c-4cd0-b6a3-ef9479189efe")
-	)
-	(wire
-		(pts
-			(xy 289.56 195.58) (xy 289.56 198.12)
-		)
-		(uuid "c66f3982-7709-4703-bb33-d4c16d222610")
-	)
-	(wire
-		(pts
-			(xy 266.7 152.4) (xy 266.7 154.94)
-		)
-		(uuid "a3ec7731-cdb8-4617-89d9-4b68b8ef4865")
-	)
-	(wire
-		(pts
-			(xy 285.75 151.13) (xy 285.75 153.67)
-		)
-		(uuid "9c3e2acb-5519-4e8e-9ab9-5fc69b007c00")
-	)
-	(wire
-		(pts
-			(xy 266.7 144.78) (xy 266.7 142.24)
-		)
-		(uuid "034a4bc0-9fbb-4600-b67a-deac0ac13338")
-	)
-	(wire
-		(pts
-			(xy 285.75 143.51) (xy 285.75 140.97)
-		)
-		(uuid "d3ef4a8e-7ed2-41e8-bb8e-2cc8f85d3626")
-	)
-	(wire
-		(pts
-			(xy 302.26 134.62) (xy 299.72 134.62)
-		)
-		(uuid "7ac76a4f-512a-41d7-ab71-617862e58858")
-	)
-	(wire
-		(pts
-			(xy 309.88 134.62) (xy 312.42 134.62)
-		)
-		(uuid "b0199ed9-c671-4e02-837b-ecb9717983e7")
-	)
-	(wire
-		(pts
-			(xy 133.35 106.68) (xy 130.81 106.68)
-		)
-		(uuid "c2fb7532-5026-475c-81ca-e4c4d9569a3b")
-	)
 	(text "Hagalu v9 S6 draft: six photodiodes, 100 uF reservoir, S6 start circuit."
 		(at 25.4 234.95 0)
 		(effects
@@ -2823,16 +2762,6 @@
 		)
 		(uuid "41bf88c9-6eff-480f-b01d-eefdac84ec66")
 	)
-	(text "- Light sensor: fit PD7, R3 and R4 together for ADC tests at VCC <= 3.0 V."
-		(at 25.4 248.92 0)
-		(effects
-			(font
-				(size 1.524 1.524)
-			)
-			(justify left bottom)
-		)
-		(uuid "52b803fb-1d10-4d2b-ac08-290ee43bbb9f")
-	)
 	(text "- Program at 3.3 V through J1 (GND, RXD, TXD, +) on the tail, then cut the tail off."
 		(at 25.4 251.714 0)
 		(effects
@@ -2842,26 +2771,6 @@
 			(justify left bottom)
 		)
 		(uuid "9f455a26-93c9-4966-b976-bd542a1c073f")
-	)
-	(text "Photodiode light sensor (DNP until bench validation)"
-		(at 251.46 121.92 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c1ec4670-4d83-4bf2-adba-37b3402a9b4c")
-	)
-	(text "Scope pads on removable programming tail"
-		(at 251.46 185.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5cca81d0-9b9a-4841-a63e-19c5fbbcdcd7")
 	)
 	(label "EN"
 		(at 130.81 91.44 180)
@@ -3148,99 +3057,6 @@
 			(justify right bottom)
 		)
 		(uuid "9d5d0399-ac90-4784-9cf9-b016eec85b83")
-	)
-	(label "EN"
-		(at 289.56 198.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "19b0b115-e186-4a6a-be75-720b5205acc9")
-	)
-	(label "LIGHT_SENSOR"
-		(at 266.7 142.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a560e010-3b51-4370-af29-2a525329d918")
-	)
-	(label "LIGHT_SENSOR"
-		(at 285.75 140.97 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "142de8b5-808b-46b3-ba61-74c3a5a2d022")
-	)
-	(label "LIGHT_SENSOR"
-		(at 299.72 134.62 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "619ab731-f85e-4b92-bcb3-7956cc55d0f0")
-	)
-	(label "LIGHT_ADC"
-		(at 312.42 134.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "59b53b09-3b14-466e-ac0b-8d33ffe6988c")
-	)
-	(label "LIGHT_ADC"
-		(at 130.81 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "9d817f09-7b3f-4314-b530-329a54be11f7")
-	)
-	(global_label "VCC"
-		(shape input)
-		(at 266.7 198.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8beb7949-c7ae-4fd9-9ee7-05a3668b4a1c")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 266.7 154.94 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "94bc22d8-8dc4-4def-b8fe-b16814dde99c")
-	)
-	(global_label "GND"
-		(shape input)
-		(at 285.75 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0fddb489-4b2d-4c32-8b49-cda5386c8943")
 	)
 	(symbol
 		(lib_id "insect_tag:IN100_QFN18")
@@ -5281,120 +5097,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:Antenna")
-		(at 248.92 76.2 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "76cb5b3b-3711-4091-89c2-83f800592862")
-		(property "Reference" "AE2"
-			(at 252.73 74.93 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Counterpoise (optional)"
-			(at 252.73 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "insect_tag:WirePadB_Edge_1p2x1p0mm"
-			(at 248.92 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 248.92 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Note" "Optional ~31 mm GND wire leaving opposite AE1: dipole"
-			(at 248.92 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid 6d7023be-96d1-4595-b93d-363ef544af75)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "AE2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 248.92 83.82 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "590fa3b7-0fc3-44b9-b959-94eb5e7c5119")
-		(property "Reference" "#PWR17"
-			(at 248.92 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Value" "GND"
-			(at 248.92 87.63 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 248.92 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid 06994eef-9838-457a-9301-a7fe0e2ef5a7)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "#PWR17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 76.2 203.2 0)
 		(mirror x)
@@ -5773,338 +5475,6 @@
 			(project "hagalu_v9_s6"
 				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
 					(reference "#PWR21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 266.7 195.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5931a68d-0c3e-4041-8e24-1a6d88e83900")
-		(property "Reference" "TP1"
-			(at 266.7 188.722 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VCC"
-			(at 266.7 190.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 266.7 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.7 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 266.7 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 289.56 195.58 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "042cface-bb96-420d-b6eb-3818e1b79ea3")
-		(property "Reference" "TP2"
-			(at 289.56 188.722 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CHIP_EN"
-			(at 289.56 190.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 289.56 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 289.56 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 289.56 195.58 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D_Photo")
-		(at 266.7 147.32 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "ccc5f6a5-4970-40e9-b61d-3904aa0cdb16")
-		(property "Reference" "PD7"
-			(at 264.922 146.812 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TEMD7000X01"
-			(at 269.494 148.336 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "insect_tag:PD_0805_TEMD7000"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_1804162250_Vishay-Intertech-TEMD7000X01_C145328.pdf"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "-40℃~+100℃ 1nA 215mW 350nm~1120nm 60V 900nm ±60°"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C145328"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TEMD7000X01"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay"
-			(at 266.7 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "PD7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 285.75 147.32 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "ecfc573f-a8d6-49e3-825d-519694b6d024")
-		(property "Reference" "R3"
-			(at 287.782 147.32 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 285.75 147.32 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "insect_tag:R_0402_1005Metric"
-			(at 285.75 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 285.75 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 285.75 147.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 306.07 134.62 90)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp yes)
-		(uuid "1f93d58e-a218-46b8-8c32-1898edfd571d")
-		(property "Reference" "R4"
-			(at 306.07 132.588 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 306.07 134.62 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "insect_tag:R_0402_1005Metric"
-			(at 306.07 134.62 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 306.07 134.62 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 306.07 134.62 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_v9_s6"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "R4")
 					(unit 1)
 				)
 			)

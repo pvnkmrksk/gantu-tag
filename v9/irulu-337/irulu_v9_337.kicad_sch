@@ -2212,16 +2212,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 149.86) (xy 125.73 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97b2faa2-2216-48cd-a476-42296edf58a5")
-	)
-	(wire
-		(pts
 			(xy 190.5 71.12) (xy 190.5 73.66)
 		)
 		(stroke
@@ -2229,16 +2219,6 @@
 			(type default)
 		)
 		(uuid "7afcb5b9-53c9-422b-9eca-2bf17bcda5d8")
-	)
-	(wire
-		(pts
-			(xy 210.82 71.12) (xy 210.82 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62771d68-61cc-4e2b-a4dd-10cef3ae0469")
 	)
 	(wire
 		(pts
@@ -2340,18 +2320,6 @@
 		)
 		(uuid "fdf0542d-c387-484c-9679-4624afcf5bc3")
 	)
-	(wire
-		(pts
-			(xy 111.76 149.86) (xy 110.49 149.86)
-		)
-		(uuid "2c7f4bbe-c4fe-414e-b6ba-40b25921195d")
-	)
-	(wire
-		(pts
-			(xy 121.92 149.86) (xy 125.73 149.86)
-		)
-		(uuid "e7ffecbf-5929-4548-8f0e-186229a02c60")
-	)
 	(text "Irulu v9 337 draft: compact cell body; enable parts to be chosen after bench tests."
 		(at 25.4 167.64 0)
 		(effects
@@ -2382,7 +2350,7 @@
 		)
 		(uuid "a69b5d83-ac6b-42bc-be64-f1da05e43877")
 	)
-	(text "- CHIP_EN: R1 to VCC, C2 to GND. V1 1M/100nF (tau 0.1 s, slow start), V2 100k/10nF + JP1 OFF on the tail."
+	(text "- CHIP_EN: R1 1 MΩ to VCC, C2 100 nF to GND."
 		(at 25.4 176.022 0)
 		(effects
 			(font
@@ -2402,7 +2370,7 @@
 		)
 		(uuid "69187bd1-a61d-4e8a-a499-0cfbf4cc0ade")
 	)
-	(text "- AE1: wire from RF_TX. AE2: optional grounded wire for a dipole."
+	(text "- AE1: single wire monopole from the component-side antenna land. The body ground plane is its RF return."
 		(at 25.4 181.61 0)
 		(effects
 			(font
@@ -2412,7 +2380,7 @@
 		)
 		(uuid "13f82b89-7567-468e-8fc4-8d4a6abba81b")
 	)
-	(text "- BT1: 337 (SR416) only. Qualify the 4.8 mm cell contacts and insulation."
+	(text "- BT1: 337 (SR416) only. Centered underside negative bond. Top positive lead wraps to the can."
 		(at 25.4 184.404 0)
 		(effects
 			(font
@@ -2541,17 +2509,6 @@
 			(justify left bottom)
 		)
 		(uuid "93757a22-15a8-40f3-b1ab-2c2b50079e3a")
-	)
-	(label "EN"
-		(at 110.49 149.86 180)
-		(fields_autoplaced)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "66aa40b3-deab-4759-ac63-5451280220b2")
 	)
 	(label "RF"
 		(at 190.5 73.66 270)
@@ -3630,123 +3587,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 116.84 149.86 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "aea9bcbc-11c1-433b-a719-0b382819871b")
-		(property "Reference" "JP1"
-			(at 120.65 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "OFF"
-			(at 120.65 151.13 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "insect_tag:SolderJumper_OFF_Tail"
-			(at 116.84 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 116.84 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Note" "Bridge after programming, before fitting the cell (V2; optional on V1); cutting the tail starts the tag. Bridged: 1.55 uA through R1 on V1, 15.5 uA on V2 (100k)"
-			(at 116.84 149.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid fc5a69b8-2e92-4c19-8eb9-7c7791642153)
-		)
-		(pin "2"
-			(uuid 7c9317af-2a66-4585-92da-f07de46355fc)
-		)
-		(instances
-			(project "irulu_v9_337"
-				(path "/523e3932-933e-41bb-96cf-c01f2161134d"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 125.73 152.4 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "6d71ab1d-57e2-4dc0-865b-8228ce25bce3")
-		(property "Reference" "#PWR11"
-			(at 125.73 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Value" "GND"
-			(at 125.73 156.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 125.73 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 125.73 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid be5f7762-a8c7-4fe6-aafe-c7ea56779fdc)
-		)
-		(instances
-			(project "irulu_v9_337"
-				(path "/523e3932-933e-41bb-96cf-c01f2161134d"
-					(reference "#PWR11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:Antenna")
 		(at 190.5 66.04 0)
 		(unit 1)
@@ -3803,120 +3643,6 @@
 			(project "irulu_v9_337"
 				(path "/523e3932-933e-41bb-96cf-c01f2161134d"
 					(reference "AE1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Antenna")
-		(at 210.82 66.04 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "e62e7f8c-2202-4620-b727-57cfaccc9a3c")
-		(property "Reference" "AE2"
-			(at 214.63 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Counterpoise (optional)"
-			(at 214.63 67.31 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "insect_tag:WirePad_Edge_0p5x0p9mm"
-			(at 210.82 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 210.82 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Note" "Optional ~31 mm GND wire leaving opposite AE1: dipole"
-			(at 210.82 66.04 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid c7a4d3be-4069-41cb-90d1-000da1c4f746)
-		)
-		(instances
-			(project "irulu_v9_337"
-				(path "/523e3932-933e-41bb-96cf-c01f2161134d"
-					(reference "AE2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 210.82 73.66 0)
-		(unit 1)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "daf82445-88cd-4a18-90b0-2e3b4eb2da67")
-		(property "Reference" "#PWR12"
-			(at 210.82 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 77.47 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Datasheet" "~"
-			(at 210.82 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(pin "1"
-			(uuid 2edbb06b-31cc-46d9-a2b4-19daacd7e1f2)
-		)
-		(instances
-			(project "irulu_v9_337"
-				(path "/523e3932-933e-41bb-96cf-c01f2161134d"
-					(reference "#PWR12")
 					(unit 1)
 				)
 			)
