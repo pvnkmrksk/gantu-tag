@@ -4,6 +4,20 @@ What each programmed tag carries, so a burned tag can be traced back to its conf
 files hold secrets: they stay in the private key folder (`$GANTU_KEYS`; keep a backup) and never go into this repo.
 The hash identifies the exact file.
 
+## Irulu-001 (Find My baseline)
+
+| | |
+|---|---|
+| Board | Irulu v8.3, V1/V2 marking unrecorded |
+| Network | Apple Find My, OpenHaystack static key, temperature in the status byte (signed × 0.5 °C) |
+| Prepared config | `irulu_001.findmy-temp.cfg`, 3 s, 0 dBm, XO capacitor code 12 |
+| Prepared config SHA-256 | `9aefcfd7aa8c5782f58969e3d9c23ba3319c02268fff2f224cc30514efaaccc4` |
+| OTP record | Operator confirmed the burn. NanoBeacon saved the programmer output on 28 Nov 2026 at 19:53:55 CET. The export matches the prepared settings and payload and adds an unused key slot. Chip readback is unverified. |
+| Programmer output SHA-256 | `6b79c25962c2e0a9eed848f4ddc1a4d8f42d226624c9a90e8cc6607fc33ee6df` |
+| Bench capture | 28 Nov 2026, 19:51–19:55 CET. The Pi captured 30 adverts with the expected 31-byte layout and fixed key bytes. Three Find My observations matched nearby BLE status bytes (`0x26`, `0x27`, `0x2A`). Both upper bits were clear in those matches. One earlier observation preceded the Pi capture. |
+| Reception after export | The Pi heard the same identity after the programmer export, again at 20:05:52 CET after a gap, and on 29 Nov at 02:04 CET. |
+| Archive | Gantumoote Flash history on the Pi. The OTP record, exact config, packet and raw dumps, and SHA-256 manifest are immutable. |
+
 ## Hagalu-006 (Find My, S6 comparison pilot)
 
 | | |

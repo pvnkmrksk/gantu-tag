@@ -223,3 +223,33 @@ From the Gantumoote checkout on the Pi, use the [day analysis command](https://g
 1. Read the variant printed under the board. In Gantumoote’s Flash history, select the next unburned tag and download its own config and key.
 2. Follow [the programmer steps](programming.md#steps). After a successful OTP write, save the tool’s emitted `nano_beacon_config.cfg` and the matching packet and raw dumps before running the tool again. On the Mac they appear in `~/Library/Logs/nanobeacon/`.
 3. Archive the exact tool output on the Pi using [Gantumoote’s flash command and sealing steps](https://github.com/pvnkmrksk/gantumoote#flash-history-and-pi-ble). Check the displayed record, compare its SHA-256 to the local file and confirm a local BLE reception after power-cycling. Record the board, network and hash in [the tag register](tags.md).
+
+Keep the packet and raw dumps beside `programmed.cfg` in the immutable archive. After the flash command has
+saved the config, run this from the Gantumoote checkout on the Pi. Set `tag` to the serial from the burn record
+and `dumps` to the private directory where you copied the two files from the Mac.
+
+```sh
+tag=Irulu-NNN
+dumps=/path/to/private/programmer-output
+archive="dashboard/data/secrets/flash-artifacts/$tag"
+dashboard/.venv/bin/python - "$archive" "$dumps" <<'PY'
+import hashlib
+import sys
+from pathlib import Path
+from dashboard.flash import write_once
+
+archive, dumps = map(Path, sys.argv[1:])
+names = ("nano_beacon_packet.txt", "nano_beacon_raw.txt", "programmed.cfg")
+config = (archive / "programmed.cfg").read_bytes()
+files = {name: (dumps / name).read_bytes() for name in names[:2]}
+for name, contents in files.items():
+    write_once(archive / name, contents)
+files["programmed.cfg"] = config
+manifest = "".join(f"{hashlib.sha256(files[name]).hexdigest()}  {name}\n" for name in names)
+write_once(archive / "SHA256SUMS", manifest.encode())
+PY
+sudo chattr +i "dashboard/data/flash-history/$tag.json" "$archive/programmed.cfg" \
+  "$archive/nano_beacon_packet.txt" "$archive/nano_beacon_raw.txt" "$archive/SHA256SUMS"
+(cd "$archive" && sha256sum -c SHA256SUMS)
+lsattr "dashboard/data/flash-history/$tag.json" "$archive/"*
+```
