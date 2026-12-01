@@ -40,6 +40,8 @@ The new contact marks have 0.15 mm strokes. Several glyphs are shorter than JLC'
 
 ## Plan the JLCPCB panels
 
+For 100 tags of each flex form, use the [JLC stock and supervisor check](../docs/flex-stock.md). Run `python3 v9/check-stock.py` for the baseline BOM or add `--test-caps 5` for five marked C5 trial placements per Hagalu form.
+
 Use the proven order of five customer panels with 20 tags each. Each material gets its own 5-column × 4-row panel and 5 mm handling rails.
 
 | Board | 20-up panel | Production references |

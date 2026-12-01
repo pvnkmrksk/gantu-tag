@@ -2,7 +2,20 @@
 set -eu
 
 here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-output=${1:-"$here/renders"}
+forms=v9
+if [ "${1:-}" = --flex100 ]; then
+    forms=flex100
+    here="$here/../flex100"
+    shift
+fi
+if [ "$#" -gt 1 ]; then
+    echo "Usage: $0 [--flex100] [output-directory]" >&2
+    exit 2
+fi
+case "$forms" in
+    flex100) output=${1:-"$here/review"} ;;
+    v9) output=${1:-"$here/renders"} ;;
+esac
 kicad=${KICAD_CLI:-kicad-cli}
 if [ "$kicad" = kicad-cli ] && ! command -v "$kicad" >/dev/null 2>&1; then
     kicad=/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli
@@ -22,6 +35,13 @@ render_pair() {
     done
     magick "$scratch/top.png" "$scratch/bottom.png" +append "$output/$name.png"
 }
+
+if [ "$forms" = flex100 ]; then
+    render_pair hagalu-fold/hagalu_fold.kicad_pcb hagalu-fold
+    render_pair hagalu-straight/hagalu_straight.kicad_pcb hagalu-straight
+    render_pair irulu/irulu_337_flex.kicad_pcb irulu-337
+    exit 0
+fi
 
 render_pair hagalu/hagalu_v9_s6.kicad_pcb hagalu-s6
 render_pair hagalu-fold-square/hagalu_v9_fold_square.kicad_pcb hagalu-fold-square

@@ -1,0 +1,55 @@
+Unit,Design,Row,Centre X,Centre Y (up),Optional parts fitted,Description
+HS01,HS,1,8.28,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS02,HS,1,19.83,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS03,HS,1,31.39,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS04,HS,1,42.94,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS05,HS,1,54.50,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS06,HS,1,66.06,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS07,HS,1,77.61,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS08,HS,1,89.17,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HS09,HS,1,100.72,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
+HF01,HF,2,8.28,145.40,-,Hagalu S6 circuit in the fold layout
+HF02,HF,2,19.83,145.40,-,Hagalu S6 circuit in the fold layout
+HF03,HF,2,31.39,145.40,-,Hagalu S6 circuit in the fold layout
+HF04,HF,2,42.94,145.40,-,Hagalu S6 circuit in the fold layout
+HF05,HF,2,54.50,145.40,-,Hagalu S6 circuit in the fold layout
+HF06,HF,2,66.06,145.40,-,Hagalu S6 circuit in the fold layout
+HF07,HF,2,77.61,145.40,-,Hagalu S6 circuit in the fold layout
+HF08,HF,2,89.17,145.40,-,Hagalu S6 circuit in the fold layout
+HF09,HF,2,100.72,145.40,-,Hagalu S6 circuit in the fold layout
+IR01,IR,3,8.28,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR02,IR,3,19.83,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR03,IR,3,31.39,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR04,IR,3,42.94,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR05,IR,3,54.50,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR06,IR,3,66.06,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR07,IR,3,77.61,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR08,IR,3,89.17,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR09,IR,3,100.72,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR10,IR,4,8.28,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR11,IR,4,19.83,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR12,IR,4,31.39,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR13,IR,4,42.94,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR14,IR,4,54.50,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR15,IR,4,66.06,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR16,IR,4,77.61,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR17,IR,4,89.17,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR18,IR,4,100.72,83.51,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR19,IR,5,8.28,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR20,IR,5,19.83,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR21,IR,5,31.39,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR22,IR,5,42.94,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR23,IR,5,54.50,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR24,IR,5,66.06,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR25,IR,5,77.61,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR26,IR,5,89.17,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IR27,IR,5,100.72,53.02,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
+IM01,IM,6,8.28,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM02,IM,6,19.83,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM03,IM,6,31.39,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM04,IM,6,42.94,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM05,IM,6,54.50,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM06,IM,6,66.06,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM07,IM,6,77.61,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM08,IM,6,89.17,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"
+IM09,IM,6,100.72,22.53,-,"Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2"

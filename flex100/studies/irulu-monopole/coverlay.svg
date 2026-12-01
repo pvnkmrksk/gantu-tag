@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg aria-labelledby="title desc" font-family="sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 164" role="img">
+  <title id="title">Minimum coverlay opening to a foreign-net trace</title>
+  <desc id="desc">For each board, the dot marks the drawn opening. The diamond marks expansion to at least 0.10 mm. The dashed line shows the 0.15 mm JLC spacing. Counts show apertures below that spacing.</desc>
+  <metadata>{"irulu": "6bd570d4d08be74b417589c9752bf06bd1a8529765fcc8647b12a1261f76f016"}</metadata>
+  <rect x="0" y="0" width="750" height="164" fill="white" />
+  <text x="16" y="27" font-size="19" fill="#172e36" font-weight="bold">Minimum distance to a foreign-net trace (mm)</text>
+  <circle cx="22" cy="52" r="5" fill="#156a72" />
+  <text x="35" y="57" font-size="14" fill="#172e36">Drawn opening</text>
+  <polygon points="174,45 181,52 174,59 167,52" fill="#a75324" />
+  <text x="187" y="57" font-size="14" fill="#172e36">Opening expanded to at least 0.10 mm per edge</text>
+  <line x1="153" x2="153" y1="85" y2="126" stroke="#d8e0e1" stroke-dasharray="none" />
+  <text x="153" y="146" font-size="14" fill="#172e36" text-anchor="middle">0.00</text>
+  <line x1="272.0" x2="272.0" y1="85" y2="126" stroke="#d8e0e1" stroke-dasharray="none" />
+  <text x="272.0" y="146" font-size="14" fill="#172e36" text-anchor="middle">0.05</text>
+  <line x1="391.0" x2="391.0" y1="85" y2="126" stroke="#d8e0e1" stroke-dasharray="none" />
+  <text x="391.0" y="146" font-size="14" fill="#172e36" text-anchor="middle">0.10</text>
+  <line x1="510.0" x2="510.0" y1="85" y2="126" stroke="#536c74" stroke-dasharray="4 3" />
+  <text x="510.0" y="146" font-size="14" fill="#172e36" text-anchor="middle">0.15</text>
+  <text x="545" y="82" font-size="13" fill="#172e36" font-weight="bold">Below 0.15 mm</text>
+  <text x="16" y="112" font-size="14" fill="#172e36">Irulu</text>
+  <line x1="410.04" x2="172.04" y1="107" y2="107" stroke="#788e94" stroke-width="2" />
+  <circle cx="410.04" cy="107" r="5" fill="#156a72" />
+  <polygon points="172.04,100 179.04,107 172.04,114 165.04,107" fill="#a75324" />
+  <text x="545" y="112" font-size="14" fill="#172e36">3/53 drawn · 19/53 expanded</text>
+</svg>

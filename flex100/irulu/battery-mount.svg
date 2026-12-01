@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 634" width="1160" height="634" role="img" aria-labelledby="title desc"><metadata id="source-board">6c5208cfc3a103ddc284710494a3f3a3340ac191d3e84540933a34df47ba8910</metadata><title id="title">Irulu 337 battery mount</title><desc id="desc">Scaled views show the single antenna wire on AE1, the bare AE2 ground pad and the insulated positive lead, and the rear ground contact masked by the insulating washer. The schematic section shows the cell polarity and the two adhesive bonds.</desc><style>text{font-family:Helvetica,Arial,sans-serif;fill:#19302d}.head{font-size:30px;font-weight:700}.label{font-size:20px;font-weight:700}.small{font-size:15px}.tiny{font-size:13px}.blue{fill:#125c87}.red{fill:#993c26}.muted{fill:#526966}.guide{fill:none;stroke:#607672;stroke-width:1.3}</style><rect width="1160" height="634" fill="#fcfcf9"/>
+<text x="28" y="48" class="head" text-anchor="start">Irulu 337 battery mount</text>
+<text x="28" y="75" class="small muted" text-anchor="start">Renata SR416SW  •  7.26 × 8.59 mm flex body  •  1.80 mm breakaway neck</text>
+<polyline points="24,92 1136,92" fill="none" stroke="#c9d1ca" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="383,111 383,446" fill="none" stroke="#d6dcd6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="761,111 761,446" fill="none" stroke="#d6dcd6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="129" class="label" text-anchor="start">Component side</text>
+<text x="403" y="129" class="label" text-anchor="start">Cell side, before bonding</text>
+<text x="782" y="129" class="label" text-anchor="start">Assembled section · schematic</text>
+<!-- CAD plan views -->
+<g>
+  <polygon points="168.23,169.28 172.12,169.46 176.00,169.80 179.32,170.23 183.16,170.89 186.97,171.71 190.74,172.69 194.47,173.83 198.14,175.13 201.75,176.59 205.30,178.20 208.78,179.97 211.70,181.59 215.02,183.63 218.25,185.80 221.39,188.12 224.43,190.56 226.94,192.76 229.38,195.05 232.11,197.83 234.72,200.72 237.20,203.73 239.55,206.84 241.76,210.05 243.55,212.87 245.50,216.24 247.31,219.70 248.96,223.22 250.26,226.30 251.63,229.95 252.68,233.12 253.75,236.87 254.67,240.66 255.41,244.49 256.00,248.34 256.37,251.66 256.64,255.55 256.75,259.44 256.71,262.78 256.50,266.68 256.13,270.56 255.60,274.42 254.90,278.25 254.16,281.51 253.16,285.28 251.99,288.99 250.67,292.66 249.19,296.27 247.80,299.30 246.03,302.78 244.12,306.18 242.37,309.02 240.20,312.25 237.88,315.39 235.80,318.00 233.24,320.94 230.56,323.78 227.76,326.49 227.48,328.25 228.25,330.50 229.52,332.75 230.50,339.25 230.50,342.25 230.50,345.50 229.76,349.00 228.53,351.50 224.00,367.00 223.50,370.00 220.15,373.00 215.66,375.25 210.28,377.37 203.68,379.12 197.25,379.88 191.75,380.13 188.50,380.13 188.50,384.00 143.50,384.00 143.50,380.13 140.25,380.13 134.75,379.88 128.32,379.12 121.72,377.37 116.34,375.25 111.85,373.00 108.50,370.00 108.00,367.00 103.47,351.50 102.24,349.00 101.50,345.50 101.50,342.25 101.50,339.25 102.48,332.75 103.75,330.50 104.52,328.25 103.83,326.11 100.27,322.58 96.92,318.85 93.78,314.95 90.54,310.42 87.88,306.18 85.45,301.79 83.26,297.28 81.33,292.66 79.66,287.94 78.25,283.13 76.99,277.70 76.15,272.76 75.58,267.79 75.29,262.78 75.28,257.77 75.54,252.77 76.08,247.79 76.99,242.30 78.11,237.41 79.49,232.59 81.13,227.86 83.04,223.22 85.19,218.70 86.77,215.75 88.74,212.39 90.85,209.12 93.11,205.94 95.50,202.86 98.02,199.89 100.66,197.02 103.42,194.27 105.89,192.02 108.86,189.50 111.94,187.11 115.12,184.85 118.39,182.74 121.75,180.77 124.70,179.19 128.21,177.49 131.79,175.95 134.90,174.74 138.59,173.49 142.33,172.39 146.12,171.46 149.39,170.78 153.24,170.15 157.10,169.69 160.99,169.39 164.33,169.27" fill="#edcf8b" stroke="#705c36" stroke-width="2" />
+  <polygon points="563.77,169.28 559.88,169.46 556.00,169.80 552.68,170.23 548.84,170.89 545.03,171.71 541.26,172.69 537.53,173.83 533.86,175.13 530.25,176.59 526.70,178.20 523.22,179.97 520.30,181.59 516.98,183.63 513.75,185.80 510.61,188.12 507.57,190.56 505.06,192.76 502.62,195.05 499.89,197.83 497.28,200.72 494.80,203.73 492.45,206.84 490.24,210.05 488.45,212.87 486.50,216.24 484.69,219.70 483.04,223.22 481.74,226.30 480.37,229.95 479.32,233.12 478.25,236.87 477.33,240.66 476.59,244.49 476.00,248.34 475.63,251.66 475.36,255.55 475.25,259.44 475.29,262.78 475.50,266.68 475.87,270.56 476.40,274.42 477.10,278.25 477.84,281.51 478.84,285.28 480.01,288.99 481.33,292.66 482.81,296.27 484.20,299.30 485.97,302.78 487.88,306.18 489.63,309.02 491.80,312.25 494.12,315.39 496.20,318.00 498.76,320.94 501.44,323.78 504.24,326.49 504.52,328.25 503.75,330.50 502.48,332.75 501.50,339.25 501.50,342.25 501.50,345.50 502.24,349.00 503.47,351.50 508.00,367.00 508.50,370.00 511.85,373.00 516.34,375.25 521.73,377.37 528.32,379.12 534.75,379.88 540.25,380.13 543.50,380.13 543.50,384.00 588.50,384.00 588.50,380.13 591.75,380.13 597.25,379.88 603.68,379.12 610.27,377.37 615.66,375.25 620.15,373.00 623.50,370.00 624.00,367.00 628.53,351.50 629.76,349.00 630.50,345.50 630.50,342.25 630.50,339.25 629.52,332.75 628.25,330.50 627.48,328.25 628.17,326.11 631.73,322.58 635.08,318.85 638.22,314.95 641.46,310.42 644.12,306.18 646.55,301.79 648.74,297.28 650.67,292.66 652.34,287.94 653.75,283.13 655.01,277.70 655.85,272.76 656.42,267.79 656.71,262.78 656.72,257.77 656.46,252.77 655.92,247.79 655.01,242.30 653.89,237.41 652.51,232.59 650.87,227.86 648.96,223.22 646.81,218.70 645.23,215.75 643.26,212.39 641.15,209.12 638.89,205.94 636.50,202.86 633.98,199.89 631.34,197.02 628.58,194.27 626.11,192.02 623.14,189.50 620.06,187.11 616.88,184.85 613.61,182.74 610.25,180.77 607.30,179.19 603.79,177.49 600.21,175.95 597.10,174.74 593.41,173.49 589.67,172.39 585.88,171.46 582.61,170.78 578.76,170.15 574.90,169.69 571.01,169.39 567.67,169.27" fill="#edcf8b" stroke="#705c36" stroke-width="2" />
+  <rect x="128.50" y="252.50" width="75.0" height="75.0" rx="1.4" fill="#59665f" transform="rotate(-0.0 166.00 290.00)" />
+  <rect x="82.25" y="243.75" width="40.0" height="30.0" rx="1.4" fill="#59665f" transform="rotate(-90.0 102.25 258.75)" />
+  <rect x="141.00" y="186.88" width="50.0" height="31.25" rx="1.4" fill="#59665f" transform="rotate(-180.0 166.00 202.50)" />
+  <rect x="141.00" y="338.12" width="50.0" height="33.75" rx="1.4" fill="#755b38" transform="rotate(-0.0 166.00 355.00)" />
+  <rect x="106.00" y="208.75" width="25.0" height="12.5" rx="1.4" fill="#59665f" transform="rotate(-90.0 118.50 215.00)" />
+  <rect x="208.50" y="291.25" width="25.0" height="12.5" rx="1.4" fill="#59665f" transform="rotate(90.0 221.00 297.50)" />
+  <rect x="153.50" y="226.25" width="25.0" height="12.5" rx="1.4" fill="#59665f" transform="rotate(-0.0 166.00 232.50)" />
+  <rect x="198.50" y="331.00" width="15.0" height="7.5" rx="1.4" fill="#59665f" transform="rotate(-0.0 206.00 334.75)" />
+  <rect x="122.00" y="346.25" width="15.0" height="7.5" rx="1.4" fill="#59665f" transform="rotate(90.0 129.50 350.00)" />
+  <rect x="195.50" y="352.12" width="15.0" height="7.5" rx="1.4" fill="#59665f" transform="rotate(-90.0 203.00 355.87)" />
+  <polygon points="213.08,235.46 212.90,234.16 213.24,232.88 214.03,231.84 215.17,231.17 237.15,223.60 238.46,223.43 239.73,223.76 240.78,224.56 241.44,225.70 246.57,240.59 246.75,241.89 246.41,243.17 245.62,244.21 244.48,244.88 222.50,252.45 221.19,252.62 219.92,252.29 218.87,251.49 218.21,250.35" fill="#1c6e99" />
+  <polyline points="229.82,238.02 277.00,222.00 343.00,222.00" fill="none" stroke="#1c6e99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="262" y="213" class="tiny blue">31 mm monopole</text>
+  <polygon points="112.40,305.98 112.67,306.66 112.66,307.39 112.37,308.07 111.85,308.58 104.51,313.34 103.83,313.61 103.10,313.60 102.42,313.32 101.91,312.79 91.70,297.07 91.43,296.39 91.44,295.66 91.73,294.98 92.25,294.47 99.59,289.71 100.27,289.44 101.00,289.45 101.68,289.73 102.19,290.26" fill="#537e50" />
+  <text x="18" y="347" class="tiny">GND · leave bare</text>
+  <polygon points="220.13,197.68 221.63,198.94 222.75,200.54 223.42,202.38 223.59,204.33 223.25,206.26 222.42,208.03 221.16,209.53 219.56,210.65 217.72,211.32 215.77,211.50 213.84,211.16 212.93,210.80 202.73,206.05 201.87,205.57 200.37,204.31 199.25,202.71 198.58,200.87 198.41,198.92 198.75,196.99 199.58,195.22 200.84,193.72 202.44,192.60 204.28,191.93 206.23,191.75 208.16,192.09 209.07,192.45 219.27,197.20" fill="#b8442c" />
+  <polyline points="220.50,206.25 232.00,167.00 320.00,167.00" fill="none" stroke="#b8442c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="240" y="158" class="tiny red">+ insulated lead</text>
+  <circle cx="566" cy="260" r="63.75" fill="#f6e9aa" stroke="#9e8a45" stroke-width="1.3" stroke-dasharray="none" />
+  <circle cx="566" cy="260" r="60.0" fill="none" stroke="#9e8a45" stroke-width="1.3" stroke-dasharray="4 3" />
+  <circle cx="566" cy="260" r="25.0" fill="none" stroke="#647c76" stroke-width="1.3" stroke-dasharray="4 3" />
+  <circle cx="566" cy="260" r="11.25" fill="#788c88" stroke="#394f4d" stroke-width="1.3" stroke-dasharray="none" />
+  <polyline points="24.00,465.00 1136.00,465.00" fill="none" stroke="#c9d1ca" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="28" y="492" class="label">Positive wire joint · enlarged</text>
+  <polygon points="171.00,596.00 169.48,603.65 165.14,610.14 158.65,614.48 151.00,616.00 111.00,616.00 103.35,614.48 96.86,610.14 92.52,603.65 91.00,596.00 91.00,520.00 92.52,512.35 96.86,505.86 103.35,501.52 111.00,500.00 151.00,500.00 158.65,501.52 165.14,505.86 169.48,512.35 171.00,520.00" fill="#c4a263" />
+  <polygon points="228.21,542.57 233.01,546.59 236.60,551.73 238.74,557.61 239.29,563.85 238.20,570.02 235.55,575.70 231.53,580.50 226.40,584.10 220.51,586.24 214.27,586.78 208.10,585.70 205.17,584.56 172.54,569.34 169.79,567.83 164.99,563.81 161.40,558.67 159.26,552.79 158.71,546.55 159.80,540.38 162.45,534.70 166.47,529.90 171.60,526.30 177.49,524.16 183.73,523.62 189.90,524.70 192.83,525.84 225.46,541.06" fill="#bb693f" />
+  <text x="101" y="561" class="small">C1.1</text>
+  <circle cx="211.00000000000023" cy="558.0000000000002" r="12.0" fill="#fcfcf9" stroke="#845432" stroke-width="1" />
+  <circle cx="229.40000000000055" cy="569.9999999999995" r="6.0" fill="#fff2af" stroke="#65381f" stroke-width="1.2" />
+  <polyline points="211.00,551.00 268.00,520.00 310.00,520.00" fill="none" stroke="#866c4c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="319" y="525" class="small">Ø0.30 via bore</text>
+  <polyline points="233.40,574.00 277.00,587.00 310.00,587.00" fill="none" stroke="#a14730" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="319" y="592" class="small red">Ø0.15 wire contact</text>
+  <text x="627" y="524" class="small">Tack the pre-tinned lead at the outer end of the oval.</text>
+  <text x="627" y="552" class="small">Approach from the rim. Keep the iron off C1.</text>
+  <text x="627" y="580" class="small">Inspect the joint and strain-relieve the insulated lead.</text>
+</g>
+<!-- End CAD plan views -->
+<text x="566" y="265" class="label" text-anchor="middle">−</text>
+<polyline points="623,234 665,216 739,216" fill="none" stroke="#607672" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="665" y="207" class="tiny" text-anchor="start">Ø5.10 washer</text>
+<polyline points="558,268 488,326 411,326" fill="none" stroke="#607672" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="411" y="345" class="tiny" text-anchor="start">Ø0.90 ID</text>
+<rect x="813" y="229" width="257" height="11" rx="2" fill="#d4a857"/>
+<rect x="900" y="239" width="50" height="4" rx="0" fill="#758a85"/>
+<rect x="844" y="243" width="58" height="8" rx="0" fill="#f0db79"/>
+<rect x="949" y="243" width="58" height="8" rx="0" fill="#f0db79"/>
+<rect x="908" y="242" width="35" height="11" rx="3" fill="#556661"/>
+<rect x="884" y="252" width="82" height="8" rx="3" fill="#8ca09a"/>
+<path d="M850 261 Q850 255 856 255 H879 L884 261 H966 L972 255 H991 Q1002 255 1002 265 V290 Q1002 298 994 298 H858 Q850 298 850 290 Z" fill="#889795" stroke="#435551" stroke-width="2"/>
+<path d="M1033 226 Q1068 222 1072 240 Q1083 281 1055 282 H999" fill="none" stroke="#b8442c" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1000" cy="282" r="4" fill="#c2c4ad" stroke="#556661" stroke-width="1" stroke-dasharray=""/>
+<text x="957" y="193" class="small red" text-anchor="start">Insulated + lead</text>
+<polyline points="1034,200 1052,220" fill="none" stroke="#a14730" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="788" y="174" class="small" text-anchor="start">Flex</text>
+<polyline points="802,180 820,224" fill="none" stroke="#607672" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="828" y="331" class="small" text-anchor="start">337 positive can</text>
+<polyline points="930,314 932,294" fill="none" stroke="#607672" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="782" y="366" class="small" text-anchor="start">Negative cap faces the central GND land.</text>
+<text x="28" y="404" class="small" text-anchor="start">Top-side bonds</text>
+<text x="28" y="429" class="tiny muted" text-anchor="start">Solder the antenna flat at its original free edge.</text>
+<text x="28" y="448" class="tiny muted" text-anchor="start">Strain-relieve the separate positive lead at the rim.</text>
+<text x="403" y="404" class="small" text-anchor="start">Negative contact</text>
+<text x="403" y="429" class="tiny muted" text-anchor="start">Dashed outlines show the Ø2.00 coverlay window</text>
+<text x="403" y="448" class="tiny muted" text-anchor="start">and Ø4.80 cell beneath the Ø5.10 washer.</text>
+<text x="782" y="404" class="small" text-anchor="start">Two separate conductive bonds</text>
+<text x="782" y="429" class="tiny muted" text-anchor="start">Use ambient-cure adhesive on the cell. Keep</text>
+<text x="782" y="448" class="tiny muted" text-anchor="start">the gasket and the wire crossover insulated.</text>
+</svg>

@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="630" viewBox="0 0 1060 630" role="img" aria-labelledby="title desc">
+<title id="title">Hagalu single-sided flex assembly</title>
+<metadata id="source-boards">{"hagalu-fold": "faaab00a8ba39261199ea759058e63001e2f14b5166ea6b34d3868aad692835a", "hagalu-straight": "652dae8f4b0545cfdb5f5e3eaf2aa4e5ac209dd7fb25c2c5c1ee2c1036282b53"}</metadata>
+<desc id="desc">Component-side flat view of the harvested-light tag and its removable programming tail. The radio bay folds behind the collector with backs facing and all components outside. Solid and dashed wire paths show opposite-side antenna exits, projected onto the front.</desc>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#213a42}.title{font-size:30px;font-weight:650}.head{font-size:19px;font-weight:650}.label{font-size:15px;font-weight:600}.note{font-size:14px}.dim{font-size:13px;fill:#4d686b}.chip{font-size:.72px;fill:white;font-weight:600}</style>
+<rect x="0.0000" y="0.0000" width="1060.0000" height="630.0000" rx="0" fill="#fbfcfa" stroke="none" stroke-width="0"/>
+<text x="32" y="43" class="title" text-anchor="start">Hagalu flex assembly</text>
+<text x="32" y="70" class="note" text-anchor="start">The front carries all SMT. The two hand-bond antenna lands are exposed on the back of the radio bay.</text>
+<path d="M32 91H1028" stroke="#bdcfc5" stroke-width="1" fill="none" />
+<text x="32" y="122" class="head" text-anchor="start">Flat strip and removable tail</text>
+<text x="512" y="122" class="head" text-anchor="start">Folded strip · side elevation</text>
+<g transform="translate(-1127.3200 -954.5280) scale(12.4)">
+<defs><clipPath id="board"><polygon points="103.2000,95.2300 103.1971,95.2891 103.1519,95.3983 103.0683,95.4819 102.9591,95.5271 102.9000,95.5300 100.9000,95.5300 100.8409,95.5329 100.7317,95.5781 100.6481,95.6617 100.6029,95.7709 100.6000,95.8300 100.6000,97.6300 100.6029,97.6891 100.6481,97.7983 100.7317,97.8819 100.8409,97.9271 100.9000,97.9300 102.9000,97.9300 102.9591,97.9329 103.0683,97.9781 103.1519,98.0617 103.1971,98.1709 103.2000,98.2300 103.2000,105.4300 103.1000,105.5300 101.3700,105.5300 101.2500,105.6200 101.2500,106.0500 101.5300,106.3300 103.8000,106.3300 104.0000,106.5300 104.0000,114.7900 103.7500,115.0400 96.2500,115.0400 96.0000,114.7900 96.0000,106.5300 96.2000,106.3300 98.4700,106.3300 98.7500,106.0500 98.7500,105.6200 98.6300,105.5300 96.9000,105.5300 96.8000,105.4300 96.8000,98.2300 96.8029,98.1709 96.8481,98.0617 96.9317,97.9781 97.0409,97.9329 97.1000,97.9300 99.1000,97.9300 99.1591,97.9271 99.2683,97.8819 99.3519,97.7983 99.3971,97.6891 99.4000,97.6300 99.4000,95.8300 99.3971,95.7709 99.3519,95.6617 99.2683,95.5781 99.1591,95.5329 99.1000,95.5300 97.1000,95.5300 97.0409,95.5271 96.9317,95.4819 96.8481,95.3983 96.8029,95.2891 96.8000,95.2300 96.8000,89.7200 103.2000,89.7200"/></clipPath></defs>
+<polygon points="103.2000,95.2300 103.1971,95.2891 103.1519,95.3983 103.0683,95.4819 102.9591,95.5271 102.9000,95.5300 100.9000,95.5300 100.8409,95.5329 100.7317,95.5781 100.6481,95.6617 100.6029,95.7709 100.6000,95.8300 100.6000,97.6300 100.6029,97.6891 100.6481,97.7983 100.7317,97.8819 100.8409,97.9271 100.9000,97.9300 102.9000,97.9300 102.9591,97.9329 103.0683,97.9781 103.1519,98.0617 103.1971,98.1709 103.2000,98.2300 103.2000,105.4300 103.1000,105.5300 101.3700,105.5300 101.2500,105.6200 101.2500,106.0500 101.5300,106.3300 103.8000,106.3300 104.0000,106.5300 104.0000,114.7900 103.7500,115.0400 96.2500,115.0400 96.0000,114.7900 96.0000,106.5300 96.2000,106.3300 98.4700,106.3300 98.7500,106.0500 98.7500,105.6200 98.6300,105.5300 96.9000,105.5300 96.8000,105.4300 96.8000,98.2300 96.8029,98.1709 96.8481,98.0617 96.9317,97.9781 97.0409,97.9329 97.1000,97.9300 99.1000,97.9300 99.1591,97.9271 99.2683,97.8819 99.3519,97.7983 99.3971,97.6891 99.4000,97.6300 99.4000,95.8300 99.3971,95.7709 99.3519,95.6617 99.2683,95.5781 99.1591,95.5329 99.1000,95.5300 97.1000,95.5300 97.0409,95.5271 96.9317,95.4819 96.8481,95.3983 96.8029,95.2891 96.8000,95.2300 96.8000,89.7200 103.2000,89.7200" fill="#efdbaa" stroke="#826e3f" stroke-width=".105"/>
+<g clip-path="url(#board)">
+<rect x="96.8000" y="95.8300" width="6.4000" height="1.8000" rx="0" fill="#dcece3" stroke="none" stroke-width="0"/>
+<rect x="94.8000" y="105.7800" width="10.4000" height="9.2600" rx="0" fill="#ece9da" stroke="none" stroke-width="0"/>
+<path d="M96.8000 95.8300h6.4000" stroke="#468576" stroke-width="0.06" fill="none" stroke-dasharray=".24 .2"/>
+<path d="M96.8000 97.6300h6.4000" stroke="#468576" stroke-width="0.06" fill="none" stroke-dasharray=".24 .2"/>
+<path d="M99.8000 95.8300V97.6300" stroke="#b48648" stroke-width="0.15" fill="none" />
+<path d="M100.2000 95.8300V97.6300" stroke="#b48648" stroke-width="0.15" fill="none" />
+</g>
+<rect x="97.2200" y="93.4250" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.8200" y="93.4250" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(98.5200 94.1500) rotate(-0)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="100.1800" y="90.1450" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.7800" y="90.1450" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(101.4800 90.8700) rotate(-0)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="101.7800" y="91.7850" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.1800" y="91.7850" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(101.4800 92.5100) rotate(-180)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="96.6050" y="112.0050" width="0.6500" height="0.6500" rx="0.325" fill="#bb975b" stroke="none" stroke-width="0"/>
+<g transform="translate(96.9300 112.3300) rotate(-0)">
+</g>
+<rect x="97.1000" y="99.0300" width="0.5600" height="0.6200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.0600" y="99.0300" width="0.5600" height="0.6200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(97.8600 99.3400) rotate(-0)">
+<rect x="-0.5000" y="-0.2500" width="1.0000" height="0.5000" rx="0.07" fill="#b59b73" stroke="none" stroke-width="0"/>
+</g>
+<rect x="99.7550" y="98.4650" width="0.4000" height="0.2200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.7550" y="99.1150" width="0.4000" height="0.2200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.6450" y="99.1150" width="0.4000" height="0.2200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.6450" y="98.4650" width="0.4000" height="0.2200" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.1162" y="98.6162" width="0.5676" height="0.5676" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(100.4000 98.9000) rotate(-0)">
+<rect x="-0.5000" y="-0.5000" width="1.0000" height="1.0000" rx="0.07" fill="#344b5a" stroke="none" stroke-width="0"/>
+</g>
+<text x="100.4" y="99.13" class="chip" text-anchor="middle">U2</text>
+<rect x="100.2000" y="102.2000" width="0.2400" height="1.5000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.6700" y="102.7800" width="1.3000" height="0.3400" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="101.6500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="102.0500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="102.4500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="102.8500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="103.2500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="103.6500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.5700" y="104.0500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.9450" y="104.0000" width="0.2500" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.4450" y="104.0000" width="0.2500" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="104.0500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="103.6500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="103.2500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="102.8500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="102.4500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="102.0500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.3700" y="101.6500" width="0.7000" height="0.2000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="100.4450" y="101.2000" width="0.2500" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.9450" y="101.2000" width="0.2500" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.5700" y="102.1000" width="1.5000" height="1.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(100.3200 102.9500) rotate(-0)">
+<rect x="-1.5000" y="-1.5000" width="3.0000" height="3.0000" rx="0.07" fill="#344b5a" stroke="none" stroke-width="0"/>
+</g>
+<text x="100.32" y="103.18" class="chip" text-anchor="middle">U1</text>
+<rect x="98.6650" y="109.1850" width="0.6500" height="0.6500" rx="0.325" fill="#bb975b" stroke="none" stroke-width="0"/>
+<g transform="translate(98.9900 109.5100) rotate(-0)">
+</g>
+<rect x="97.4900" y="100.0200" width="0.6000" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.8900" y="100.0200" width="0.6000" height="0.7000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(98.4900 100.3700) rotate(-0)">
+<rect x="-0.8000" y="-0.4000" width="1.6000" height="0.8000" rx="0.07" fill="#344b5a" stroke="none" stroke-width="0"/>
+</g>
+<rect x="97.2300" y="104.2600" width="0.6400" height="0.5400" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="97.2300" y="103.2400" width="0.6400" height="0.5400" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(97.5500 104.0200) rotate(-90)">
+<rect x="-0.5000" y="-0.2500" width="1.0000" height="0.5000" rx="0.07" fill="#344b5a" stroke="none" stroke-width="0"/>
+</g>
+<rect x="98.8200" y="91.7850" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="97.2200" y="91.7850" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(98.5200 92.5100) rotate(-180)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="102.7750" y="109.1850" width="0.6500" height="0.6500" rx="0.325" fill="#bb975b" stroke="none" stroke-width="0"/>
+<g transform="translate(103.1000 109.5100) rotate(-0)">
+</g>
+<rect x="101.8200" y="99.5650" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="99.9200" y="99.5650" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(101.3700 100.2900) rotate(-180)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.07" fill="#b59b73" stroke="none" stroke-width="0"/>
+</g>
+<rect x="97.9300" y="113.0000" width="1.6000" height="1.6000" rx="0.03" fill="#bb975b" stroke="none" stroke-width="0"/>
+<rect x="98.3300" y="113.4000" width="0.8000" height="0.8000" rx="0.4" fill="#fbfcfa" stroke="#816d48" stroke-width="0.035"/>
+<rect x="100.4700" y="110.4600" width="1.6000" height="1.6000" rx="0.8" fill="#bb975b" stroke="none" stroke-width="0"/>
+<rect x="100.8700" y="110.8600" width="0.8000" height="0.8000" rx="0.4" fill="#fbfcfa" stroke="#816d48" stroke-width="0.035"/>
+<rect x="97.9300" y="110.4600" width="1.6000" height="1.6000" rx="0.8" fill="#bb975b" stroke="none" stroke-width="0"/>
+<rect x="98.3300" y="110.8600" width="0.8000" height="0.8000" rx="0.4" fill="#fbfcfa" stroke="#816d48" stroke-width="0.035"/>
+<rect x="100.4700" y="113.0000" width="1.6000" height="1.6000" rx="0.8" fill="#bb975b" stroke="none" stroke-width="0"/>
+<rect x="100.8700" y="113.4000" width="0.8000" height="0.8000" rx="0.4" fill="#fbfcfa" stroke="#816d48" stroke-width="0.035"/>
+<g transform="translate(100.0000 112.5300) rotate(-0)">
+</g>
+<rect x="97.8600" y="102.3750" width="0.5000" height="0.6000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="97.8600" y="101.3250" width="0.5000" height="0.6000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="97.1100" y="101.3250" width="0.5000" height="0.6000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="97.1100" y="102.3750" width="0.5000" height="0.6000" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(97.7350 102.1500) rotate(-90)">
+<rect x="-0.8000" y="-0.6000" width="1.6000" height="1.2000" rx="0.07" fill="#91a29b" stroke="none" stroke-width="0"/>
+</g>
+<rect x="102.2400" y="103.3700" width="0.6200" height="0.5600" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="102.2400" y="104.3300" width="0.6200" height="0.5600" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(102.5500 104.1300) rotate(90)">
+<rect x="-0.5000" y="-0.2500" width="1.0000" height="0.5000" rx="0.07" fill="#b59b73" stroke="none" stroke-width="0"/>
+</g>
+<rect x="96.6050" y="109.1850" width="0.6500" height="0.6500" rx="0.325" fill="#bb975b" stroke="none" stroke-width="0"/>
+<g transform="translate(96.9300 109.5100) rotate(-0)">
+</g>
+<rect x="100.1800" y="93.4250" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="101.7800" y="93.4250" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(101.4800 94.1500) rotate(-0)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="97.2200" y="90.1450" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<rect x="98.8200" y="90.1450" width="1.0000" height="1.4500" rx="0.03" fill="#b9b4a5" stroke="none" stroke-width="0"/>
+<g transform="translate(98.5200 90.8700) rotate(-0)">
+<rect x="-1.0000" y="-0.6250" width="2.0000" height="1.2500" rx="0.09" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-0.5500" y="-0.4400" width="1.1000" height="0.8800" rx="0.06" fill="#985a63" stroke="none" stroke-width="0"/>
+<path d="M-.84 -.43v.86" stroke="#eedcbd" stroke-width="0.09" fill="none" />
+</g>
+<rect x="101.8400" y="103.4400" width="1.0000" height="1.2000" rx="0.08" fill="none" stroke="#665b70" stroke-width="0.12"/>
+<path d="M102.3400 104.0400H103.2000l2 -.65" stroke="#895d3b" stroke-width="0.19" fill="none" />
+<path d="M102.4900 104.0400H103.2000" stroke="#427b70" stroke-width="0.32" fill="none" />
+<rect x="99.4000" y="99.7000" width="1.2000" height="1.0000" rx="0.08" fill="none" stroke="#665b70" stroke-width="0.12"/>
+<path d="M100.0000 100.2000H96.8000l-2 -.65" stroke="#895d3b" stroke-width="0.19" fill="none" stroke-dasharray=".34 .20"/>
+<path d="M99.8500 100.2000H96.8000" stroke="#427b70" stroke-width="0.32" fill="none" stroke-dasharray=".34 .20"/>
+<path d="M98.2000 105.7800H101.8000" stroke="#a74e49" stroke-width="0.16" fill="none" stroke-dasharray=".31 .18"/>
+</g>
+<path d="M176 184.04H189L200 192H210" stroke="#829490" stroke-width="1.1" fill="none" />
+<path d="M176 244.92H189L200 251H210" stroke="#829490" stroke-width="1.1" fill="none" />
+<path d="M176 277.78H189L200 301H210" stroke="#829490" stroke-width="1.1" fill="none" />
+<path d="M176 357.14H189L200 398H210" stroke="#829490" stroke-width="1.1" fill="none" />
+<path d="M176 424.10H189L200 470H210" stroke="#829490" stroke-width="1.1" fill="none" />
+<text x="221" y="181" class="label" text-anchor="start">Six harvesting photodiodes</text>
+<text x="221" y="201" class="note" text-anchor="start">Two aligned columns and three rows.</text>
+<text x="221" y="221" class="dim" text-anchor="start">Keep all six optical windows exposed.</text>
+<text x="221" y="247" class="label" text-anchor="start">1.20 × 1.80 mm fold neck</text>
+<text x="221" y="267" class="note" text-anchor="start">Only covered VCC and GND cross.</text>
+<text x="221" y="297" class="label" text-anchor="start">Radio, supervisor and wire lands</text>
+<text x="221" y="317" class="note" text-anchor="start">AE1 RF · 31 mm arm exits right.</text>
+<text x="221" y="338" class="note" text-anchor="start">AE2 GND · optional 31 mm arm exits left.</text>
+<text x="221" y="358" class="dim" text-anchor="start">Insulate each joint and anchor its wire root.</text>
+<text x="221" y="394" class="label" text-anchor="start">2.50 mm cut neck</text>
+<text x="221" y="414" class="note" text-anchor="start">Cut across the marked line at Y 105.78 mm.</text>
+<text x="221" y="434" class="dim" text-anchor="start">Flat body after trim · 6.40 × 16.06 mm.</text>
+<text x="221" y="467" class="label" text-anchor="start">Four programming holes</text>
+<text x="221" y="488" class="note" text-anchor="start">Four smaller copper dots are for debugging.</text>
+<text x="512" y="154" class="note" text-anchor="start">Bring the backs together. Keep the diode windows exposed to light.</text>
+<g transform="translate(829 235) scale(30)">
+<rect x="-7.7000" y="0.0000" width="7.7000" height="0.1160" rx="0" fill="#dfb766" stroke="#7b6b45" stroke-width="0.022"/>
+<rect x="-8.3600" y="0.2160" width="8.3600" height="0.1160" rx="0" fill="#dfb766" stroke="#7b6b45" stroke-width="0.022"/>
+<rect x="-7.1500" y="0.1160" width="6.6000" height="0.1000" rx="0" fill="#6a9991" stroke="none" stroke-width="0"/>
+<path d="M0 0.058C.27 .04 .48 -.09 .59 -.03S.80 .24 .66 .32S.29 0.274 0 0.274" stroke="#917139" stroke-width="0.116" fill="none" />
+<rect x="-7.1750" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-3.8950" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-5.5350" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-7.0300" y="0.3320" width="3.0000" height="0.8500" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<text x="-5.5300" y="0.8770" text-anchor="middle" style="font-size:.42px;fill:white">U1</text>
+<rect x="-1.9800" y="0.3320" width="1.0000" height="0.4000" rx="0.05" fill="#3a605a" stroke="none" stroke-width="0"/>
+<text x="-1.4800" y="0.6520" text-anchor="middle" style="font-size:.42px;fill:white">U2</text>
+<rect x="-5.5350" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-3.8950" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+<rect x="-7.1750" y="-0.7700" width="1.2500" height="0.7700" rx="0.05" fill="#344b5a" stroke="none" stroke-width="0"/>
+</g>
+<path d="M695 239.98l-18 42h-55" stroke="#6c837e" stroke-width="1" fill="none" />
+<text x="515" y="298" class="label" text-anchor="start">≤0.10 mm target between bonded faces</text>
+<path d="M853 239h14" stroke="#6c837e" stroke-width="1" fill="none" />
+<text x="877" y="231" class="label" text-anchor="start">One-time crease</text>
+<text x="877" y="252" class="dim" text-anchor="start">Profile illustrative</text>
+<text x="512" y="357" class="head" text-anchor="start">Fold once and retain the backs together</text>
+<text x="512" y="389" class="note" text-anchor="start">Insulate both antenna joints and route the wires out at the edges.</text>
+<text x="512" y="413" class="note" text-anchor="start">Check the bond height locally. Keep adhesive out of the neck.</text>
+<text x="512" y="445" class="note" text-anchor="start">JLC must qualify the formed profile for the quoted laminate.</text>
+<text x="512" y="469" class="dim" text-anchor="start">Measure the final gap and check both traces on a formed sample.</text>
+<text x="512" y="496" class="dim" text-anchor="start">Nominal folded plan · 6.40 × 8.36 mm before wire and bend protrusion.</text>
+<rect x="32.0000" y="525.0000" width="996.0000" height="78.0000" rx="5" fill="#eaf1ed" stroke="none" stroke-width="0"/>
+<text x="48" y="553" class="label" text-anchor="start">Straight form</text>
+<text x="164" y="553" class="note" text-anchor="start">6.40 × 14.81 mm after trim. Keep its 0.55 mm band flat. Both forms retain a 8.15 mm radio bay.</text>
+<text x="48" y="579" class="dim" text-anchor="start">Flat dimensions come from saved CAD. The laminate is modeled at 0.116 mm. The face gap is an assembly target.</text>
+</svg>

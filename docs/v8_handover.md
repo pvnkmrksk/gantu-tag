@@ -70,6 +70,19 @@ What the builder does by hand on D1: attach the cell (one big pad on the bottom,
 
 ---
 
+### Copperpour in Codex
+
+Use [Copperpour 0.17.0 or later](https://github.com/Copperpour/Copperpour/releases/tag/v0.17.0) for automatic discovery of the PCB Editor on macOS. Download the standalone archive for your Mac, verify its published SHA-256, and install the executable outside `Documents/KiCad` so Codex can launch it without Documents-folder access. Register the installed copy, for example:
+
+```sh
+codex mcp add copperpour -- "$HOME/.local/bin/copperpour-0.17.0" --client codex
+codex mcp get copperpour
+```
+
+Restart Codex after changing the MCP registration. Leave `KICAD_API_SOCKET` and Copperpour's `ipc_address` unset so Copperpour discovers the editor on each call. In KiCad, enable the API under **Preferences → Plugins** and open the `.kicad_pcb` file in the PCB Editor.
+
+Pass the absolute board path to `open_project` and look for `requested_open: true`. Then run `get_board_info` with that path as `board`. The `source: ipc` result confirms a live read. `get_board_info` is in the `pcb_board` toolset and can also be run through `call_tool`.
+
 ## 1. Parts already checked (JLC, 2 Nov 2026)
 
 | Function | Part | LCSC | Type | Stock | Notes |

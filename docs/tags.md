@@ -14,7 +14,7 @@ The hash identifies the exact file.
 | Prepared config SHA-256 | `eb05018ec4a3e08daf60f72a2881a6ecbad2811c863e0c54aadea28b19296d07` |
 | OTP record | Operator confirmed the burn. NanoBeacon saved the export on 30 Nov 2026 at 21:50:10 CET. Interval **3 s**, TX power **+4 dBm**, XO capacitor code 12. The interval is the only setting that differs from the prepared config. Chip readback is unverified. |
 | Programmer output SHA-256 | `9f1dbda759421bbf11f91403de8f080c01fa69b0f9f04f1d34ecb0247b0a5c41` |
-| Bench test | See [battery assembly and live verification](pi-bench.md#irulu-002-battery-assembly-and-live-verification). |
+| Bench test | Ran about 16.5 h on a 337, until 14:15 CET on 1 December. The removed cell read 0.87 V open circuit, so it was drained about 60 times faster than the radio accounts for. On an AA afterwards the board drew no steady current and still advertised at 3 s. See [battery assembly and live verification](pi-bench.md#irulu-002-battery-assembly-and-live-verification). |
 | Archive | Gantumoote Flash history on the Pi. The OTP record, exact config, packet and raw dumps, filtered Pi BLE capture, Find My status comparison, plot, and SHA-256 manifests are immutable. |
 
 ## Irulu-001 (Find My baseline)

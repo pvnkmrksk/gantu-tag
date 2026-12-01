@@ -79,7 +79,8 @@ def v_float(n_pd, klx, t_c, load=I_SUP, n=1.2):
 
 
 def run(klx, t_c=25, variant="S", r2=3.3e6, k_off=0.45, v_por=1.0, n=1.2, k=1.0, c=C_EFF, q_adv=Q_ADV,
-        i_sup=I_SUP, first_delay=0.0, n_pd=6, t_end=600.0, dt=0.005):
+        i_sup=I_SUP, first_delay=0.0, n_pd=6, t_end=600.0, dt=0.005,
+        vit=VIT, hys=HYS, reset_pullup=None):
     """Simulate t_end seconds from an empty capacitor. Returns dict(adverts/min, starts/min, min VCC while on,
     stuck flag, max VCC)."""
     iph = iph_of(klx, t_c, k)
@@ -103,13 +104,13 @@ def run(klx, t_c=25, variant="S", r2=3.3e6, k_off=0.45, v_por=1.0, n=1.2, k=1.0,
         load = 0.0
         if variant == "S":
             if not sup_hi:
-                if v >= VIT + HYS:
+                if v >= vit + hys:
                     armed_at = t if armed_at is None else armed_at
                     if t - armed_at >= T_DELAY:
                         sup_hi = True
                 else:
                     armed_at = None
-            elif v < VIT:
+            elif v < vit:
                 sup_hi, armed_at = False, None
             target = v - VF_D2
             if sup_hi:
@@ -119,6 +120,8 @@ def run(klx, t_c=25, variant="S", r2=3.3e6, k_off=0.45, v_por=1.0, n=1.2, k=1.0,
                 load += en / r2                               # U2 feeds R2 while it holds CHIP_EN
             else:
                 en = max(0.0, en - (en / (r2 * C_H) + i_leak / C_H) * dt)
+                if reset_pullup:
+                    load += v / reset_pullup
             load += i_sup
         else:
             en += (v - en) / (R_PU * C_H) * dt

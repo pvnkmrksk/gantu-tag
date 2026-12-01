@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 337" role="img" aria-labelledby="title desc">
+  <title id="title">Hagalu supervisor package bodies, drawn at one scale</title>
+  <desc id="desc">The fitted TPS3831 is one millimetre square, as on the pilot. The alternative TPS3839 SOT-23 has a 2.92 by 1.30 millimetre body. Four smaller publicly stocked alternatives require electrical changes.</desc>
+  <style>text{font-family:Inter,Arial,sans-serif;fill:#263d43}.heading{font-weight:700;font-size:24px}.part{font-weight:600;font-size:15px}.caption{font-size:14px}.dim{font-size:13px;fill:#47646b}.pilot{fill:#487785}.selected{fill:#196b62}.option{fill:#739298}</style>
+  <rect width="940" height="337" fill="#fafcfb"/>
+  <text x="24" y="34" class="heading">Which supervisor fits Hagalu?</text>
+  <text x="24" y="59" class="caption">Nominal package bodies at the same scale. Leads, solder lands and additional passives take more space.</text>
+  <!-- All package outlines use 36 drawing units per millimetre. -->
+  <g transform="translate(26,79)"><rect x="0" y="12" width="36" height="36" rx="1" class="selected"/><text x="119" y="26" class="part">TPS3831G18</text><text x="119" y="47" class="dim">1.00 × 1.00 mm · fitted</text></g>
+  <g transform="translate(330,79)"><rect x="0" y="7" width="105.12" height="46.8" rx="3" class="pilot"/><text x="119" y="26" class="part">TPS3839G18</text><text x="119" y="47" class="dim">2.92 × 1.30 mm · alternate</text></g>
+  <g transform="translate(636,79)"><rect x="0" y="16" width="28.8" height="28.8" rx="1" class="option"/><text x="91" y="26" class="part">TLV803EA18</text><text x="91" y="47" class="dim">0.80 × 0.80 mm</text></g>
+  <path d="M24 166H916" stroke="#d7e2df"/>
+  <g transform="translate(26,184)"><rect x="0" y="12" width="52.2" height="36" rx="1" class="option"/><text x="119" y="26" class="part">TPS3895P</text><text x="119" y="47" class="dim">1.45 × 1.00 mm</text></g>
+  <g transform="translate(330,184)"><rect x="0" y="3" width="54" height="54" rx="1" class="option"/><text x="119" y="26" class="part">TPS3899DL01</text><text x="119" y="47" class="dim">1.50 × 1.50 mm</text></g>
+  <g transform="translate(636,184)"><rect x="0" y="8" width="72" height="45" rx="2" class="option"/><text x="91" y="26" class="part">MIC842H</text><text x="91" y="47" class="dim">2.00 × 1.25 mm</text></g>
+  <path d="M26 288H62 M26 283V293 M62 283V293" stroke="#263d43" stroke-width="2"/><text x="74" y="293" class="caption">1 mm</text>
+  <text x="220" y="293" class="caption">The SOT-23 spans about 2.37 mm across its leads.</text>
+</svg>

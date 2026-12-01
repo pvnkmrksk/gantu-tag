@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fit the saved v9 outlines onto two JLCPCB panels for a 100-tag run."""
+"""Lay out 20 copies of each saved tag on a proposed JLC assembly carrier."""
 
 import argparse
 from dataclasses import dataclass
@@ -150,7 +150,9 @@ def draw(data, title):
         x, y = unit["top_left"]
         for start, end, at, width in unit["bridges"]:
             svg.append(f'<path d="M{start:.4f} {at:.4f}H{end:.4f}" stroke="#405368" stroke-width="{width}"/>')
-        svg.append(f'<polygon points="{path}" transform="translate({x:.4f} {y:.4f})" fill="#2a7867"/>')
+        trial = unit["unit"] == data.get("optional_trial", {}).get("unit")
+        color = "#975727" if trial else "#2a7867"
+        svg.append(f'<polygon points="{path}" transform="translate({x:.4f} {y:.4f})" fill="{color}"/>')
         svg.append(f'<text x="{x + data["unit_mm"][0] / 2}" y="{y + 4}" fill="white" '
                    f'font-size="1.6" text-anchor="middle" font-family="sans-serif">{unit["unit"]:02}</text>')
         if unit["local_fiducial"]:
@@ -160,16 +162,21 @@ def draw(data, title):
         svg.append(f'<circle cx="{x}" cy="{y}" r=".5" fill="#efb663"/>')
     for x, y in data["tooling"]:
         svg.append(f'<circle cx="{x}" cy="{y}" r="1" fill="#f3f5f7"/>')
+    if "optional_trial" in data:
+        svg.append(f'<text x="0" y="{h+3:.2f}" font-family="sans-serif" font-size="1.8" fill="#704320">'
+                   'Optional C5 trial at 01 · five trial tags across five panels</text>')
     svg.append("</svg>")
     return "\n".join(svg)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("output", nargs="?", type=Path, default=V9 / "generated-panels")
+    parser.add_argument("output", nargs="?", type=Path)
+    parser.add_argument("--flex100", action="store_true", help="Plan each of the three single-side flex assembly jobs")
     parser.add_argument("--metal-stiffener", action="store_true", help="Use 3 mm flex board spacing")
     args = parser.parse_args()
-    args.output.mkdir(parents=True, exist_ok=True)
+    output = args.output or (V9.parent / "flex100/review/panels" if args.flex100 else V9 / "generated-panels")
+    output.mkdir(parents=True, exist_ok=True)
     flex_gap = 3 if args.metal_stiffener else 2
     profiles = {
         "hagalu-flex": Profile("hagalu/hagalu_v9_s6.kicad_pcb", "Hagalu S6 flex",
@@ -181,10 +188,23 @@ def main():
                                    "Hagalu rectangular fold", flex_gap, 3.2, 1, 1, True, 2.8),
         "irulu-rigid": Profile("irulu-337/irulu_v9_337.kicad_pcb", "Irulu 337 rigid", 2, 3, 1.5, 2.4, False),
     }
+    if args.flex100:
+        profiles = {
+            "hagalu-fold": Profile("../flex100/hagalu-fold/hagalu_fold.kicad_pcb",
+                                    "Hagalu folded · CAM proposal", flex_gap, 3.2, .8, .8, True, 1.97),
+            "hagalu-straight": Profile("../flex100/hagalu-straight/hagalu_straight.kicad_pcb",
+                                        "Hagalu straight · CAM proposal", flex_gap, 3.2, .8, .8, True, 1.97),
+            "irulu": Profile("../flex100/irulu/irulu_337_flex.kicad_pcb",
+                             "Irulu motion · CAM proposal", flex_gap, 3.2, .8, .8, True, 2.40),
+        }
     for name, profile in profiles.items():
         data = plan(profile)
-        (args.output / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
-        (args.output / f"{name}.svg").write_text(draw(data, profile.title) + "\n")
+        if args.flex100 and name.startswith("hagalu"):
+            data["optional_trial"] = {"unit": 1, "position": "top left, front view",
+                                      "reference": "C5", "trial_jlc": "C77003", "standard_jlc": "C107013",
+                                      "trial_tags_per_five_panels": 5}
+        (output / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
+        (output / f"{name}.svg").write_text(draw(data, profile.title) + "\n")
         print(f'{profile.title}  {data["panel_mm"][0]} × {data["panel_mm"][1]} mm  '
               f'{data["columns"]} × {data["rows"]}  {data["tags"]} tags in {data["panels"]} panels')
 

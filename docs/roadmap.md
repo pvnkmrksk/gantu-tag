@@ -35,28 +35,49 @@ Two things to resolve from this:
 
 ## Stage 0: bench work on the v8.3 boards (now)
 
-Nothing new to order. Each item answers a question that the next revision depends on.
+### v8.3 checks before v9 layout
 
-- [ ] **Mass split:** weigh a bare Hagalu and a bare Irulu body (tail cut), an assembled one, then with antenna, cell
-      and epoxy. This turns the estimates in the READMEs into measurements.
-- [ ] **Irulu bring-up:** V1 first (SparkFun values), then V2 with the CHIP_EN load test. Weigh it with a 337.
-- [ ] **Hagalu variants:** S6L and N6. N6 has no supervisor; if it starts cleanly, the start circuit can lose two parts.
-      Find My keys for Hagalu-003 to Hagalu-020 are made and on the dashboard: Hagalu-003 and -004 go on S6L,
-      Hagalu-005 on an N6, Hagalu-006 to -011 on the S6 boards (Hagalu-007 tries +4 dBm in RAM first), and the
-      rest wait for the S6L and N6 results
-      ([plan](tags.md), [why](#what-each-variant-tests)). Burned on 22 Nov 2026: Hagalu-003 (0 dBm, 3 s) and -004
-      (+4 dBm, 6 s) on S6L both run on solar. Hagalu-005 on N6 went silent after its burn, so Hagalu-018 to -020
-      stay unburned until [its check](pi-bench.md#hagalu-005-n6-startup-check) shows why. Hagalu-006 followed on an
-      S6 (0 dBm, 3 s) as the S6 comparison.
+1. [ ] **Bring up Irulu.** Start in RAM at 0 dBm with one network, then try a real 337. The burst model gives a
+   1.27 V minimum for a single advertising event at 0 dBm with 150 Ω and 55 µF effective C1. Measure CHIP_EN on
+   V1 (1 MΩ) and V2 (100 kΩ) to choose the enable circuit. Test startup with three advertising sets through 150 Ω
+   and 250 Ω on the 1.45 V bench supply, representing a half-used and a worn 337. Record the minimum VCC and
+   whether all three sets transmit reliably through repeated starts to see if the 337 can support three networks.
+   [Burst model](../irulu/docs/burst_sim.txt) · [Bring-up and CHIP_EN load test](../irulu/README.md#bring-up)
+2. [ ] **Measure the dip per advert on S6.** Scope VCC at 0 and +4 dBm. Use the sag to estimate C1's effective
+   capacitance, check whether a 47 µF 0603 has enough margin, and set the Hubble voltage threshold.
+3. [ ] **Weigh a bare board from the panel.** Compare a tail-cut bare Hagalu with the assembled stages to account
+   for the unexplained 35–50 mg in the 242 mg sample and estimate how much flex will save. Repeat for Irulu and
+   weigh the antenna, cell and cured epoxy separately where applicable. [Mass budget](v9-lightweight-study.md#hagalu-mass-budget)
+4. [ ] **Compare one advertising channel with three at the same light.** On the same S6 or matched samples, hold
+   the TX power and interval fixed and record VCC sag, successful adverts and report gaps. Repeat with the 47 µF
+   swap to see which configurations it can support. Keep the 100 µF build as the reference.
+5. [ ] **Test VCC-gated Hubble with Find My on one S6.** Run both networks in RAM from dark. Check that Find My
+   starts, Hubble waits for enough charge, both networks receive reports, and the tag recovers after the light
+   drops. Establish the bench baseline before trying the proposed +4 dBm settings.
+   [Dual-network startup test](pi-bench.md#dual-network-startup-budget)
+6. [ ] **Compare antennas.** Test glued 0.10 mm nitinol against glued copper, and a dipole against a single wire.
+   Compare RSSI at a fixed distance, then walk-away range at mounting height. Check how the wires and joints hold
+   up to bending. [Antenna and joint test](#antenna-and-joints-without-solder)
+7. [ ] **Qualify the DFN8 IN100.** Confirm allocation for assembly and demonstrate that it can be programmed and
+   run in RAM using its own pinout. [Package and sourcing options](v9-lightweight-study.md#smaller-parts-for-both-tags)
+8. [ ] **Resolve N6 or drop it.** Hagalu-005 went silent after its burn even on 3.3 V DC, and the model predicts
+   lockup below about 5 klx. Check CHIP_EN and supply current before burning any remaining N6 tags. Drop N6 if
+   it cannot start and recover reliably. [Hagalu-005 check](pi-bench.md#hagalu-005-n6-startup-check)
+
+### Other v8.3 bench follow-ups
+
+- [ ] **S6L baseline.** Keep the slow dawn ramp with VCC on the scope to check for lockup. Hagalu-003 (0 dBm, 3 s)
+      and -004 (+4 dBm, 6 s) run on solar, and Hagalu-006 is the S6 comparison (0 dBm, 3 s). Keep Hagalu-006
+      through -011 on S6, with Hagalu-007 trying +4 dBm in RAM. The remaining assignments depend on S6L and N6.
+      Hagalu-018 to -020 stay unburned pending the N6 check. [Tag register](tags.md)
 - [ ] **Voltage- or current-limited in dim light?** Watch VCC across C1 at ≈ 1.5 klx. Stuck just below the 1.69 V
       start level means voltage (more or better cells); rising past it and draining means current (bigger cells or
       smaller bursts).
-- [ ] **Smaller C1:** hand-swap C1 on two S6 and two Irulu tags to 47 µF 0603. If they still complete every advert
-      (one-channel advertising if needed), v9 saves ≈ 13 mg per tag and Irulu can shrink.
+- [ ] **Smaller Irulu C1.** After the 100 µF bring-up, compare the 47 µF 0603 on two battery tags under the same
+      weak-cell conditions. Verify the first and subsequent adverts before shrinking C1.
 - [ ] **Range, not RSSI:** walk-away test in the open with the tag at insect height, at 0 dBm and +4 dBm (the
       maximum). Also the time from first light to the first Find My report.
 - [ ] **Coating:** light threshold and mass before and after epoxy over the photodiodes.
-- [ ] **Antenna:** single wire vs dipole (AE1 + AE2) on range.
 - [x] **Hubble:** Hagalu-002 burned on 20 Nov 2026 with VCC, temperature and advert count in the encrypted payload
       ([programming](programming.md#network-payloads), [record](tags.md)). On a walk the same evening Hubble
       reported it 25 times and decoded every packet.
@@ -72,8 +93,6 @@ Nothing new to order. Each item answers a question that the next revision depend
       runs show tags sending at exactly their programmed intervals, as if they stayed on
       ([two regimes](pi-bench.md#two-regimes-in-one-run)). Neither had VCC or the light at the tag measured. Decode
       Hagalu-002's packets locally in sun.
-- [ ] **Nitinol antenna and silver-epoxy joints:** see [below](#antenna-and-joints-without-solder). Glue nitinol
-      wire to two tags of each kind and compare RSSI and range with copper on the same tags.
 
 ### What each variant tests
 
@@ -91,30 +110,52 @@ current CHIP_EN draws. Each variant is a bet on one of them.
 
 S6 ↔ S6L is one 0402 resistor and V1 ↔ V2 two, so whichever wins, every S tag and every battery tag can follow it.
 
-## Stage 1: v9, flex (both tags)
+## Stage 1: v9, flex and cell-specific layouts
 
-One structural change, the same proven circuits.
+Use the [v8.3 bench results](#v83-checks-before-v9-layout) to settle the reservoir, enable circuit, cell and
+antenna before laying out the boards. [v9 lightweight study](v9-lightweight-study.md)
 
-- **Polyimide flex** (≈ 0.1 mm) instead of 0.6 mm FR4, with a thin polyimide stiffener under the IN100 and crystal
-  only. On both tags the board is the biggest single part of the mass. JLCPCB makes and assembles flex boards
-  ([capabilities](https://jlcpcb.com/capabilities/flex-pcb-capabilities),
-  [stiffeners](https://jlcpcb.com/blog/pcb-stiffeners-guide)); check its current minimum size and whether it will
-  place a QFN on flex before laying out v9.
-- **Antenna as a copper trace on a flex tail** (≈ 30 mm), instead of a hand-soldered wire. Every tag gets the same
-  antenna, and the last hand step on Hagalu goes away. If a trace proves too fragile on the insect, use glued
-  nitinol wire instead (next section).
-- **Thinner copper** (½ oz) and a hatched ground pour.
-- **C1 47 µF 0603** if the Stage 0 swap passes.
-- **IN100 in DFN8** (2.5 × 2.5 mm) if JLC stocks it and the bench confirms programming over its pins. It's a smaller
-  step than WLCSP and needs no X-ray.
+### Hagalu v9
 
-| | v8.3 (0.6 mm FR4) | v9 target (flex) |
+- **Flex.** Target **0.11 mm polyimide flex** with a stiffener under the IN100 and crystal, **½ oz copper** and a
+  hatched ground pour. Aim for **110 mg ready to mount**, pending the bare-board weigh-in. Confirm the thin
+  stackup, copper weight, minimum panel size and chosen radio package in the assembly cart.
+  [JLC flex capabilities](https://jlcpcb.com/capabilities/flex-pcb-capabilities) ·
+  [JLC stiffener guide](https://jlcpcb.com/blog/pcb-stiffeners-guide)
+- **S6 as the only planned start circuit.** Its short CHIP_EN hold suits fast advertising. S6L can hold the radio
+  on through a second advert and risk lockup. Keep R2 so fitting 10 MΩ in place of S6's 3.3 MΩ still gives S6L
+  with one resistor swap.
+- **Radio and reservoir.** Use the 2.5 × 2.5 mm DFN8 IN100 if sourcing and programming pass. Start with **100 µF
+  for C1** and carry a **47 µF 0603** variant only if the scope and channel tests show enough margin.
+- **Light sensing.** Route one ADC input to a photodiode so Hubble can report a light reading independently of VCC.
+- **Bench access and programming.** Add **VCC and CHIP_EN test pads** to the tail and retain programming pads for
+  a pogo-pin jig.
+- **Antenna.** Keep a glued **0.10 mm wire** as the baseline, choosing copper or nitinol from the bench results.
+  Include one printed-trace antenna experiment on flex.
+- **Optional light variants.** Keep six photodiodes on the reference. Try five for open daylight and two parallel
+  strings of six for shade if the light measurements warrant separate builds.
+
+### Irulu v9
+
+Carry two cell options into layout. Use the enable circuit that passes the CHIP_EN and startup tests. Quote rigid
+alongside flex for each option because rigid can support the cell and its contacts.
+
+| Layout | Size and cell | Radio profile and target |
 |---|---|---|
-| **Hagalu** (with antenna, no epoxy) | **0.242 g measured** | ≈ 0.13–0.16 g |
-| **Irulu**, without cell | ≈ 0.12 g (estimate; weigh it) | ≈ 0.06–0.07 g |
-| **Irulu** with a 337 cell (0.13 g) | ≈ 0.25 g | ≈ 0.19–0.20 g |
+| **337 only** | ≈ 6 × 6.5 mm body | **0 dBm, one network**, ≈ **0.19–0.24 g** ready to mount |
+| **Larger cell** | 7.9–9.5 mm cell family, with an insulated positive pad and a strap to the can | **+4 dBm, three networks**, aiming for months of life. Qualify startup and measure average current before estimating runtime. |
 
-Flex will cost a little more per tag than rigid FR4, not less.
+The 337 loses too much burst margin at +4 dBm as it wears. Use the larger-cell layout for that power level.
+[Irulu burst model](../irulu/docs/burst_sim.txt)
+
+### Settings and software on v8.3
+
+- **Hagalu S6 target.** Find My at **+4 dBm**, **three channels**, every **1 s**. Gate Hubble at about **2.3 V**
+  and set its interval from the daily hours of strong sun. Use roughly **11–22 s** as the lower bound for the
+  expected light budget and lengthen the interval if needed. Validate in RAM before an OTP burn.
+- **Irulu on a 337.** Use **0 dBm and one network** as the starting profile.
+- **Planned tooling.** Add `tools/new_findhub_tag.py` for paired Find My and Hubble configurations, and add a
+  per-set VCC gate to [`tools/combine_cfg.py`](../tools/combine_cfg.py). Both can be tested on v8.3 boards.
 
 ## Antenna and joints without solder
 
@@ -128,7 +169,7 @@ lay the wires in, and cure them all at once.
   cures in ≈ 6 h at room temperature or 10 min at 65 °C, with about 20 min working time. Its resistivity,
   ≈ 2 × 10⁻³ Ω·cm, is negligible over a 1 mm joint. It's already the method for Irulu's cell; use it for the
   antenna wires too.
-- **Superelastic nitinol wire for the antenna.** Nickel-titanium wire springs back straight after bending, where
+- **Superelastic nitinol as an antenna candidate.** Nickel-titanium wire springs back straight after bending, where
   copper kinks and stays bent, and it is lighter. It can't be soldered without special flux (its oxide), which is
   one more reason to glue it. Sources sell 0.1–0.2 mm superelastic wire by the foot or on spools:
   [Nexmetal](https://nexmetal.com/products/nitinol-superelastic-wire),
@@ -146,10 +187,9 @@ lay the wires in, and cure them all at once.
   Nitinol conducts about 50 times worse than copper, but at 2.44 GHz the current flows in a ≈ 9 µm skin, so the
   loss resistance of a quarter-wave arm is only 2–4 Ω against tens of ohms of radiation resistance. Estimates from
   skin depth; measure RSSI against copper on the same tag.
-- **Test (Stage 0):** two Hagalu and two Irulu with glued nitinol dipoles. Abrade the wire end just before gluing.
-  Compare RSSI at a fixed distance with copper, then bend the wire repeatedly and check it springs back and the
-  joint holds. If it passes, the build guide switches to glued nitinol, and the soldering iron is needed only if a
-  tag is reworked.
+- **Stage 0 test.** Use two Hagalu and two Irulu with glued nitinol dipoles. Abrade the wire end just before gluing.
+  Compare against glued copper at a fixed distance with the same geometry. Then compare a single wire with a dipole
+  using the same material. Repeat the bend and joint checks before choosing the wire for the build guide.
 
 ## Stage 2: v10, chip-scale (toward the CTT class, 40–50 mg)
 
@@ -168,25 +208,24 @@ lay the wires in, and cure them all at once.
 
 ## The battery tag's floor
 
-On Irulu the **cell is the floor**. A 337 (SR416) weighs 0.13 g, about half of today's tag, and it's the smallest
-common silver-oxide cell. It also lasts ≈ 57 days at 3 s, while most deployments need 1–3 weeks, so there's no reason
-to fit a bigger one. Flex and chip-scale parts can take the rest of the tag from ≈ 0.12 g down to ≈ 0.03–0.04 g, but
-the total can't go much below ≈ 0.16 g without a smaller cell.
+On the compact Irulu the **cell sets the mass floor**. A 337 (SR416) weighs about 0.13 g, about half of today's tag.
+The model gives ≈ 57 days at 0 dBm and 3 s, enough for typical 1–3 week deployments. A larger cell gives the +4 dBm
+variant more burst margin. Flex and chip-scale parts can bring the compact tag's electronics from ≈ 0.12 g to
+≈ 0.03–0.04 g, putting the long-term total around 0.16–0.17 g with a 337.
 
 ## Cost
 
 | | Now (per tag, parts + JLC placement) | Outlook |
 |---|---|---|
-| **Irulu** | ≈ €2.30 + cell | Close to the floor: the IN100 (≈ $2.60) is most of it. Flex adds a little. |
+| **Irulu** | ≈ €2.30 + cell | The IN100 (≈ $2.60) is most of it. The cell and choice of rigid or flex affect the total. |
 | **Hagalu** | ≈ €7 | The six photodiodes (≈ $0.87 each) are most of it. Fewer or cheaper cells is the lever. |
 
 The one-off fees (≈ €100 per order) are what dominate small orders; ordering 100+ tags spreads them.
 
 ## Ruled out
 
-- **0.4 mm FR4 as a halfway step.** JLC makes 0.4 mm boards only with ENIG and not as panels, which makes assembly
-  awkward, and it saves only a third of the board's mass. Go straight to flex.
+- **0.4 mm FR4 as a halfway step for Hagalu.** JLC makes 0.4 mm boards only with ENIG and not as panels, which
+  makes assembly awkward, and it saves only a third of the board's mass.
 - **A one-chip solar string (IXYS CPC1822).** Obsolete, in a heavy SOIC-8 package, and only ≈ 50 µA in direct sun.
 - **Boost converters and supercapacitors** on Hagalu. More parts and more mass than the photodiode string they'd
   replace.
-- **Bigger cells on Irulu** for routine use. A 337 already outlasts a typical deployment.

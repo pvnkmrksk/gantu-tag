@@ -79,6 +79,17 @@ Config Tool. The [build guide](guide.md) has the whole sequence.
   - **The tool takes the address byte-reversed.** To make scanners show `F6:AF:67:80:2E:FD`, type
     `FD:2E:80:67:AF:F6`. Check it on a scanner that shows addresses (iOS hides them; the NanoBeacon scanner app
     showed it).
+  - **Temperature in the status byte.** For a new Irulu bench tag, use its own serial in this command:
+
+    ```sh
+    python3 tools/new_findmy_tag.py irulu_NNN --temperature-status --xo-cap 12 --out-dir keys
+    ```
+
+    This writes a private key file and a `.findmy-temp.cfg` at 3 s and 0 dBm. The `--template` option
+    also accepts a prior single-network Find My temperature config. Load the file and run it in RAM on
+    programmer power with the cell removed. Verify that the 31-byte advert changes only at byte 6 when
+    the chip warms. Decode that byte as a signed integer times 0.5 °C. Import the new key in the tracker
+    and compare the full status byte in a Find My report with a local BLE capture before burning.
 - **Hubble** (checked on Hagalu-002 on 20 Nov 2026: decoded locally and seen in the Hubble app). No hardware change
   is needed.
   1. **Register the device with Hubble:** encryption **AES-128-EAX**, counter mode **DEVICE_UPTIME**, period exponent

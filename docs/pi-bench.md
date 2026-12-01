@@ -11,7 +11,12 @@ gantu-ble -l
 gantu-ble -d h03 h04 h05 h06 --record
 ```
 
-Each column shows the last packet time, RSSI, decoded temperature and raw BLE advertising bytes.
+The live view fits the terminal as it resizes. It shows numeric plot scales, the latest packet readings
+and running means over `--window` (120 seconds by default). Bold dashes scroll left over a faint, fixed
+grid shared by the BLE and phone light plots. The bottom labels show time relative to `now`.
+The interval axis uses a log₂ scale with tick labels at powers of two in seconds. A y-axis scale expands
+only when a reading exceeds it. Wider or taller panes show additional statistics and the raw BLE
+advertising bytes. Compact panes keep a summary for each tag where space allows.
 `--record` puts a private TSV and PNG beside each other in `~/blelog` on the Pi. Use the same command with
 `--plain` in a background job. On the Mac, run `gantu-ble --plot latest` to open the newest recording in your image
 viewer. The launcher saves the PNG in `~/Downloads/Gantu BLE`. Pass the exact TSV path instead of `latest` to open
@@ -56,6 +61,34 @@ Every 22 Nov bench recording from `~/blelog` (the `h03-h04-*` and `h05-*` TSVs w
 `dashboard/data/secrets/ble-captures/`, which the daily backup includes. The runs cited below are listed under
 **Saved BLE captures** in Flash history.
 
+## Restore a Hubble tag to Pi BLE logging
+
+Start with the `.hubble.key` named in the [tag register](tags.md) or an encrypted Gantumoote backup. If you have the
+matching verified NanoBeacon `.cfg`, compare its SHA-256 with the register. The original AES-128 key is in
+`txSetting.key0` and the rotation exponent is in the Hubble advertising set's `rot_exp`. The public template has its
+key zeroed. Hubble returns the key when it registers the device. Its existing-device API returns metadata and encryption
+settings. If the private originals are missing, ask Hubble Support whether it can recover the original key for the device
+UUID. [Hubble registration](https://hubble.com/docs/api-specification/register-new-devices),
+[device lookup](https://hubble.com/docs/api-specification/get-device), [support](https://hubble.com/docs/support).
+
+Check older private CAD project folders and programmer exports as well as `~/gantu-keys`. InPlay documents raw eFuse
+reads in NanoBeacon Config Tool’s **Advanced Debug Settings**. Reading is separate from **Burn/Program**. The guide
+does not document exporting a burned config or recovering its AES key, and key readback on Hagalu-002 is unverified.
+[InPlay NanoBeacon Config Tool guide, §2](https://core-electronics.com.au/attachments/localcontent/NanoBeacon_Config_Tool_User_Guide_EN_291424cc5a0.pdf#page=9).
+
+Keep the original key private. If you recover only the AES key, create the `.hubble.key` with the
+[Hubble config generator](programming.md#network-payloads), entering the original key at its hidden prompt and using
+the settings from the tag register. This step does not use the programmer. Copy the key file over SSH, then install it
+in `~/gantumoote/dashboard/data/secrets/tag-keys/` on the Pi with mode `0600`. The receiver reloads keys while it runs.
+Use `gantu-ble -l` to look up aliases. For Hagalu-002, run `gantu-ble -d h02 --plain` to verify that the Pi
+authenticates a live packet with the tag under light.
+
+Off the Pi’s local network, **Devices & connections → Save key** on a Hubble device can archive the recovered AES
+key over the dashboard’s HTTPS connection. That action writes to the Pi’s private `secrets/devices/` vault. The BLE
+monitor and recorder look for `.hubble.key` files under `secrets/tag-keys/`. Use a Pi shell to install the logger file,
+then verify reception. The dashboard’s existing tunnel serves HTTPS. [Raspberry Pi Connect](https://www.raspberrypi.com/documentation/services/connect.html)
+can provide a shell from another network once the Pi is linked to your account.
+
 ## Hagalu-003 and Hagalu-004 solar bench (22 November 2026)
 
 **Field candidate: Hagalu-004 (S6L, +4 dBm, programmed interval 6 s).** The programmed settings and
@@ -78,8 +111,11 @@ At 12.2–3.0 klx, Hagalu-004 had 23–30% longer median gaps and a 6–7 dB med
 changed as the lamp dimmed, which fits recharge-limited operation.
 
 At the brightest step both tags sent about every 2.1 s. That is faster than either programmed interval (3 s and
-6 s) and almost the same at 0 and +4 dBm. So each advert there came from a fresh start, and neither tag stayed on.
-The roadmap expected the IN100 to stay on in bright light. It didn't at the ramp's brightest step.
+6 s) and almost the same at 0 and +4 dBm. The best explanation is a fresh start for each advert. The first advert
+goes out right after startup, so a cycle that recharges and restarts in 2.1 s can beat the configured interval.
+The lamp's brightest step can recharge the reservoir quickly even if the first burst still drops it far enough
+to end the wake cycle. If light keeps the chip enabled across bursts, the configured interval governs instead.
+This run had no VCC or CHIP_EN trace to confirm the state transitions.
 
 At 1.59 klx, Hagalu-004 kept sending after Hagalu-003 was last heard at 19:37:23. Recharge alone predicts the
 opposite, because 003 spends less charge per advert. Two explanations fit:
@@ -164,6 +200,27 @@ Both had stable clusters around 3 s, with longer gaps mainly near multiples of 3
 The run establishes a same-lamp baseline. A matched dim-light ramp and cold starts are the tests
 for the different enable hold times. [Hagalu-006 flash record](tags.md#hagalu-006-find-my-s6-comparison-pilot).
 
+## Dual-network startup budget
+
+The 22 November lamp ramp shows that the timing problem changes with light. At about 23.6 klx both tags were heard about every 2.1 s, faster than either programmed interval. At 12.2, 6 and 3 klx, Hagalu-004 (+4 dBm / 6 s) had 23–30% longer median gaps and a 6–7 dB median RSSI lead over Hagalu-003 (0 dBm / 3 s). Across the window, 004 produced 237 receptions against 97 for 003. Each comparison changes both the settings and the individual tag, so it cannot isolate TX power, interval or placement. The 1.59 klx run also had only seven receptions across both tags. [Lamp ramp and window coverage](#observed-solar-reception-gaps).
+
+The saved 23 November daytime minute export gives a longer context. Hagalu-003, -004 and -006 recorded 1,125, 965 and 1,488 receptions respectively. Their medians of the last RSSI per reported minute were −71, −69 and −76 dBm. The saved 24 November plot through 08:55 CET shows 62, 53 and 73 receptions respectively, with gaps generally shortening during the morning window. These are receiver observations without matched lux or supply traces. To repeat the comparison, use the daily view in [Check BLE](#check-ble) for reception counts and last RSSI, and use the detailed captures and paired lux traces for packet intervals by light level.
+
+The TPS3831 starts the tag around 1.69 V. D2 and C5 let CHIP_EN stay up after the supervisor pulls its output low, so the first pair can transmit before the supervisor rearms. Using the existing solar model's 0 dBm charges, 3 µC for boot, 45–55 µF effective capacitance and negligible recharge during a back-to-back pair gives these estimates. [Hagalu circuit](../hagalu/README.md#circuit), [solar model](../hagalu/tools/solar_sim.py), [TPS3831 datasheet](https://www.ti.com/lit/ds/symlink/tps3831.pdf).
+
+| First wakeup at 0 dBm | Estimated VCC after the burst |
+| --- | ---: |
+| One three-channel advert | 1.26–1.34 V |
+| Two three-channel adverts | 0.90–1.05 V |
+| One three-channel and one single-channel advert | 1.12–1.23 V |
+| Two single-channel adverts | 1.35–1.41 V |
+
+Two three-channel adverts can take the chip below its 1.1 V recommended operating minimum even with the supervisor. These are estimates for immediate bursts at 0 dBm. The logger measures reception and RSSI and cannot supply the actual VCC minimum or +4 dBm charge. A 3 s offset could help a continuously powered chip recover between bursts. During a solar cold-start cycle, it can also put the second advert after CHIP_EN falls. [IN100 datasheet](https://www.inplay-tech.com/IN100_datasheet.pdf).
+
+For two three-channel bursts at the nominal release voltage, the model needs about **60 µF effective** to clear 1.1 V, or **73 µF effective** to leave a 1.2 V margin. With the fitted 45–55 µF effective estimate, reaching that 1.2 V margin would require about **1.84–1.99 V before boot**. If the first burst trips the supervisor, D2 blocks the low output from pulling CHIP_EN down directly. The second advert can therefore start within milliseconds while C5 is still charged. If the chip does then shut down and recover, the next cold start tries the same initial pair again. Catch both radio events together with VCC and CHIP_EN to distinguish a healthy pair, a missed second advert, and a stalled restart.
+
+Start a dual-network pilot with **one channel per set at 0 dBm** and allow the two sets to start together. Keep the existing single-network settings as the comparison. Change one variable at a time on the same board or swap the boards' positions under the lamp. Start from dark and record VCC and CHIP_EN together with raw BLE. Check that the first pair clears 1.2 V on VCC as a bench margin, both networks still get packets, and the next charge cycle recovers when the light is reduced. Then compare +4 dBm only if extra link margin matters. Use a regulated supply first for the optional [fixed-offset probe](in100-config.md#try-a-3-s-offset-between-two-6-s-sets).
+
 ## South-facing balcony run (24 November 2026)
 
 Hagalu-003, -004 and -006 spent the day on solar power on a south-facing balcony. The Pi recorded continuously from midnight through the 18:58 CET report cutoff. It first heard the three tags between 08:04 and 08:08 and last heard them between 16:20 and 16:24.
@@ -239,7 +296,35 @@ a transmit burst.
 The private plot, raw `i02` rows and status comparison are in the immutable `bench/` directory alongside the
 programmer files on the Pi. [Irulu-002 flash record](tags.md#irulu-002-find-my-pilot).
 
+**1 December 2026, end of the run.** The Pi received steady 3.0 s adverts until the tag left its range at 11:38
+CET. From 00:00 to 09:00 it caught 497–541 of the 600 adverts in each half hour. Find My reports continued until
+14:15:40 CET, 283 sightings since 21:44 CET on 30 November, and then stopped, although the dashboard kept fetching
+until 18:19 CET. The tag ran about 16.5 h. That evening the operator removed the 337 and measured 0.87 V across
+it, open circuit.
+
+At 3 s and +4 dBm the radio averages about 8.5 µA, so 16.5 h uses about 0.14 mAh, under 2 % of the cell's
+8.3 mAh. A healthy silver-oxide cell would still read about 1.55 V. Reading 0.87 V open circuit means the cell was
+emptied, which over 16.5 h takes about 0.5 mA, roughly 60 times the radio's draw. A leak of about 3 kΩ present from
+the start would do this. So would a brown-out lock after 14:15 that drew milliamps. The status byte carries
+temperature only, so the record cannot show when the drain began. The likely leak path is the silver epoxy on the
+negative contact, pressed toward the can's crimped edge while the UV glue cured.
+
+Later that evening the bare board ran from a fresh AA with a multimeter in series. The meter flickered to about
+150 µA at each advert, a varying average of the burst, and read 0 between adverts. It showed no steady draw. From
+21:32 to 21:33 CET the Pi received 19 adverts at 3.0 s and −45 to −53 dBm. The board has no static leak, and the
+radio survived. Three explanations remain: a leak on the cell itself, epoxy that bridged the cap to the can only
+while the cell was in place, or a lock that a fresh power-up clears. The operator then saw silver epoxy on the
+removed cell, which points to an epoxy leak between the cap and the can. The cell's self-discharge check and a
+scope measurement of the burst dip are pending.
+
 ## Program the next PCBA
+
+For a new Irulu Find My comparison tag, follow the [config generator steps](programming.md#network-payloads).
+Use the baseline tag's private `.cfg` with `--template` and pass the new interval with `--interval`.
+In **Devices & connections → Add OpenHaystack tag**, register the new tag's private key and set its status format
+to signed temperature at 0.5 °C per count. Copy the new `.keys` and `.cfg` to the Pi's private
+`~/gantumoote/dashboard/data/secrets/tag-keys/` directory with mode `0600`. Check that Flash history shows
+the new serial and config as prepared, and use `gantu-ble -l` to find its receiver alias.
 
 1. Read the variant printed under the board. In Gantumoote’s Flash history, select the next unburned tag and download its own config and key.
 2. Follow [the programmer steps](programming.md#steps). After a successful OTP write, save the tool’s emitted `nano_beacon_config.cfg` and the matching packet and raw dumps before running the tool again. On the Mac they appear in `~/Library/Logs/nanobeacon/`.

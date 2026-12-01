@@ -91,7 +91,11 @@ reports.
 
 ## Build your own
 
-The [build guide](docs/guide.md) walks through every step, with photos. In short:
+For a batch of 100 per form, the [flex build guide](flex100/README.md) includes the folded and straight Hagalu S6 layouts, the Irulu 337 battery mount, and the commands to check JLC stock and rebuild all three manufacturing packages.
+
+For the mixed flex Batch 1 order, use the [four-design panel checks](flex100/panel/README.md#verify-the-current-release) and [fabrication review](flex100/panel/review/batch1-review.md).
+
+The [v8.3 pilot build guide](docs/guide.md) walks through every step, with photos. In short:
 
 1. **Order** the files in [`order/`](order/) from JLCPCB: 0.6 mm, Panel by Customer, Standard PCBA, 2 assembled
    panels. One order gives 20 Hagalu and 16 Irulu tags.
@@ -122,12 +126,14 @@ Lighter first, then simpler, then cheaper. The full plan, with mass targets, is 
 | Stage | What | Hagalu | Irulu (with a 337) |
 |---|---|---|---|
 | **Now** | Bench work on the v8.3 pilots: mass split, Irulu bring-up, S6L/N6, a smaller C1, range; nitinol antenna wire and silver-epoxy joints instead of solder | 0.242 g measured | ≈ 0.25 g |
-| **v9** | Polyimide flex, antenna as a trace on a flex tail, thinner copper, 47 µF C1 if it tests well | ≈ 0.13–0.16 g | ≈ 0.19–0.20 g |
+| **v9** | S6 on polyimide flex with light sensing, scope pads, a glued wire and one printed antenna trial. Irulu gets separate 337 and larger-cell layouts. | ≈ 0.11 g ready to mount | ≈ 0.19–0.24 g with a 337 |
 | **v10** | IN100 in WLCSP (1.1 × 2.0 mm), 0201 parts; Irulu no bigger than its cell | ≈ 0.05–0.07 g | ≈ 0.16–0.17 g |
 
 On Irulu the 0.13 g cell is the floor; everything else can shrink to ≈ 0.03–0.04 g.
 
 ## Repository map
+
+For live PCB checks on macOS, see [Copperpour in Codex](docs/v8_handover.md#copperpour-in-codex).
 
 | Folder | What's in it |
 |---|---|
@@ -137,6 +143,8 @@ On Irulu the 0.13 g cell is the floor; everything else can shrink to ≈ 0.03–
 | [`panel/`](panel/) | The combined 0.6 mm JLC panel (KiKit layout, mixed-variant BOM/CPL) and its ordering README |
 | [`order/`](order/) | The exact files sent to JLCPCB, with a checksum |
 | [`configs/`](configs/) | Find My and Hubble config templates for InPlay's Config Tool: add your key |
+| [Three-byte Find My probe](docs/in100-config.md#send-a-held-reading-through-three-find-my-identities) | Send the high, middle and low bytes of one held reading through three Find My identities and reconstruct it from their reports |
+| [IN100 counter byte checks](docs/in100-config.md#select-the-middle-byte-of-a-24-bit-variable) | [Wire a button and run the GPIO2 counter in RAM](docs/in100-config.md#try-a-button-in-ram), then compare the native count with register or SRAM readings |
 | [`tools/`](tools/) | Make a tag's key and config (`new_findmy_tag.py`, `new_hubble_tag.py`); decode a Hubble advert (`hubble_decode.py`) |
 | [`docs/`](docs/) | [Build guide](docs/guide.md), [programming](docs/programming.md), [roadmap](docs/roadmap.md), [tag records](docs/tags.md), the v8 handover and build notes, photos, the logo |
 | [`site/`](site/) | The website ([publish it](site/publish.sh) to the `gh-pages` branch) |

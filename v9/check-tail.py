@@ -20,7 +20,7 @@ PROJECTS = (
 )
 
 
-def check_tail(source, cut_y, tail_references, kicad, work):
+def check_tail(source, cut_y, tail_references, kicad, work, *, pilot_irulu_planes=False):
     board = pcbnew.LoadBoard(str(source))
     cut = pcbnew.FromMM(cut_y)
     footprints = list(board.GetFootprints())
@@ -32,27 +32,39 @@ def check_tail(source, cut_y, tail_references, kicad, work):
         zone for zone in board.Zones()
         if zone.GetZoneName() == "Monopole ground return" and zone.GetNetname() == "GND"
     ]
-    if len(ground_planes) != 1 or not ground_planes[0].IsFilled():
+    if pilot_irulu_planes:
+        # The fabricated circular Irulu defines a ground pour on each face of
+        # the disc. Its original KiCad zones have no names.
+        ground_planes = [z for z in board.Zones() if z.GetNetname() == "GND" and not z.GetIsRuleArea()]
+        pilot_faces = {
+            layer for z in ground_planes if not z.GetZoneName()
+            for layer in z.GetLayerSet().Seq()
+        }
+        if pilot_faces != {pcbnew.F_Cu, pcbnew.B_Cu}:
+            sys.exit(f"{source.stem} must retain both pilot ground-plane faces")
+    if not ground_planes or not all(z.IsFilled() for z in ground_planes):
         sys.exit(f"{source.stem} needs a filled monopole ground plane")
-    if ground_planes[0].GetBoundingBox().GetBottom() >= cut:
+    if not pilot_irulu_planes and len(ground_planes) != 1:
+        sys.exit(f"{source.stem} has more than one named monopole ground plane")
+    if any(z.GetBoundingBox().GetBottom() >= cut for z in ground_planes):
         sys.exit(f"{source.stem} monopole ground plane extends into the cut")
 
     for footprint in footprints:
         if footprint.GetReference() in tail_references:
-            board.Remove(footprint)
+            board.Delete(footprint)
 
     tracks = list(board.GetTracks())
     for track in tracks:
         if isinstance(track, pcbnew.PCB_VIA):
             if track.GetPosition().y >= cut:
-                board.Remove(track)
+                board.Delete(track)
             continue
         if isinstance(track, pcbnew.PCB_ARC):
             sys.exit(f"{source.stem} uses arc tracks. Extend the cut check before use.")
 
         start, end = track.GetStart(), track.GetEnd()
         if start.y >= cut and end.y >= cut:
-            board.Remove(track)
+            board.Delete(track)
         elif start.y >= cut or end.y >= cut:
             x = start.x + (end.x - start.x) * (cut - start.y) / (end.y - start.y)
             intersection = pcbnew.VECTOR2I(round(x), cut)

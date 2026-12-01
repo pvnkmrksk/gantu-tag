@@ -1,0 +1,359 @@
+{
+ "name": "gantu_flex_batch1",
+ "panels": 4,
+ "frame": 2.5,
+ "frame_gap": 1.75,
+ "gap": 3.0,
+ "gap_x": 3.5062,
+ "gap_y": 1.971,
+ "backbone": 3.0,
+ "tab": 1.0,
+ "uniform_cell": true,
+ "designs": {
+  "HS": {
+   "pcb": "../hagalu-flat/hagalu_flat.kicad_pcb",
+   "label": "Hagalu S6 as fabricated (v8.3 layout), flat",
+   "tabs": {
+    "top": [
+     0.5
+    ],
+    "bottom": [
+     0.5
+    ],
+    "sides_at": [
+     0.834
+    ]
+   },
+   "labels": [
+    {
+     "text": "ಹಗಲು",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      90.9
+     ],
+     "size": 1.0
+    },
+    {
+     "text": "Gantu-tag",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      92.6
+     ],
+     "size": 0.62,
+     "thickness": 0.1
+    },
+    {
+     "text": "{n:02d}",
+     "layer": "B.SilkS",
+     "at": [
+      99.7,
+      94.4
+     ],
+     "size": 1.4,
+     "thickness": 0.21
+    },
+    {
+     "text": "pvnkmrksk",
+     "layer": "B.SilkS",
+     "at": [
+      100.25,
+      95.9
+     ],
+     "size": 0.55,
+     "thickness": 0.1
+    }
+   ],
+   "above": {
+    "text": "S6 {n:02d}",
+    "size": 1.1
+   },
+   "drop_texts": [
+    "S6",
+    "ANT"
+   ],
+   "symbols": [
+    {
+     "layer": "B.SilkS",
+     "at": [
+      101.1,
+      98.8
+     ],
+     "size": 0.9
+    }
+   ]
+  },
+  "HF": {
+   "pcb": "../hagalu-fold/hagalu_fold.kicad_pcb",
+   "label": "Hagalu S6 circuit in the fold layout",
+   "tabs": {
+    "top": [
+     0.5
+    ],
+    "bottom": [
+     0.5
+    ],
+    "sides_at": [
+     0.8
+    ]
+   },
+   "labels": [
+    {
+     "text": "ಹಗಲು",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      90.75
+     ],
+     "size": 1.0
+    },
+    {
+     "text": "Gantu-tag",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      92.25
+     ],
+     "size": 0.62,
+     "thickness": 0.1
+    },
+    {
+     "text": "{n:02d}",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      93.75
+     ],
+     "size": 1.2,
+     "thickness": 0.18
+    },
+    {
+     "text": "pvnkmrksk",
+     "layer": "B.SilkS",
+     "at": [
+      100.0,
+      95.0
+     ],
+     "size": 0.55,
+     "thickness": 0.1
+    }
+   ],
+   "above": {
+    "text": "S6F {n:02d}",
+    "size": 1.1
+   },
+   "drop_texts": [
+    "ANT"
+   ],
+   "symbols": [
+    {
+     "layer": "B.SilkS",
+     "at": [
+      101.2,
+      104.3
+     ],
+     "size": 0.9
+    }
+   ]
+  },
+  "IR": {
+   "pcb": "../irulu-v1/irulu_v1_flex.kicad_pcb",
+   "label": "Irulu V1 (fabricated circuit) with the cell-wall positive tongue",
+   "tabs": {
+    "top": [
+     0.5
+    ],
+    "bottom": [
+     0.5
+    ],
+    "sides_at": [
+     0.45,
+     0.856
+    ]
+   },
+   "labels": [
+    {
+     "text": "{n:02d}",
+     "layer": "F.SilkS",
+     "at": [
+      100.0,
+      95.1
+     ],
+     "size": 0.8,
+     "thickness": 0.13,
+     "angle": 90
+    }
+   ],
+   "above": {
+    "text": "V1 {n:02d}",
+    "size": 1.1
+   },
+   "drop_texts": [
+    "ANT"
+   ],
+   "symbols": [
+    {
+     "layer": "F.SilkS",
+     "at": [
+      102.6,
+      100.25
+     ],
+     "size": 0.8
+    }
+   ]
+  },
+  "IM": {
+   "pcb": "../irulu-motion/irulu_motion_flex.kicad_pcb",
+   "label": "Irulu motion prototype: V1 radio plus SW1, R2, R3, C3 to GPIO2",
+   "tabs": {
+    "top": [
+     0.5
+    ],
+    "bottom": [
+     0.5
+    ],
+    "sides_at": [
+     0.45,
+     0.856
+    ]
+   },
+   "labels": [
+    {
+     "text": "{n:02d}",
+     "layer": "F.SilkS",
+     "at": [
+      100.0,
+      95.1
+     ],
+     "size": 0.8,
+     "thickness": 0.13,
+     "angle": 90
+    }
+   ],
+   "above": {
+    "text": "V1M {n:02d}",
+    "size": 1.1
+   },
+   "drop_texts": [
+    "ANT"
+   ],
+   "symbols": [
+    {
+     "layer": "F.SilkS",
+     "at": [
+      102.6,
+      100.25
+     ],
+     "size": 0.8
+    }
+   ]
+  }
+ },
+ "rows": [
+  [
+   "HS",
+   "HS",
+   "HS",
+   "HS",
+   "HS",
+   "HS",
+   "HS",
+   "HS",
+   "HS"
+  ],
+  [
+   "HF",
+   "HF",
+   "HF",
+   "HF",
+   "HF",
+   "HF",
+   "HF",
+   "HF",
+   "HF"
+  ],
+  [
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR"
+  ],
+  [
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR"
+  ],
+  [
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR",
+   "IR"
+  ],
+  [
+   "IM",
+   "IM",
+   "IM",
+   "IM",
+   "IM",
+   "IM",
+   "IM",
+   "IM",
+   "IM"
+  ]
+ ],
+ "supervisor_split": {
+  "C2066667": {
+   "value": "TPS3831G18DQNR",
+   "per_panel": 7
+  },
+  "C2871539": {
+   "value": "TPS3831G18DQNT",
+   "per_panel": 11
+  }
+ },
+ "size": [
+  109,
+  190
+ ],
+ "tooling_holes": false,
+ "global_fiducials": false,
+ "frame_bottom": 9.0,
+ "credits": {
+  "qr": "https://github.com/pvnkmrksk/gantu-tag",
+  "qr_size": 6.9,
+  "lines": [
+   {
+    "text": "ಹಗಲು   ಇರುಳು",
+    "y": 2.4,
+    "size": 1.6
+   },
+   {
+    "text": "Hagalu and Irulu tags - made by pvnkmrksk / Pavan Kumar Kaushik",
+    "y": 5.1,
+    "size": 1.0
+   },
+   {
+    "text": "github.com/pvnkmrksk/gantu-tag - flex batch 1 - 2026",
+    "y": 7.2,
+    "size": 1.0
+   }
+  ]
+ }
+}
