@@ -1,22 +1,22 @@
 Unit,Design,Row,Centre X,Centre Y (up),Optional parts fitted,Description
-HS01,HS,1,8.28,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS02,HS,1,19.83,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS03,HS,1,31.39,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS04,HS,1,42.94,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS05,HS,1,54.50,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS06,HS,1,66.06,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS07,HS,1,77.61,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS08,HS,1,89.17,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HS09,HS,1,100.72,175.39,-,"Hagalu S6 as fabricated (v8.3 layout), flat"
-HF01,HF,2,8.28,145.40,-,Hagalu S6 circuit in the fold layout
-HF02,HF,2,19.83,145.40,-,Hagalu S6 circuit in the fold layout
-HF03,HF,2,31.39,145.40,-,Hagalu S6 circuit in the fold layout
-HF04,HF,2,42.94,145.40,-,Hagalu S6 circuit in the fold layout
-HF05,HF,2,54.50,145.40,-,Hagalu S6 circuit in the fold layout
-HF06,HF,2,66.06,145.40,-,Hagalu S6 circuit in the fold layout
-HF07,HF,2,77.61,145.40,-,Hagalu S6 circuit in the fold layout
-HF08,HF,2,89.17,145.40,-,Hagalu S6 circuit in the fold layout
-HF09,HF,2,100.72,145.40,-,Hagalu S6 circuit in the fold layout
+HS01,HS,1,8.28,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS02,HS,1,19.83,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS03,HS,1,31.39,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS04,HS,1,42.94,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS05,HS,1,54.50,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS06,HS,1,66.06,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS07,HS,1,77.61,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS08,HS,1,89.17,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HS09,HS,1,100.72,175.39,-,Hagalu S6 flat (TPS3839G18DBZR SOT-23-3 supervisor)
+HF01,HF,2,8.28,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF02,HF,2,19.83,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF03,HF,2,31.39,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF04,HF,2,42.94,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF05,HF,2,54.50,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF06,HF,2,66.06,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF07,HF,2,77.61,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF08,HF,2,89.17,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
+HF09,HF,2,100.72,145.40,-,Hagalu S6 fold (TPS3839G18DBZR SOT-23-3 supervisor)
 IR01,IR,3,8.28,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
 IR02,IR,3,19.83,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue
 IR03,IR,3,31.39,114.00,-,Irulu V1 (fabricated circuit) with the cell-wall positive tongue

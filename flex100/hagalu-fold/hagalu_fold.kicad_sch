@@ -1554,7 +1554,7 @@
 				)
 			)
 		)
-		(symbol "insect_tag:TPS3831DQN"
+		(symbol "insect_tag:TPS3839DBZ"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1568,7 +1568,7 @@
 					)
 				)
 			)
-			(property "Value" "TPS3831"
+			(property "Value" "TPS3839G18DBZR"
 				(at 0 -5.08 0)
 				(effects
 					(font
@@ -1576,7 +1576,7 @@
 					)
 				)
 			)
-			(property "Footprint" "insect_tag:Texas_X2SON-4_1x1mm_P0.65mm"
+			(property "Footprint" "insect_tag:Texas_SOT-23-3_DBZ"
 				(at 0 -7.62 0)
 				(effects
 					(font
@@ -1584,7 +1584,7 @@
 					) hide
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3839.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1600,7 +1600,7 @@
 					) hide
 				)
 			)
-			(property "ki_description" "Nanopower supervisor, push-pull active-low RESET, manual reset input (internal pull-up)"
+			(property "ki_description" "Nanopower supervisor, 1.67 V falling, 150 nA, 200 ms, push-pull active-low RESET, SOT-23-3 (DBZ)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1608,7 +1608,7 @@
 					) hide
 				)
 			)
-			(symbol "TPS3831DQN_0_1"
+			(symbol "TPS3839DBZ_0_1"
 				(rectangle
 					(start -8.89 3.81)
 					(end 8.89 -3.81)
@@ -1621,7 +1621,7 @@
 					)
 				)
 			)
-			(symbol "TPS3831DQN_1_1"
+			(symbol "TPS3839DBZ_1_1"
 				(pin power_in line
 					(at -11.43 1.27 0)
 					(length 2.54)
@@ -1632,25 +1632,7 @@
 							)
 						)
 					)
-					(number "4"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -11.43 -1.27 0)
-					(length 2.54)
-					(name "~{MR}"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1668,7 +1650,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1686,25 +1668,7 @@
 							)
 						)
 					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -3.81 -6.35 90)
-					(length 2.54)
-					(name "EP"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "5"
+					(number "1"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -2327,10 +2291,6 @@
 	(no_connect
 		(at 133.35 109.22)
 		(uuid "c66d602f-2a77-48ed-a744-a6ed7c2d12fc")
-	)
-	(no_connect
-		(at 64.77 143.51)
-		(uuid "22e00a81-0347-426c-aaa5-20bac866195e")
 	)
 	(wire
 		(pts
@@ -4617,7 +4577,7 @@
 		)
 	)
 	(symbol
-		(lib_id "insect_tag:TPS3831DQN")
+		(lib_id "insect_tag:TPS3839DBZ")
 		(at 76.2 142.24 0)
 		(unit 1)
 		(in_bom yes)
@@ -4633,7 +4593,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPS3831G18DQNR"
+		(property "Value" "TPS3839G18DBZR"
 			(at 71.12 148.59 0)
 			(effects
 				(font
@@ -4642,7 +4602,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "insect_tag:Texas_X2SON-4_1x1mm_P0.65mm"
+		(property "Footprint" "insect_tag:Texas_SOT-23-3_DBZ"
 			(at 76.2 142.24 0)
 			(effects
 				(font
@@ -4650,7 +4610,7 @@
 				) hide
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3831.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3839.pdf"
 			(at 76.2 142.24 0)
 			(effects
 				(font
@@ -4658,7 +4618,7 @@
 				) hide
 			)
 		)
-		(property "LCSC" "C2066667"
+		(property "LCSC" "C544505"
 			(at 76.2 142.24 0)
 			(effects
 				(font
@@ -4666,7 +4626,7 @@
 				) hide
 			)
 		)
-		(property "MPN" "TPS3831G18DQNR"
+		(property "MPN" "TPS3839G18DBZR"
 			(at 76.2 142.24 0)
 			(effects
 				(font
@@ -4690,20 +4650,14 @@
 				) hide
 			)
 		)
-		(pin "4"
+		(pin "3"
 			(uuid bb07f9d6-a6a3-41ab-8ccf-00fdc9993a85)
 		)
 		(pin "2"
-			(uuid 23c65b54-961b-43fc-bf9a-ee8b16ef4a63)
-		)
-		(pin "1"
 			(uuid 446522f0-811f-4b45-b05c-19fece8b751c)
 		)
-		(pin "3"
+		(pin "1"
 			(uuid 439b6070-b5ab-4962-8dc2-8289d78cb4af)
-		)
-		(pin "5"
-			(uuid 0c912049-b026-43eb-9e16-304a48ac9b1f)
 		)
 		(instances
 			(project "hagalu_fold"
@@ -6028,67 +5982,6 @@
 			(project "hagalu_fold"
 				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 72.39 148.59 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5f4600d3-f4a8-4a7f-94ce-3b015b8b5878")
-		(property "Reference" "#PWR013"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 72.39 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 148.59 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 148.59 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 72.39 148.59 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "hagalu_fold"
-				(path "/f96be150-7cb1-42f3-be2d-9a0674cea840"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)

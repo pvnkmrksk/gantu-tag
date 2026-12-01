@@ -45,4 +45,18 @@
       (pin power_in line (at -6.35 -6.35 90) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
       (pin power_in line (at -3.81 -6.35 90) (length 2.54) (name "EP" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
     ))
+  (symbol "TPS3839DBZ" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+    (property "Reference" "U" (at 0 5.08 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "TPS3839G18DBZR" (at 0 -5.08 0) (effects (font (size 1.27 1.27))))
+    (property "Footprint" "insect_tag:Texas_SOT-23-3_DBZ" (at 0 -7.62 0) (effects (font (size 1.27 1.27)) hide))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3839.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_keywords" "supervisor reset" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (property "ki_description" "Nanopower supervisor, 1.67 V falling, 150 nA, 200 ms, push-pull active-low RESET, SOT-23-3 (DBZ)" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+    (symbol "TPS3839DBZ_0_1"
+      (rectangle (start -8.89 3.81) (end 8.89 -3.81) (stroke (width 0.254) (type default)) (fill (type background))))
+    (symbol "TPS3839DBZ_1_1"
+      (pin power_in line (at -11.43 1.27 0) (length 2.54) (name "VDD" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+      (pin output line (at 11.43 1.27 180) (length 2.54) (name "~{RESET}" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+      (pin power_in line (at -6.35 -6.35 90) (length 2.54) (name "GND" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+    ))
 )

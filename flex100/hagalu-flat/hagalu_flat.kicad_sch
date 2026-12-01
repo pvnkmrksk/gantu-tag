@@ -1043,7 +1043,7 @@
           (effects
             (font
               (size 1.016 1.016)))))))
-  (symbol "insect_tag:TPS3831DQN"
+  (symbol "insect_tag:TPS3839DBZ"
     (pin_names
       (offset 1.016))
     (in_bom yes)
@@ -1053,18 +1053,18 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "TPS3831"
+    (property "Value" "TPS3839G18DBZR"
       (at 0 -5.08 0)
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "insect_tag:Texas_X2SON-4_1x1mm_P0.65mm"
+    (property "Footprint" "insect_tag:Texas_SOT-23-3_DBZ"
       (at 0 -7.62 0)
       (effects
         (font
           (size 1.27 1.27))
         hide))
-    (property "Datasheet" "~"
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3839.pdf"
       (at 0 0 0)
       (effects
         (font
@@ -1076,13 +1076,13 @@
         (font
           (size 1.27 1.27))
         hide))
-    (property "ki_description" "Nanopower supervisor, push-pull active-low RESET, manual reset input (internal pull-up)"
+    (property "ki_description" "Nanopower supervisor, 1.67 V falling, 150 nA, 200 ms, push-pull active-low RESET, SOT-23-3 (DBZ)"
       (at 0 0 0)
       (effects
         (font
           (size 1.27 1.27))
         hide))
-    (symbol "TPS3831DQN_0_1"
+    (symbol "TPS3839DBZ_0_1"
       (rectangle
         (start -8.89 3.81)
         (end 8.89 -3.81)
@@ -1091,7 +1091,7 @@
           (type default))
         (fill
           (type background))))
-    (symbol "TPS3831DQN_1_1"
+    (symbol "TPS3839DBZ_1_1"
       (pin power_in line
         (at -11.43 1.27 0)
         (length 2.54)
@@ -1099,18 +1099,7 @@
           (effects
             (font
               (size 1.016 1.016))))
-        (number "4"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin input line
-        (at -11.43 -1.27 0)
-        (length 2.54)
-        (name "~{MR}"
-          (effects
-            (font
-              (size 1.016 1.016))))
-        (number "2"
+        (number "3"
           (effects
             (font
               (size 1.016 1.016)))))
@@ -1121,7 +1110,7 @@
           (effects
             (font
               (size 1.016 1.016))))
-        (number "1"
+        (number "2"
           (effects
             (font
               (size 1.016 1.016)))))
@@ -1132,18 +1121,7 @@
           (effects
             (font
               (size 1.016 1.016))))
-        (number "3"
-          (effects
-            (font
-              (size 1.016 1.016)))))
-      (pin power_in line
-        (at -3.81 -6.35 90)
-        (length 2.54)
-        (name "EP"
-          (effects
-            (font
-              (size 1.016 1.016))))
-        (number "5"
+        (number "1"
           (effects
             (font
               (size 1.016 1.016)))))))
@@ -1689,26 +1667,23 @@
   (pin "1" (uuid 7116f0f9-91ef-436e-8614-9528ed2bd3af))
   (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "#PWR10") (unit 1))))
 )
-(symbol (lib_id "insect_tag:TPS3831DQN") (at 76.2 142.24 0) (unit 1)
+(symbol (lib_id "insect_tag:TPS3839DBZ") (at 76.2 142.24 0) (unit 1)
   (in_bom yes) (on_board yes) (dnp no)
   (uuid ee784499-ddca-4e96-aa0c-d6c0e87da355)
   (property "Reference" "U2" (at 71.12 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "TPS3831G18DQNR" (at 71.12 148.59 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "insect_tag:Texas_X2SON-4_1x1mm_P0.65mm" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Datasheet" "~" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
-  (property "LCSC" "C2066667" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
-  (property "MPN" "TPS3831G18DQNR" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Value" "TPS3839G18DBZR" (at 71.12 148.59 0) (effects (font (size 1.27 1.27)) (justify left)))
+  (property "Footprint" "insect_tag:Texas_SOT-23-3_DBZ" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
+  (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps3839.pdf" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
+  (property "LCSC" "C544505" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
+  (property "MPN" "TPS3839G18DBZR" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
   (property "Manufacturer" "Texas Instruments" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
   (property "Note" "Start detector: releases 200 ms after VCC passes 1.67 V (S6)" (at 76.2 142.24 0) (effects (font (size 1.27 1.27)) hide))
-  (pin "4" (uuid bb07f9d6-a6a3-41ab-8ccf-00fdc9993a85))
-  (pin "2" (uuid 23c65b54-961b-43fc-bf9a-ee8b16ef4a63))
-  (pin "1" (uuid 446522f0-811f-4b45-b05c-19fece8b751c))
-  (pin "3" (uuid 439b6070-b5ab-4962-8dc2-8289d78cb4af))
-  (pin "5" (uuid 0c912049-b026-43eb-9e16-304a48ac9b1f))
+  (pin "3" (uuid bb07f9d6-a6a3-41ab-8ccf-00fdc9993a85))
+  (pin "2" (uuid 446522f0-811f-4b45-b05c-19fece8b751c))
+  (pin "1" (uuid 439b6070-b5ab-4962-8dc2-8289d78cb4af))
   (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "U2") (unit 1))))
 )
 (wire (pts (xy 64.77 140.97) (xy 59.69 140.97)) (stroke (width 0) (type default)) (uuid d6c257fb-cd52-4501-ba9e-c09de502997a))
-(no_connect (at 64.77 143.51) (uuid 1a9ed37b-fd1f-4c7c-a636-ce20e1c287e7))
 (wire (pts (xy 87.63 140.97) (xy 90.17 140.97)) (stroke (width 0) (type default)) (uuid 5cc0ced6-c28d-459f-b872-0e4c751bdf51))
 (label "RST" (at 90.17 140.97 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid f8bc4de2-d7f5-4465-ad2e-e7f648653f12))
 (wire (pts (xy 69.85 148.59) (xy 69.85 151.13)) (stroke (width 0) (type default)) (uuid 25618498-a0ae-4566-99a6-3b7cb1287ecc))
@@ -1721,17 +1696,6 @@
   (property "Datasheet" "~" (at 69.85 151.13 0) (effects (font (size 1.27 1.27)) hide))
   (pin "1" (uuid 3bd77895-0754-4cf5-a7be-a0f12e34511f))
   (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "#PWR11") (unit 1))))
-)
-(wire (pts (xy 72.39 148.59) (xy 72.39 151.13)) (stroke (width 0) (type default)) (uuid c55ff406-6b01-4baa-951b-1a728e0b63e7))
-(symbol (lib_id "power:GND") (at 72.39 151.13 0) (unit 1)
-  (in_bom no) (on_board yes) (dnp no)
-  (uuid 1fc62fe7-99c8-482d-8b60-fe28285667b1)
-  (property "Reference" "#PWR12" (at 72.39 156.21 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Value" "GND" (at 72.39 154.94 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 72.39 151.13 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Datasheet" "~" (at 72.39 151.13 0) (effects (font (size 1.27 1.27)) hide))
-  (pin "1" (uuid 378a4663-97be-48c8-ad19-173a19284a0a))
-  (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "#PWR12") (unit 1))))
 )
 (wire (pts (xy 59.69 140.97) (xy 59.69 138.43)) (stroke (width 0) (type default)) (uuid 60c8827c-e929-4dce-9c92-a4fb2e17f5b9))
 (symbol (lib_id "power:VCC") (at 59.69 138.43 0) (unit 1)
@@ -1819,35 +1783,6 @@
   (property "Datasheet" "~" (at 166.37 162.56 0) (effects (font (size 1.27 1.27)) hide))
   (pin "1" (uuid d17439ad-bc9c-4e8e-9095-2d0ad1a24500))
   (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "#PWR15") (unit 1))))
-)
-(symbol (lib_id "Device:R") (at 139.7 132.08 90) (unit 1)
-  (in_bom no) (on_board yes) (dnp yes)
-  (uuid d8cb52ff-dc45-4d80-acb2-4a4a38633519)
-  (property "Reference" "R1" (at 137.16 128.27 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Value" "1M" (at 137.16 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
-  (property "Footprint" "insect_tag:R_0402_1005Metric" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Datasheet" "~" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "LCSC" "C26083" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "MPN" "0402WGF1004TCE" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Manufacturer" "UNI-ROYAL" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Note" "N6 only: CHIP_EN pull-up from VCC" (at 139.7 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (pin "1" (uuid dd931dfb-09d9-4d43-b10e-37a4312d34fd))
-  (pin "2" (uuid a45be44f-b5c4-4742-a82b-6adc82987bf6))
-  (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "R1") (unit 1))))
-)
-(wire (pts (xy 135.89 132.08) (xy 130.81 132.08)) (stroke (width 0) (type default)) (uuid 40d2fa1b-2329-4655-8eb5-a0474a983993))
-(wire (pts (xy 143.51 132.08) (xy 146.05 132.08)) (stroke (width 0) (type default)) (uuid a93b4baa-daf2-4237-a8d3-27c94785d971))
-(label "EN" (at 146.05 132.08 0) (fields_autoplaced) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid b50daf57-b0ac-423f-8b2b-ae0b66573e79))
-(wire (pts (xy 130.81 132.08) (xy 130.81 129.54)) (stroke (width 0) (type default)) (uuid c0ec5954-c6b7-4d0a-8e55-5a18032dd2a8))
-(symbol (lib_id "power:VCC") (at 130.81 129.54 0) (unit 1)
-  (in_bom no) (on_board yes) (dnp no)
-  (uuid b59f96e0-2583-4c44-98de-603ce9144cbb)
-  (property "Reference" "#PWR16" (at 130.81 132.08 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Value" "VCC" (at 130.81 125.73 0) (effects (font (size 1.27 1.27))))
-  (property "Footprint" "" (at 130.81 129.54 0) (effects (font (size 1.27 1.27)) hide))
-  (property "Datasheet" "~" (at 130.81 129.54 0) (effects (font (size 1.27 1.27)) hide))
-  (pin "1" (uuid 20bda23d-1415-4760-b0e8-94b1b0869ef3))
-  (instances (project "hagalu_flat" (path "/f96be150-7cb1-42f3-be2d-9a0674cea840" (reference "#PWR16") (unit 1))))
 )
 (symbol (lib_id "Device:Antenna") (at 228.6 76.2 0) (unit 1)
   (in_bom no) (on_board yes) (dnp no)

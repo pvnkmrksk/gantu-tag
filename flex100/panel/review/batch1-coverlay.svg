@@ -2,7 +2,7 @@
 <svg aria-labelledby="title desc" font-family="sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 302" role="img">
   <title id="title">Minimum coverlay opening to a foreign-net trace</title>
   <desc id="desc">For each board, the dot marks the drawn opening. The diamond marks expansion to at least 0.10 mm. The dashed line shows the 0.15 mm JLC spacing. Counts show apertures below that spacing.</desc>
-  <metadata>{"HS": "4840de39d566e30d49967efb89ba34120032bccf390f096a6a90139691a236c1", "HF": "4840de39d566e30d49967efb89ba34120032bccf390f096a6a90139691a236c1", "IR": "4840de39d566e30d49967efb89ba34120032bccf390f096a6a90139691a236c1", "IM": "4840de39d566e30d49967efb89ba34120032bccf390f096a6a90139691a236c1"}</metadata>
+  <metadata>{"HS": "f787a5f527bf3c215a2eb1439b8abaf06072f4b407677b9a1a4a9405dc2348e5", "HF": "f787a5f527bf3c215a2eb1439b8abaf06072f4b407677b9a1a4a9405dc2348e5", "IR": "f787a5f527bf3c215a2eb1439b8abaf06072f4b407677b9a1a4a9405dc2348e5", "IM": "f787a5f527bf3c215a2eb1439b8abaf06072f4b407677b9a1a4a9405dc2348e5"}</metadata>
   <rect x="0" y="0" width="750" height="302" fill="white" />
   <text x="16" y="27" font-size="19" fill="#172e36" font-weight="bold">Minimum distance to a foreign-net trace (mm)</text>
   <circle cx="22" cy="52" r="5" fill="#156a72" />
@@ -22,12 +22,12 @@
   <line x1="462.40000000000003" x2="224.39999999999998" y1="107" y2="107" stroke="#788e94" stroke-width="2" />
   <circle cx="462.40000000000003" cy="107" r="5" fill="#156a72" />
   <polygon points="224.39999999999998,100 231.39999999999998,107 224.39999999999998,114 217.39999999999998,107" fill="#a75324" />
-  <text x="545" y="112" font-size="14" fill="#172e36">2/60 drawn · 13/60 expanded</text>
+  <text x="545" y="112" font-size="14" fill="#172e36">2/58 drawn · 12/58 expanded</text>
   <text x="16" y="158" font-size="14" fill="#172e36">Hagalu folded</text>
-  <line x1="466.446" x2="228.446" y1="153" y2="153" stroke="#788e94" stroke-width="2" />
-  <circle cx="466.446" cy="153" r="5" fill="#156a72" />
-  <polygon points="228.446,146 235.446,153 228.446,160 221.446,153" fill="#a75324" />
-  <text x="545" y="158" font-size="14" fill="#172e36">1/64 drawn · 18/64 expanded</text>
+  <line x1="527.85" x2="289.61199999999997" y1="153" y2="153" stroke="#788e94" stroke-width="2" />
+  <circle cx="527.85" cy="153" r="5" fill="#156a72" />
+  <polygon points="289.61199999999997,146 296.61199999999997,153 289.61199999999997,160 282.61199999999997,153" fill="#a75324" />
+  <text x="545" y="158" font-size="14" fill="#172e36">0/62 drawn · 16/62 expanded</text>
   <text x="16" y="204" font-size="14" fill="#172e36">Irulu V1</text>
   <line x1="510.0" x2="272.0" y1="199" y2="199" stroke="#788e94" stroke-width="2" />
   <circle cx="510.0" cy="199" r="5" fill="#156a72" />
