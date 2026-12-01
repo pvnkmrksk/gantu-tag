@@ -1,15 +1,16 @@
 gantu-tag
-Copyright (C) 2026 Pavan Kumar Kaushik
+Copyright (C) 2026 Pavan Kumar Kaushik and Edward Hurme
+Authors: Pavan Kumar Kaushik (https://github.com/pvnkmrksk), Edward Hurme (https://github.com/ehurme)
 Source Location: https://github.com/pvnkmrksk/gantu-tag
 
 gantu-tag is open hardware, documentation and software that must stay open. Anyone may use,
 study, change, make, sell and share it, commercially or not, on two conditions that carry on to
 everything made from it:
 
-  1. Credit. Keep this notice, and credit the author wherever the work or anything made from it
+  1. Credit. Keep this notice, and credit the authors wherever the work or anything made from it
      is published, shown or sold:
 
-         Based on gantu-tag by Pavan Kumar Kaushik, https://github.com/pvnkmrksk/gantu-tag
+         Based on gantu-tag by Pavan Kumar Kaushik and Edward Hurme, https://github.com/pvnkmrksk/gantu-tag
 
   2. Share alike. Release what you make from it under the same licence, with its source.
 

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use gantu-tag hardware, designs, documentation or software, please cite it as below."
+title: "gantu-tag"
+abstract: "Open, tiny Bluetooth LE tracking tags for insects (Hagalu Gantu and Irulu Gantu) built on the InPlay IN100 for Apple Find My and Hubble Network."
+authors:
+  - family-names: Kaushik
+    given-names: Pavan Kumar
+    alias: pvnkmrksk
+    affiliation: "Max Planck Institute of Animal Behavior, Konstanz"
+    orcid: "https://orcid.org/0000-0002-9431-3993"
+    website: "https://github.com/pvnkmrksk"
+  - family-names: Hurme
+    given-names: Edward
+    alias: ehurme
+    affiliation: "Max Planck Institute of Animal Behavior, Konstanz"
+    orcid: "https://orcid.org/0000-0002-2936-2449"
+    website: "https://github.com/ehurme"
+repository-code: "https://github.com/pvnkmrksk/gantu-tag"
+url: "https://pvnkmrksk.github.io/gantu-tag/"
+license:
+  - CERN-OHL-S-2.0
+  - CC-BY-SA-4.0
+  - AGPL-3.0-or-later
+keywords:
+  - open-hardware
+  - bio-logging
+  - insect-tracking
+  - bluetooth-low-energy
+  - in100
+  - openhaystack
+  - hubble-network

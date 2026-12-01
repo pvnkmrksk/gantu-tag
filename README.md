@@ -180,15 +180,22 @@ spread over however many tags you order. The first order (5 bare panels, 2 assem
 **€250–280 before shipping and VAT**. Most of the cost is the IN100 (≈ $2.60) and, on Hagalu, the six photodiodes
 (≈ $0.87 each). The JLC cart is the real number.
 
+## Citation
+
+**gantu-tag** is designed by [Pavan Kumar Kaushik](https://github.com/pvnkmrksk) and
+[Edward Hurme](https://github.com/ehurme) (Max Planck Institute of Animal Behavior, Konstanz). If you use the
+hardware, designs, documentation or software in research or a publication, please cite it using
+[`CITATION.cff`](CITATION.cff) (or GitHub's **Cite this repository** button).
+
 ## Licence
 
 **Open, and it has to stay open.** You can use, change, build, sell and share all of it, commercially or not, on two
 conditions that pass on to everything made from it:
 
-1. **Credit the author.** Keep the [`NOTICE`](NOTICE) file and credit the work wherever you publish, show or sell
+1. **Credit the authors.** Keep the [`NOTICE`](NOTICE) file and credit the work wherever you publish, show or sell
    it or anything made from it:
 
-   > Based on gantu-tag by Pavan Kumar Kaushik, https://github.com/pvnkmrksk/gantu-tag
+   > Based on gantu-tag by [Pavan Kumar Kaushik](https://github.com/pvnkmrksk) and [Edward Hurme](https://github.com/ehurme), https://github.com/pvnkmrksk/gantu-tag
 
 2. **Share alike.** Release what you make from it under the same licence, with its source.
 
