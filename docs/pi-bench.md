@@ -218,6 +218,27 @@ From the Gantumoote checkout on the Pi, use the [day analysis command](https://g
 /usr/bin/python3 -m dashboard.ble_analysis 2026-11-24 --tags h01 h03 h04 h05 h06 --compare h03 h04 h06
 ```
 
+## Irulu-002 battery assembly and live verification
+
+**30 November 2026.** The cell's positive side was pressed against a solder bump on the board. A small amount
+of silver epoxy formed the negative contact, with the aim of lowering contact resistance. With pressure still
+applied, the operator cured UV glue to hold the cell in position and maintain pressure against the positive
+contact. Contact resistance and clamping force were unmeasured.
+
+Assembly was fiddly. The operator had to keep the cell seated and under pressure while repeatedly glancing at the
+Pi to see if the tag was still transmitting. `gantu-ble -d i02` shows the live packets. A received packet confirmed
+that the tag had power and was advertising at that moment. Gaps in reception alone could not identify which contact
+or part of the radio path had interrupted reception.
+
+The saved Pi trace shows earlier multi-minute reception gaps and erratic temperature codes. In the last hour
+through 01:11 CET on 1 December, the Pi received 1,001 adverts with a median gap of 3.008 s and a longest gap
+of 12.0 s. Decoded temperature stayed at 11.5–12.5 °C. Of 54 Find My observation times in the saved window,
+53 had a Pi packet within ±10 s with the same status byte. The trace provides no direct measurement of VCC during
+a transmit burst.
+
+The private plot, raw `i02` rows and status comparison are in the immutable `bench/` directory alongside the
+programmer files on the Pi. [Irulu-002 flash record](tags.md#irulu-002-find-my-pilot).
+
 ## Program the next PCBA
 
 1. Read the variant printed under the board. In Gantumoote’s Flash history, select the next unburned tag and download its own config and key.

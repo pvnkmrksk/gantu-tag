@@ -4,6 +4,19 @@ What each programmed tag carries, so a burned tag can be traced back to its conf
 files hold secrets: they stay in the private key folder (`$GANTU_KEYS`; keep a backup) and never go into this repo.
 The hash identifies the exact file.
 
+## Irulu-002 (Find My pilot)
+
+| | |
+|---|---|
+| Board | Irulu, V1/V2 marking unrecorded |
+| Network | Apple Find My, OpenHaystack static key, temperature in the status byte (signed × 0.5 °C) |
+| Prepared config | `irulu_002.findmy-temp.cfg`, 2 s, +4 dBm, XO capacitor code 12 |
+| Prepared config SHA-256 | `eb05018ec4a3e08daf60f72a2881a6ecbad2811c863e0c54aadea28b19296d07` |
+| OTP record | Operator confirmed the burn. NanoBeacon saved the export on 30 Nov 2026 at 21:50:10 CET. Interval **3 s**, TX power **+4 dBm**, XO capacitor code 12. The interval is the only setting that differs from the prepared config. Chip readback is unverified. |
+| Programmer output SHA-256 | `9f1dbda759421bbf11f91403de8f080c01fa69b0f9f04f1d34ecb0247b0a5c41` |
+| Bench test | See [battery assembly and live verification](pi-bench.md#irulu-002-battery-assembly-and-live-verification). |
+| Archive | Gantumoote Flash history on the Pi. The OTP record, exact config, packet and raw dumps, filtered Pi BLE capture, Find My status comparison, plot, and SHA-256 manifests are immutable. |
+
 ## Irulu-001 (Find My baseline)
 
 | | |
