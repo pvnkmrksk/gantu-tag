@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irulu-002 battery assembly and live BLE checks · gantu-tag lab record</title>
+<meta name="description" content="A pressure-held Irulu battery assembly with a solder bump, silver epoxy, UV glue, and live BLE checks on a Raspberry Pi.">
+<link rel="icon" type="image/svg+xml" href="../img/gantu.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="guide lab-record">
+<nav><div class="wrap">
+  <a class="brand" href="../"><img src="../img/gantu.svg" alt="">gantu-tag</a>
+  <div class="links"><a href="../#lab-records">Lab records</a><a href="https://github.com/pvnkmrksk/gantumoote" class="opt">Gantumoote</a></div>
+</div></nav>
+<header><div class="wrap">
+  <p class="say">Lab record · <time datetime="2026-11-30">30 November 2026</time></p>
+  <h1>Irulu-002 battery assembly and live BLE checks</h1>
+  <p class="lede">A pressure-held cell, a fiddly cure, and a Pi watching for adverts.</p>
+</div></header>
+<main>
+<section><div class="wrap">
+  <h2>Holding the battery in place</h2>
+  <p>The cell’s positive side pressed against a solder bump on the board. A small dab of silver epoxy formed the negative contact, with the aim of lowering contact resistance. UV glue cured while pressure held the cell in place, keeping it seated against the positive contact after release. Contact resistance and clamping force were unmeasured.</p>
+  <p>The fiddly part was keeping the cell aligned under pressure while repeatedly glancing at the Pi to see whether the tag was still transmitting. A received packet confirmed the tag had power and was advertising at that moment. Gaps could come from the contact, the tag, or the radio path.</p>
+  <pre><code class="language-sh">gantu-ble -d i02</code></pre>
+</div></section>
+<section><div class="wrap">
+  <h2>What the Pi and Find My heard</h2>
+  <div class="figs"><figure>
+    <a href="2026-11-30-irulu-ble-summary.png"><img src="2026-11-30-irulu-ble-summary.png" width="1440" height="600" alt="Pi reception gaps in the final hour had a median of 3.008 seconds and a maximum of 12.0 seconds. 53 of 54 Find My observation times matched a nearby Pi packet."></a>
+    <figcaption>Pi reception gaps use the final hour of the capture. Find My matches use the full capture window.</figcaption>
+  </figure></div>
+  <p>The programmer export was set to 3 s at +4 dBm. The earlier capture had multi-minute reception gaps and erratic temperature codes. In the final hour through 01:11 CET on 1 December, the Pi received 1,001 adverts and decoded temperatures of 11.5–12.5 °C. Across the saved capture, 53 of 54 Find My observation times had a Pi packet within ±10 s carrying the exact same status byte.</p>
+  <p>The bench capture measured reception and decoded status. VCC during a transmit burst remains unmeasured.</p>
+</div></section>
+</main>
+<footer><div class="wrap">gantu-tag by Pavan Kumar Kaushik · <a href="../#lab-records">Lab records</a></div></footer>
+</body>
+</html>
