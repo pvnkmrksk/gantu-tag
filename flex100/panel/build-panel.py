@@ -355,6 +355,7 @@ def main():
     fab.mkdir(parents=True)
     board = k.LoadBoard(str(out_pcb))
     ox, oy = 0.0, float(height)
+    cpl_offsets = cfg.get('cpl_rotation_offsets', {})
     bom, cpl = defaultdict(list), []
     for fp in board.GetFootprints():
         if fp.IsDNP() or fp.IsExcludedFromPosFiles() or fp.IsExcludedFromBOM():
@@ -363,8 +364,9 @@ def main():
         if not lcsc:
             raise ValueError(f'{fp.GetReference()} has no LCSC code')
         pos = fp.GetPosition()
+        rot = (fp.GetOrientationDegrees() + float(cpl_offsets.get(lcsc, 0.0))) % 360
         cpl.append([fp.GetReference(), f'{k.ToMM(pos.x) - ox:.3f}', f'{oy - k.ToMM(pos.y):.3f}', 'T',
-                    f'{fp.GetOrientationDegrees() % 360:.1f}'])
+                    f'{rot:.1f}'])
         bom[(fp.GetValue(), fp.GetFPIDAsString().split(':')[-1], lcsc)].append(fp.GetReference())
     with open(fab / 'CPL.csv', 'w', newline='') as f:
         w = csv.writer(f); w.writerow(['Designator', 'Mid X', 'Mid Y', 'Layer', 'Rotation'])

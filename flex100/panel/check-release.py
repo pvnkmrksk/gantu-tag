@@ -109,7 +109,8 @@ def check_unit_nets(config, archive, work):
     return part_codes
 
 
-def check_assembly(board, fab, work, part_codes):
+def check_assembly(board, fab, work, part_codes, cpl_offsets=None):
+    cpl_offsets = cpl_offsets or {}
     positions = work / "positions.csv"
     run_kicad("pcb", "export", "pos", "--format", "csv", "--units", "mm",
               "--use-drill-file-origin", "--exclude-dnp", "-o", positions, board)
@@ -132,7 +133,8 @@ def check_assembly(board, fab, work, part_codes):
             if not math.isclose(float(p["Pos" + axis]), float(row["Mid " + axis]),
                                 rel_tol=0, abs_tol=0.00050051):
                 raise ValueError(f"{ref}: CPL {axis} differs from board origin/position")
-        error = (float(row["Rotation"]) - float(p["Rot"]) + 180) % 360 - 180
+        expected_rot = float(p["Rot"]) + float(cpl_offsets.get(bom[ref]["LCSC"], 0.0))
+        error = (float(row["Rotation"]) - expected_rot + 180) % 360 - 180
         if not math.isclose(error, 0, abs_tol=0.050001) or row["Layer"] != "T" or p["Side"] != "top":
             raise ValueError(f"{ref}: placement rotation or assembly side differs")
         if (bom[ref]["Comment"], bom[ref]["Footprint"]) != (p["Val"], p["Package"]):
@@ -161,7 +163,7 @@ def main():
             raise ValueError("Panel DRC reported findings")
         print("Saved panel DRC: zero violations and zero unconnected items under the configured rules.")
         part_codes = check_unit_nets(config, archive, work)
-        check_assembly(board, args.archive.parent, work, part_codes)
+        check_assembly(board, args.archive.parent, work, part_codes, config.get("cpl_rotation_offsets", {}))
 
 
 if __name__ == "__main__":
