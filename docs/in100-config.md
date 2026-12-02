@@ -217,11 +217,18 @@ Hagalu's solar design can cold-start for each advert in dim light, so two interv
 
 ### Irulu-003 OTP startup
 
+![Irulu-003 OTP startup plot of Find My and authenticated Hubble reception](../site/lab-records/2026-12-02-irulu-003-otp-startup.png)
+
 On 2 December 2026, following the OTP burn, the keyed Pi log first received Find My at 05:05:48.143 CET and Hubble at 05:06:07.094 CET. The gap was 18.951 s. The Hubble packet authenticated with the configured key and carried advertising count 1.
 
 With a raw HCI capture already running, the operator cycled power on the burned tag. The first received Find My packet was at 05:07:12.387550 CET. The first authenticated Hubble packet came 37.972 s later and carried count 2. The raw startup window contained no count-0 Hubble packet, no packet authenticating with the all-zero key, and no earlier unmatched Hubble service packet from the same address. Counts 0 and 1 were absent from the capture, so the trace leaves the timing of the first physical Hubble transmission open. The time reference is the first packet heard by the Pi, with no electrical power-on signal or VCC trace.
 
-The raw capture, timing summary and plot are private in the Pi's immutable burn archive. [Irulu-003 flash record](tags.md#irulu-003-dual-network-pilot).
+Both advertising sets were received with the radio configured for **+4 dBm**. The assembled tag with its wire antenna is shown on the scale at **0.273 g** and alongside a millimetre ruler.
+
+<a href="../site/lab-records/2026-12-02-irulu-003-scale.jpg"><img src="../site/lab-records/2026-12-02-irulu-003-scale.jpg" width="250" alt="Irulu-003 on a scale reading 0.273 grams."></a>
+<a href="../site/lab-records/2026-12-02-irulu-003-ruler.jpg"><img src="../site/lab-records/2026-12-02-irulu-003-ruler.jpg" width="360" alt="Irulu-003 and its wire antenna beside a millimetre ruler."></a>
+
+The raw capture, timing summary and original photos are in the Pi's immutable burn archive. [Irulu-003 flash record](tags.md#irulu-003-dual-network-pilot) · [GitHub Pages lab record](../site/lab-records/2026-12-02-irulu-003-otp.html).
 
 ### Try a 3 s offset between two 6 s sets
 
