@@ -8,9 +8,14 @@
 a node.
 [More about the name](#about-the-name).
 
-**Website:** https://pvnkmrksk.github.io/gantu-tag/ · **Build guide:** [step by step](docs/guide.md)
+**[Project website](https://pvnkmrksk.github.io/gantu-tag/)** · **Build guide:** [step by step](docs/guide.md)
 ([on the website](https://pvnkmrksk.github.io/gantu-tag/guide.html), with a form that turns your key into a config) ·
 **Dashboard:** [Gantumoote](https://github.com/pvnkmrksk/gantumoote), self-hosted on a Pi or laptop
+
+<p align="center">
+  <a href="https://pvnkmrksk.github.io/gantu-tag/"><img src="site/lab-records/2026-12-02-irulu-003-fingertip.jpg" width="360" alt="The assembled Irulu-003 circuit board and wire antenna resting on a fingertip"></a><br>
+  <a href="https://pvnkmrksk.github.io/gantu-tag/lab-records/2026-12-02-irulu-003-otp.html">Irulu-003 on a fingertip · dual-network lab record</a>
+</p>
 
 These are **early pilots**. The first panels were ordered on 6 November 2026 and arrived assembled on 19 November;
 bench testing has started. **First result, the same evening:** a Hagalu S6, configured over UART and run from RAM
