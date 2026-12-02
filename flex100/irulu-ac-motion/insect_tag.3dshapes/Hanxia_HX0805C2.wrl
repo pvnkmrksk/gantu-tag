@@ -1,0 +1,35 @@
+#VRML V2.0 utf8
+# Hanxia HX-0805-C2 SMD ball vibration switch 2.0x1.25x0.85 mm
+Transform {
+  translation 0 0 0.16732
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.22 0.24 0.28 specularColor 0.4 0.4 0.4 shininess 0.6 }
+      }
+      geometry Box { size 0.56693 0.47244 0.33465 }
+    }
+  ]
+}
+Transform {
+  translation -0.31496 0 0.16732
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.82 0.72 0.40 specularColor 0.7 0.7 0.5 shininess 0.85 }
+      }
+      geometry Box { size 0.17323 0.49213 0.32126 }
+    }
+  ]
+}
+Transform {
+  translation 0.31496 0 0.16732
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.82 0.72 0.40 specularColor 0.7 0.7 0.5 shininess 0.85 }
+      }
+      geometry Box { size 0.17323 0.49213 0.32126 }
+    }
+  ]
+}

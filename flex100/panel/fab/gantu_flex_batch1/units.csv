@@ -8,48 +8,48 @@ F206,F2,1,66.14,175.39,no,Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR 
 F207,F2,1,77.79,175.39,no,Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR (C544505)
 F208,F2,1,89.43,175.39,no,Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR (C544505)
 F209,F2,1,101.08,175.39,no,Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR (C544505)
-Z301,Z3,2,7.92,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z302,Z3,2,19.57,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z303,Z3,2,31.21,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z304,Z3,2,42.86,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z305,Z3,2,54.50,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z306,Z3,2,66.14,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z307,Z3,2,77.79,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z308,Z3,2,89.43,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-Z309,Z3,2,101.08,145.49,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
-X301,X3,3,7.92,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X302,X3,3,19.57,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X303,X3,3,31.21,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X304,X3,3,42.86,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X305,X3,3,54.50,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X306,X3,3,66.14,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X307,X3,3,77.79,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X308,X3,3,89.43,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-X309,X3,3,101.08,114.52,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
-IM01,IM,4,7.92,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM02,IM,4,19.57,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM03,IM,4,31.21,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM04,IM,4,42.86,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM05,IM,4,54.50,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM06,IM,4,66.14,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM07,IM,4,77.79,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM08,IM,4,89.43,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM09,IM,4,101.08,84.08,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM10,IM,5,7.92,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM11,IM,5,19.57,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM12,IM,5,31.21,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM13,IM,5,42.86,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM14,IM,5,54.50,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM15,IM,5,66.14,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM16,IM,5,77.79,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM17,IM,5,89.43,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM18,IM,5,101.08,53.30,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM19,IM,6,7.92,22.52,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM20,IM,6,19.57,22.52,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM21,IM,6,31.21,22.52,no,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM22,IM,6,42.86,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM23,IM,6,54.50,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM24,IM,6,66.14,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM25,IM,6,77.79,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM26,IM,6,89.43,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
-IM27,IM,6,101.08,22.52,yes,"Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)"
+Z301,Z3,2,7.92,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z302,Z3,2,19.57,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z303,Z3,2,31.21,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z304,Z3,2,42.86,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z305,Z3,2,54.50,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z306,Z3,2,66.14,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z307,Z3,2,77.79,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z308,Z3,2,89.43,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+Z309,Z3,2,101.08,145.52,no,Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)
+X301,X3,3,7.92,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X302,X3,3,19.57,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X303,X3,3,31.21,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X304,X3,3,42.86,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X305,X3,3,54.50,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X306,X3,3,66.14,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X307,X3,3,77.79,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X308,X3,3,89.43,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+X309,X3,3,101.08,114.58,no,Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)
+IM01,IM,4,7.92,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM02,IM,4,19.57,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM03,IM,4,31.21,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM04,IM,4,42.86,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM05,IM,4,54.50,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM06,IM,4,66.14,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM07,IM,4,77.79,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM08,IM,4,89.43,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM09,IM,4,101.08,84.16,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM10,IM,5,7.92,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM11,IM,5,19.57,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM12,IM,5,31.21,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM13,IM,5,42.86,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM14,IM,5,54.50,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM15,IM,5,66.14,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM16,IM,5,77.79,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM17,IM,5,89.43,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM18,IM,5,101.08,53.39,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM19,IM,6,7.92,22.62,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM20,IM,6,19.57,22.62,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM21,IM,6,31.21,22.62,no,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM22,IM,6,42.86,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM23,IM,6,54.50,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM24,IM,6,66.14,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM25,IM,6,77.79,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM26,IM,6,89.43,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)
+IM27,IM,6,101.08,22.62,yes,Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)

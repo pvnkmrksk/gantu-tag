@@ -5,7 +5,7 @@
  "frame_gap": 1.75,
  "gap": 3.0,
  "gap_x": 4.2938,
- "gap_y": 2.115,
+ "gap_y": 2.10,
  "backbone": 3.0,
  "tab": 1.0,
  "uniform_cell": true,
@@ -263,8 +263,8 @@
    ]
   },
   "IM": {
-   "pcb": "../irulu-motion/irulu_motion_flex.kicad_pcb",
-   "label": "Irulu unified flex copper: pure V1 (units 28-48, motion DNP) or V1 + motion (units 49-54)",
+   "pcb": "../irulu-ac-motion/irulu_ac_motion_flex.kicad_pcb",
+   "label": "Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)",
    "tabs": {
     "top": [
      0.5
@@ -274,7 +274,7 @@
     ],
     "sides_at": [
      0.45,
-     0.856
+     0.89
     ]
    },
    "labels": [
@@ -301,10 +301,10 @@
     {
      "layer": "F.SilkS",
      "at": [
-      102.6,
-      100.25
+      102.65,
+      98.75
      ],
-     "size": 0.8
+     "size": 0.75
     }
    ]
   }
