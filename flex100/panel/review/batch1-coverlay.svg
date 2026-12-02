@@ -2,7 +2,7 @@
 <svg aria-labelledby="title desc" font-family="sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 302" role="img">
   <title id="title">Minimum coverlay opening to a foreign-net trace</title>
   <desc id="desc">For each board, the dot marks the drawn opening. The diamond marks expansion to at least 0.10 mm. The dashed line shows the 0.15 mm JLC spacing. Counts show apertures below that spacing.</desc>
-  <metadata>{"F2": "d75a1d85fe4ac38a90cd7b36a7afb836d8525c091000ba428d8498d4f1427dfc", "Z3": "d75a1d85fe4ac38a90cd7b36a7afb836d8525c091000ba428d8498d4f1427dfc", "X3": "d75a1d85fe4ac38a90cd7b36a7afb836d8525c091000ba428d8498d4f1427dfc", "IM": "d75a1d85fe4ac38a90cd7b36a7afb836d8525c091000ba428d8498d4f1427dfc"}</metadata>
+  <metadata>{"F2": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "Z3": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "X3": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "IM": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4"}</metadata>
   <rect x="0" y="0" width="750" height="302" fill="white" />
   <text x="16" y="27" font-size="19" fill="#172e36" font-weight="bold">Minimum distance to a foreign-net trace (mm)</text>
   <circle cx="22" cy="52" r="5" fill="#156a72" />
