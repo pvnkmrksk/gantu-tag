@@ -4,6 +4,20 @@ What each programmed tag carries, so a burned tag can be traced back to its conf
 files hold secrets: they stay in the private key folder (`$GANTU_KEYS`; keep a backup) and never go into this repo.
 The hash identifies the exact file.
 
+## Irulu-003 (dual-network pilot)
+
+| | |
+|---|---|
+| Board | Irulu, V1/V2 marking unrecorded |
+| Network | Find My, OpenHaystack static key, temperature in the status byte. Hubble, AES-128-EAX with VCC, temperature and advertising count. |
+| Prepared config | `irulu_003.combo.cfg`, shared +4 dBm and XO capacitor code 12. Find My at 3,000 ms. Hubble at 19,001 ms with 0–160 ms added jitter and its EID reset count recalculated. Both temperature fields use 0.5 °C per count. |
+| Prepared config SHA-256 | `593d10fafeaf2b1e8fb72bc2851002a87485b64159ba8c3890ade90fe30031be` |
+| RAM test | 2 Dec 2026. The Pi received Find My at about 3 s and authenticated Hubble at about 19 s, including VCC, temperature and an advancing advert count. That run used the older Hubble EID reset count. |
+| OTP record | Operator confirmed the burn. NanoBeacon saved the export on 2 Dec 2026 at 05:05:47 CET. The exported Hubble EID reset count was **70,534** adverts. The prepared revision had 219,016. This was the only config difference. Chip readback is unverified. |
+| Programmer output SHA-256 | `0903c0da1d9d245580b4264930332a287372de77ece8a14ad5c773e7bca2753b` |
+| Post-burn reception | Both sets received. The raw OTP power-cycle capture first heard Hubble at count 2 and captured no count-0 Hubble packet. See [the OTP startup check](in100-config.md#irulu-003-otp-startup). |
+| Archive | Gantumoote Flash history on the Pi. The OTP record, exact config, packet and raw programmer dumps, raw HCI capture, timing summary, plot, and SHA-256 manifests are immutable. |
+
 ## Irulu-002 (Find My pilot)
 
 | | |
