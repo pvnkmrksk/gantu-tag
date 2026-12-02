@@ -215,6 +215,14 @@ On Hagalu-006 in RAM on 21 November 2026, both networks received this 3 s / 10 s
 
 Hagalu's solar design can cold-start for each advert in dim light, so two intervals alone cannot spread the startup load. For a dual-network bench trial, measure the supply through startup and try the combiner's per-set channel options if charge is tight. The RAM trials also emitted a zero-key first Hubble packet with Hubble alone and in either set order. A burned Hubble-only tag has sent a valid first packet. Dual-set OTP startup remains unverified. [Bench notes in the combiner](../tools/combine_cfg.py), [InPlay Config Tool User Guide, advertising parameters](https://www.manualslib.com/manual/3441367/Inplay-Nanobeacon-In100.html).
 
+### Irulu-003 OTP startup
+
+On 2 December 2026, following the OTP burn, the keyed Pi log first received Find My at 05:05:48.143 CET and Hubble at 05:06:07.094 CET. The gap was 18.951 s. The Hubble packet authenticated with the configured key and carried advertising count 1.
+
+With a raw HCI capture already running, the operator cycled power on the burned tag. The first received Find My packet was at 05:07:12.387550 CET. The first authenticated Hubble packet came 37.972 s later and carried count 2. The raw startup window contained no count-0 Hubble packet, no packet authenticating with the all-zero key, and no earlier unmatched Hubble service packet from the same address. Counts 0 and 1 were absent from the capture, so the trace leaves the timing of the first physical Hubble transmission open. The time reference is the first packet heard by the Pi, with no electrical power-on signal or VCC trace.
+
+The raw capture, timing summary and plot are private in the Pi's immutable burn archive. [Irulu-003 flash record](tags.md#irulu-003-dual-network-pilot).
+
 ### Try a 3 s offset between two 6 s sets
 
 The CFG-only experiment is to start set 1 normally and put set 2 in **Advertise indefinitely after first trigger**. Give set 2 a VCC high trigger and a 3,000 ms trigger-check period. If the first qualifying check occurs 3 s after set 1 begins, this starts two 6 s trains about 3 s apart while the chip stays enabled. The check period sets sampling cadence. The first check's time relative to the first advert is a hardware measurement. If the chip shuts down before the check, it can send set 1 alone at the next start. Once set 2 starts, the indefinite mode continues at the interval without requiring another high reading. A timer or microcontroller feeding a per-set GPIO trigger is the option for a deliberate phase reference on a continuously powered board. [InPlay Config Tool User Guide, advertising mode](https://www.manualslib.com/manual/3441367/Inplay-Nanobeacon-In100.html?page=28), [InPlay high-trigger example](https://inplay.squarespace.com/blog/nanobeacon-ble-scanner-tutorial-part-1).
