@@ -16,6 +16,7 @@ The hash identifies the exact file.
 | OTP record | Operator confirmed the burn. NanoBeacon saved the export on 2 Dec 2026 at 05:05:47 CET. The exported Hubble EID reset count was **70,534** adverts. The prepared revision had 219,016. This was the only config difference. Chip readback is unverified. |
 | Programmer output SHA-256 | `0903c0da1d9d245580b4264930332a287372de77ece8a14ad5c773e7bca2753b` |
 | Post-burn reception | Both sets received. The raw OTP power-cycle capture first heard Hubble at count 2 and captured no count-0 Hubble packet. See [the OTP startup check](in100-config.md#irulu-003-otp-startup). |
+| Assembly photos | The scale reads **0.273 g** for the assembled tag with its wire antenna. [Scale photo](../site/lab-records/2026-12-02-irulu-003-scale.jpg) · [Ruler photo](../site/lab-records/2026-12-02-irulu-003-ruler.jpg) |
 | Archive | Gantumoote Flash history on the Pi. The OTP record, exact config, packet and raw programmer dumps, raw HCI capture, timing summary, plot, and SHA-256 manifests are immutable. |
 
 ## Irulu-002 (Find My pilot)

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irulu-003 dual-network startup from OTP · gantu-tag lab record</title>
+<meta name="description" content="Irulu-003 ran Find My and Hubble at +4 dBm after its OTP burn. A Pi capture shows the first Hubble packets heard, with photos of the assembled tag.">
+<link rel="icon" type="image/svg+xml" href="../img/gantu.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="guide lab-record">
+<nav><div class="wrap">
+  <a class="brand" href="../"><img src="../img/gantu.svg" alt="">gantu-tag</a>
+  <div class="links"><a href="../#lab-records">Lab records</a><a href="https://github.com/pvnkmrksk/gantumoote" class="opt">Gantumoote</a></div>
+</div></nav>
+<header><div class="wrap">
+  <p class="say">Lab record · <time datetime="2026-12-02">2 December 2026</time></p>
+  <h1>Irulu-003 dual-network startup from OTP</h1>
+  <p class="lede">The Pi received both advertising sets from one burned tag.</p>
+</div></header>
+<main>
+<section><div class="wrap">
+  <h2>What the Pi heard</h2>
+  <div class="figs"><figure>
+    <a href="2026-12-02-irulu-003-otp-startup.png"><img src="2026-12-02-irulu-003-otp-startup.png" width="1410" height="600" alt="After the burn, the keyed log first heard Hubble count 1 at 18.951 seconds. On the next power cycle, the raw HCI trace first heard Hubble count 2 at 37.972 seconds. Each interval starts at the first Find My packet heard."></a>
+    <figcaption>Each row starts at the first Find My packet heard by the Pi. Diamonds mark authenticated Hubble packets and their advertising counts.</figcaption>
+  </figure></div>
+  <p>Irulu-003 ran both sets from one IN100 with the radio configured for <strong>+4 dBm</strong>. Find My advertised every 3 s. Hubble’s nominal interval was 19.001 s with up to 160 ms of added random delay. The Pi authenticated Hubble packets carrying supply voltage, temperature, and advertising count.</p>
+  <p>Immediately after the burn, the keyed log first heard Hubble at count 1, 18.951 s after the first Find My reception. On a subsequent power cycle, the raw HCI trace first heard Hubble at count 2, 37.972 s after Find My. The raw startup window yielded no count-0 Hubble packet or packet authenticating with the all-zero key.</p>
+  <p>These are reception times. The first physical Hubble transmission and the voltage dip at cold startup remain unmeasured, so the Hagalu startup brownout question stays open.</p>
+  <p class="small"><a href="https://github.com/pvnkmrksk/gantu-tag/blob/main/docs/in100-config.md#irulu-003-otp-startup">OTP startup log</a> · <a href="https://github.com/pvnkmrksk/gantu-tag/blob/main/docs/tags.md#irulu-003-dual-network-pilot">Burn record</a></p>
+</div></section>
+<section><div class="wrap">
+  <h2>The assembled tag</h2>
+  <div class="figs" style="align-items:start">
+    <figure>
+      <a href="2026-12-02-irulu-003-scale.jpg"><img src="2026-12-02-irulu-003-scale.jpg" width="1350" height="1800" loading="lazy" alt="Assembled Irulu-003 on a digital scale reading 0.273 grams."></a>
+      <figcaption>The assembled tag with its wire antenna. The scale reads 0.273 g.</figcaption>
+    </figure>
+    <figure>
+      <a href="2026-12-02-irulu-003-ruler.jpg"><img src="2026-12-02-irulu-003-ruler.jpg" width="1800" height="1350" loading="lazy" alt="Irulu-003 and its wire antenna alongside a millimetre ruler."></a>
+      <figcaption>Irulu-003 and its wire antenna alongside a millimetre ruler.</figcaption>
+    </figure>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">gantu-tag by Pavan Kumar Kaushik · <a href="../#lab-records">Lab records</a></div></footer>
+</body>
+</html>
