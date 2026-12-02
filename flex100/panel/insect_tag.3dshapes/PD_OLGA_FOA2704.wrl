@@ -1,0 +1,57 @@
+#VRML V2.0 utf8
+# Procedural clear-package SMD photodiode 1.80x2.00x0.70 mm
+Transform {
+  translation 0 0 0.04823
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.88 0.86 0.80 specularColor 0.2 0.2 0.2 shininess 0.3 }
+      }
+      geometry Box { size 0.70866 0.78740 0.09646 }
+    }
+  ]
+}
+Transform {
+  translation -0.26929 0 0.04341
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.78 0.78 0.80 specularColor 0.6 0.6 0.6 shininess 0.8 }
+      }
+      geometry Box { size 0.18425 0.77165 0.09163 }
+    }
+  ]
+}
+Transform {
+  translation 0.26929 0 0.04341
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.78 0.78 0.80 specularColor 0.6 0.6 0.6 shininess 0.8 }
+      }
+      geometry Box { size 0.18425 0.77165 0.09163 }
+    }
+  ]
+}
+Transform {
+  translation 0 0 0.11220
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.10 0.14 0.26 specularColor 0.5 0.5 0.7 shininess 0.9 }
+      }
+      geometry Box { size 0.48425 0.48425 0.03150 }
+    }
+  ]
+}
+Transform {
+  translation 0 0 0.18602
+  children [
+    Shape {
+      appearance Appearance {
+        material Material { diffuseColor 0.92 0.96 1.00 specularColor 0.8 0.8 0.9 shininess 0.9 transparency 0.68 }
+      }
+      geometry Box { size 0.68031 0.75591 0.17913 }
+    }
+  ]
+}
