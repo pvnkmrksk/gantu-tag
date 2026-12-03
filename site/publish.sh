@@ -13,7 +13,8 @@ cp -R site/. _site/
 rm -f _site/publish.sh
 cp configs/findmy-template.cfg configs/hubble-template.cfg \
    tools/new_findmy_tag.py tools/new_hubble_tag.py tools/hubble_decode.py \
-   order/insect_tag_v8.3_jlc_order.zip _site/files/
+   order/insect_tag_v8.3_jlc_order.zip \
+   flex100/panel/fab/gantu_flex_batch1/gantu_flex_batch1_jlc_order.zip _site/files/
 echo "Built _site/ ($(find _site -type f | wc -l | tr -d ' ') files)."
 
 [ "${1:-}" = "--push" ] || exit 0

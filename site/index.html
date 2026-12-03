@@ -71,12 +71,21 @@
       </div>
     </article>
   </div>
-  <h3 class="t">The JLC panel</h3>
+  <h3 class="t">The JLC panel (Run 1 · v8.3 FR-4, 6 Nov 2026)</h3>
   <div class="tags">
     <div class="panel"><img src="img/panel-photo.jpg" alt="An assembled panel as it arrived from JLCPCB" loading="lazy"><p class="small">As it arrived, 19 Nov 2026.</p></div>
-    <div class="panel"><img src="img/panel-top.jpg" alt="Render of the combined 0.6 mm panel" loading="lazy"><p class="small">The design render.</p></div>
+    <div class="panel"><img src="img/panel-top.jpg" alt="Render of the combined 0.6 mm panel" loading="lazy"><p class="small">The design render (<a href="https://github.com/pvnkmrksk/gantu-tag/releases/tag/v8.3">v8.3 release</a>).</p></div>
   </div>
   <p class="small">94.9 × 71.1 mm, 2 layers, 0.6 mm FR-4. Each panel carries 10 Hagalu and 8 Irulu tags; the variant is printed on each tag's underside.</p>
+  <h3 class="t">Run 2 · Flex Batch 1 (0.11 mm polyimide, ordered 3 Dec 2026)</h3>
+  <div class="tags">
+    <div class="panel"><img src="img/flex-batch1-panel.jpg" alt="Isometric 3D render of the 60-up Flex Batch 1 panel" loading="lazy"><p class="small">60-up symmetric panel: 230 × 124 mm (240 × 134 mm with JLC 5 mm rails). <a href="https://github.com/pvnkmrksk/gantu-tag/releases/tag/flex-batch1">flex-batch1 release</a>.</p></div>
+    <div class="panel"><img src="img/flex-batch1-panel-top.jpg" alt="Top view of the 60-up Flex Batch 1 panel" loading="lazy"><p class="small">4 assembled panels = 240 tags: 40 F2 (FOA2704), 40 Z3 (ZSPD-Z3215C), 40 X3 (XL-S3220PDC), 96 Irulu V1, 24 Irulu AC-motion.</p></div>
+  </div>
+  <div class="tags" style="margin-top:14px">
+    <div class="panel"><img src="img/flex-batch1-hagalu.jpg" alt="3D render of Hagalu F2 flex tag with cuttable 30.5 mm monopole antenna" loading="lazy"><p class="small">Hagalu flex with 30.5 mm cuttable F.Cu monopole (and AE1 nitinol fallback pad) + off-center J1 tail.</p></div>
+    <div class="panel"><img src="img/flex-batch1-irulu.jpg" alt="3D render of Irulu Ø6.89 mm flex tag with fold-side 30.5 mm monopole and compact AC-motion pod" loading="lazy"><p class="small">Irulu Ø6.89 mm flex with fold-side 30.5 mm monopole, untouched + battery tongue, and compact two-cut AC-motion pod.</p></div>
+  </div>
   <h3 class="t">First bench results</h3>
   <div class="figs"><figure class="bench-photo">
     <a href="lab-records/2026-12-02-irulu-003-otp.html"><img src="lab-records/2026-12-02-irulu-003-fingertip.jpg" width="1200" height="1600" style="height:auto" alt="The assembled Irulu-003 circuit board and wire antenna resting on a fingertip" loading="lazy"></a>
@@ -146,7 +155,7 @@
   <p class="sub">Lighter first, then simpler, then cheaper: cost is already low, while mass decides which insects can carry a tag. The full plan, with links to parts and suppliers, is in <a href="https://github.com/pvnkmrksk/gantu-tag/blob/main/docs/roadmap.md">docs/roadmap.md</a>.</p>
   <div class="steps nonum">
     <div class="step"><h3>Now · bench</h3><p>Measure the v8.3 pilots: the mass split between board and parts, Irulu bring-up, the S6L and N6 start circuits, a smaller capacitor and range in the open. Try a superelastic <b>nitinol</b> antenna wire, which springs back instead of kinking, glued on with <b>silver epoxy</b> instead of solder: easier in bulk, and kind to Irulu's cell.</p><p class="small" style="margin-top:8px">Hagalu 0.242 g measured · Irulu ≈ 0.25 g with a 337</p></div>
-    <div class="step"><h3>v9 · flex</h3><p>The same circuits on polyimide flex, with the antenna as a copper trace on a flex tail instead of a hand-soldered wire, thinner copper, and a 47 µF capacitor if it tests well.</p><p class="small" style="margin-top:8px">Hagalu ≈ 0.13–0.16 g · Irulu ≈ 0.19–0.20 g with a 337</p></div>
+    <div class="step"><h3>v9 · flex (ordered 3 Dec)</h3><p>The same circuits on 0.11 mm polyimide flex (<a href="https://github.com/pvnkmrksk/gantu-tag/releases/tag/flex-batch1">Flex Batch 1</a>, 240 tags ordered), with a cuttable 30.5 mm copper flex monopole (plus AE1 nitinol fallback pad), 3 photodiode variants, and a compact two-cut AC-motion pod.</p><p class="small" style="margin-top:8px">Hagalu ≈ 0.13–0.16 g · Irulu ≈ 0.19–0.20 g with a 337</p></div>
     <div class="step"><h3>v10 · chip-scale</h3><p>The IN100 in its 1.1 × 2.0 mm WLCSP package and 0201 parts. Irulu shrinks to a board no bigger than its cell.</p><p class="small" style="margin-top:8px">Hagalu ≈ 0.05–0.07 g · Irulu ≈ 0.16–0.17 g with a 337</p></div>
   </div>
   <p class="small">On Irulu the 0.13 g cell is the floor: the 337 is the smallest common silver-oxide cell and already outlasts a typical 1–3 week deployment. Targets are estimates until each stage is built and weighed.</p>

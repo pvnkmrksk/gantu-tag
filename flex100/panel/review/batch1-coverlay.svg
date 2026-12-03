@@ -2,7 +2,7 @@
 <svg aria-labelledby="title desc" font-family="sans-serif" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 302" role="img">
   <title id="title">Minimum coverlay opening to a foreign-net trace</title>
   <desc id="desc">For each board, the dot marks the drawn opening. The diamond marks expansion to at least 0.10 mm. The dashed line shows the 0.15 mm JLC spacing. Counts show apertures below that spacing.</desc>
-  <metadata>{"F2": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "Z3": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "X3": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4", "IM": "96161cbec9758cb2f335e10e7951fb0249257dbd88448f955d382f2f5e7af1b4"}</metadata>
+  <metadata>{"F2": "3365eeb0682bea0755c60d523b4258946daa85ce32089739253d763ac9c22efc", "Z3": "3365eeb0682bea0755c60d523b4258946daa85ce32089739253d763ac9c22efc", "X3": "3365eeb0682bea0755c60d523b4258946daa85ce32089739253d763ac9c22efc", "IM": "3365eeb0682bea0755c60d523b4258946daa85ce32089739253d763ac9c22efc"}</metadata>
   <rect x="0" y="0" width="750" height="302" fill="white" />
   <text x="16" y="27" font-size="19" fill="#172e36" font-weight="bold">Minimum distance to a foreign-net trace (mm)</text>
   <circle cx="22" cy="52" r="5" fill="#156a72" />
@@ -19,23 +19,23 @@
   <text x="510.0" y="284" font-size="14" fill="#172e36" text-anchor="middle">0.15</text>
   <text x="545" y="82" font-size="13" fill="#172e36" font-weight="bold">Below 0.15 mm</text>
   <text x="16" y="112" font-size="14" fill="#172e36">F2</text>
-  <line x1="462.40000000000003" x2="224.39999999999998" y1="107" y2="107" stroke="#788e94" stroke-width="2" />
-  <circle cx="462.40000000000003" cy="107" r="5" fill="#156a72" />
-  <polygon points="224.39999999999998,100 231.39999999999998,107 224.39999999999998,114 217.39999999999998,107" fill="#a75324" />
-  <text x="545" y="112" font-size="14" fill="#172e36">2/58 drawn · 12/58 expanded</text>
+  <line x1="479.774" x2="241.536" y1="107" y2="107" stroke="#788e94" stroke-width="2" />
+  <circle cx="479.774" cy="107" r="5" fill="#156a72" />
+  <polygon points="241.536,100 248.536,107 241.536,114 234.536,107" fill="#a75324" />
+  <text x="545" y="112" font-size="14" fill="#172e36">1/57 drawn · 14/57 expanded</text>
   <text x="16" y="158" font-size="14" fill="#172e36">Z3</text>
-  <line x1="462.40000000000003" x2="224.39999999999998" y1="153" y2="153" stroke="#788e94" stroke-width="2" />
-  <circle cx="462.40000000000003" cy="153" r="5" fill="#156a72" />
-  <polygon points="224.39999999999998,146 231.39999999999998,153 224.39999999999998,160 217.39999999999998,153" fill="#a75324" />
-  <text x="545" y="158" font-size="14" fill="#172e36">2/58 drawn · 12/58 expanded</text>
+  <line x1="479.774" x2="241.536" y1="153" y2="153" stroke="#788e94" stroke-width="2" />
+  <circle cx="479.774" cy="153" r="5" fill="#156a72" />
+  <polygon points="241.536,146 248.536,153 241.536,160 234.536,153" fill="#a75324" />
+  <text x="545" y="158" font-size="14" fill="#172e36">1/57 drawn · 14/57 expanded</text>
   <text x="16" y="204" font-size="14" fill="#172e36">X3</text>
-  <line x1="462.40000000000003" x2="224.39999999999998" y1="199" y2="199" stroke="#788e94" stroke-width="2" />
-  <circle cx="462.40000000000003" cy="199" r="5" fill="#156a72" />
-  <polygon points="224.39999999999998,192 231.39999999999998,199 224.39999999999998,206 217.39999999999998,199" fill="#a75324" />
-  <text x="545" y="204" font-size="14" fill="#172e36">2/58 drawn · 12/58 expanded</text>
+  <line x1="479.774" x2="241.536" y1="199" y2="199" stroke="#788e94" stroke-width="2" />
+  <circle cx="479.774" cy="199" r="5" fill="#156a72" />
+  <polygon points="241.536,192 248.536,199 241.536,206 234.536,199" fill="#a75324" />
+  <text x="545" y="204" font-size="14" fill="#172e36">1/57 drawn · 14/57 expanded</text>
   <text x="16" y="250" font-size="14" fill="#172e36">Irulu motion</text>
-  <line x1="421.226" x2="182.75" y1="245" y2="245" stroke="#788e94" stroke-width="2" />
-  <circle cx="421.226" cy="245" r="5" fill="#156a72" />
-  <polygon points="182.75,238 189.75,245 182.75,252 175.75,245" fill="#a75324" />
-  <text x="545" y="250" font-size="14" fill="#172e36">4/53 drawn · 14/53 expanded</text>
+  <line x1="545.7" x2="307.70000000000005" y1="245" y2="245" stroke="#788e94" stroke-width="2" />
+  <circle cx="545.7" cy="245" r="5" fill="#156a72" />
+  <polygon points="307.70000000000005,238 314.70000000000005,245 307.70000000000005,252 300.70000000000005,245" fill="#a75324" />
+  <text x="545" y="250" font-size="14" fill="#172e36">0/52 drawn · 18/52 expanded</text>
 </svg>

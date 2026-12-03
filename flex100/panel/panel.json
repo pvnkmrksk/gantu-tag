@@ -1,429 +1,147 @@
 {
  "name": "gantu_flex_batch1",
  "panels": 4,
- "frame": 2.5,
- "frame_gap": 1.75,
+ "frame": 3.0,
+ "frame_gap": 2.0,
  "gap": 3.0,
- "gap_x": 4.2938,
- "gap_y": 2.10,
- "backbone": 3.0,
+ "gap_y": 2.0,
+ "backbone": 3.6,
  "tab": 1.0,
- "uniform_cell": true,
+ "pitch_x": 14.4,
  "designs": {
   "F2": {
    "pcb": "../hagalu-foa2704/hagalu_foa2704.kicad_pcb",
-   "label": "Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR (C544505)",
-   "tabs": {
-    "top": [
-     0.5
-    ],
-    "bottom": [
-     0.5
-    ],
-    "sides_at": [
-     0.834
-    ]
-   },
+   "label": "Hagalu S6 flat + FOA2704 (C56445420) + TPS3839G18DBZR (C544505) + cuttable 30.5mm flex monopole",
+   "anchors": [
+    {"side": "top", "x": 97.95, "y": 89.74, "w": 1.0},
+    {"side": "top", "x": 102.05, "y": 89.74, "w": 1.0},
+    {"side": "bottom", "x": 102.60, "y": 133.65, "w": 0.8}
+   ],
    "labels": [
-    {
-     "text": "ಹಗಲು",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      90.9
-     ],
-     "size": 1.0
-    },
-    {
-     "text": "Gantu-tag",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      92.6
-     ],
-     "size": 0.62,
-     "thickness": 0.1
-    },
-    {
-     "text": "{n:02d}",
-     "layer": "B.SilkS",
-     "at": [
-      99.7,
-      94.4
-     ],
-     "size": 1.4,
-     "thickness": 0.21
-    },
-    {
-     "text": "pvnkmrksk",
-     "layer": "B.SilkS",
-     "at": [
-      100.25,
-      95.9
-     ],
-     "size": 0.55,
-     "thickness": 0.1
-    },
-    {
-     "text": "S6 F27",
-     "layer": "F.SilkS",
-     "at": [
-      100.0,
-      109.55
-     ],
-     "size": 0.9,
-     "thickness": 0.15
-    }
+    {"text": "ಹಗಲು", "layer": "B.SilkS", "at": [100.0, 90.9], "size": 1.0},
+    {"text": "Gantu-tag", "layer": "B.SilkS", "at": [100.0, 92.6], "size": 0.62, "thickness": 0.1},
+    {"text": "{n:02d}", "layer": "B.SilkS", "at": [99.7, 94.4], "size": 1.4, "thickness": 0.21},
+    {"text": "pvnkmrksk", "layer": "B.SilkS", "at": [100.25, 95.9], "size": 0.55, "thickness": 0.1},
+    {"text": "S6 F27", "layer": "F.SilkS", "at": [98.15, 110.4], "size": 0.72, "thickness": 0.12}
    ],
-   "above": {
-    "text": "F27 {n:02d}",
-    "size": 1.1
-   },
-   "drop_texts": [
-    "S6 F27",
-    "ANT"
-   ],
+   "above": {"text": "F27 {n:02d}", "size": 0.92},
+   "drop_texts": ["S6 F27", "ANT"],
    "symbols": [
-    {
-     "layer": "B.SilkS",
-     "at": [
-      101.1,
-      98.8
-     ],
-     "size": 0.9
-    }
+    {"layer": "B.SilkS", "at": [102.60, 103.60], "size": 0.8}
    ]
   },
   "Z3": {
    "pcb": "../hagalu-zspd3215/hagalu_zspd3215.kicad_pcb",
-   "label": "Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505)",
-   "tabs": {
-    "top": [
-     0.5
-    ],
-    "bottom": [
-     0.5
-    ],
-    "sides_at": [
-     0.86
-    ]
-   },
+   "label": "Hagalu S6 flat + ZSPD-Z3215C (C5337521) + TPS3839G18DBZR (C544505) + cuttable 30.5mm flex monopole",
+   "anchors": [
+    {"side": "top", "x": 97.95, "y": 85.84, "w": 1.0},
+    {"side": "top", "x": 102.05, "y": 85.84, "w": 1.0},
+    {"side": "bottom", "x": 102.60, "y": 133.65, "w": 0.8}
+   ],
    "labels": [
-    {
-     "text": "ಹಗಲು",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      88.6
-     ],
-     "size": 1.0
-    },
-    {
-     "text": "Gantu-tag",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      90.4
-     ],
-     "size": 0.62,
-     "thickness": 0.1
-    },
-    {
-     "text": "{n:02d}",
-     "layer": "B.SilkS",
-     "at": [
-      99.7,
-      92.4
-     ],
-     "size": 1.4,
-     "thickness": 0.21
-    },
-    {
-     "text": "pvnkmrksk",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      94.2
-     ],
-     "size": 0.55,
-     "thickness": 0.1
-    },
-    {
-     "text": "S6 Z32",
-     "layer": "F.SilkS",
-     "at": [
-      100.0,
-      109.55
-     ],
-     "size": 0.9,
-     "thickness": 0.15
-    }
+    {"text": "ಹಗಲು", "layer": "B.SilkS", "at": [100.0, 88.6], "size": 1.0},
+    {"text": "Gantu-tag", "layer": "B.SilkS", "at": [100.0, 90.4], "size": 0.62, "thickness": 0.1},
+    {"text": "{n:02d}", "layer": "B.SilkS", "at": [99.7, 92.4], "size": 1.4, "thickness": 0.21},
+    {"text": "pvnkmrksk", "layer": "B.SilkS", "at": [100.0, 94.2], "size": 0.55, "thickness": 0.1},
+    {"text": "S6 Z32", "layer": "F.SilkS", "at": [98.15, 110.4], "size": 0.72, "thickness": 0.12}
    ],
-   "above": {
-    "text": "Z32 {n:02d}",
-    "size": 1.1
-   },
-   "drop_texts": [
-    "S6 Z32",
-    "ANT"
-   ],
+   "above": {"text": "Z32 {n:02d}", "size": 0.92},
+   "drop_texts": ["S6 Z32", "ANT"],
    "symbols": [
-    {
-     "layer": "B.SilkS",
-     "at": [
-      101.1,
-      98.8
-     ],
-     "size": 0.9
-    }
+    {"layer": "B.SilkS", "at": [102.60, 103.60], "size": 0.8}
    ]
   },
   "X3": {
    "pcb": "../hagalu-xls3220/hagalu_xls3220.kicad_pcb",
-   "label": "Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505)",
-   "tabs": {
-    "top": [
-     0.5
-    ],
-    "bottom": [
-     0.5
-    ],
-    "sides_at": [
-     0.85
-    ]
-   },
+   "label": "Hagalu S6 flat + XL-S3220PDC (C51905234) + TPS3839G18DBZR (C544505) + cuttable 30.5mm flex monopole",
+   "anchors": [
+    {"side": "top", "x": 97.95, "y": 87.60, "w": 1.0},
+    {"side": "top", "x": 102.05, "y": 87.60, "w": 1.0},
+    {"side": "bottom", "x": 102.60, "y": 133.65, "w": 0.8}
+   ],
    "labels": [
-    {
-     "text": "ಹಗಲು",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      89.6
-     ],
-     "size": 1.0
-    },
-    {
-     "text": "Gantu-tag",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      91.3
-     ],
-     "size": 0.62,
-     "thickness": 0.1
-    },
-    {
-     "text": "{n:02d}",
-     "layer": "B.SilkS",
-     "at": [
-      99.7,
-      93.2
-     ],
-     "size": 1.4,
-     "thickness": 0.21
-    },
-    {
-     "text": "pvnkmrksk",
-     "layer": "B.SilkS",
-     "at": [
-      100.0,
-      94.8
-     ],
-     "size": 0.55,
-     "thickness": 0.1
-    },
-    {
-     "text": "S6 X32",
-     "layer": "F.SilkS",
-     "at": [
-      100.0,
-      109.55
-     ],
-     "size": 0.9,
-     "thickness": 0.15
-    }
+    {"text": "ಹಗಲು", "layer": "B.SilkS", "at": [100.0, 89.6], "size": 1.0},
+    {"text": "Gantu-tag", "layer": "B.SilkS", "at": [100.0, 91.3], "size": 0.62, "thickness": 0.1},
+    {"text": "{n:02d}", "layer": "B.SilkS", "at": [99.7, 93.2], "size": 1.4, "thickness": 0.21},
+    {"text": "pvnkmrksk", "layer": "B.SilkS", "at": [100.0, 94.8], "size": 0.55, "thickness": 0.1},
+    {"text": "S6 X32", "layer": "F.SilkS", "at": [98.15, 110.4], "size": 0.72, "thickness": 0.12}
    ],
-   "above": {
-    "text": "X32 {n:02d}",
-    "size": 1.1
-   },
-   "drop_texts": [
-    "S6 X32",
-    "ANT"
-   ],
+   "above": {"text": "X32 {n:02d}", "size": 0.92},
+   "drop_texts": ["S6 X32", "ANT"],
    "symbols": [
-    {
-     "layer": "B.SilkS",
-     "at": [
-      101.1,
-      98.8
-     ],
-     "size": 0.9
-    }
+    {"layer": "B.SilkS", "at": [102.60, 103.60], "size": 0.8}
    ]
   },
   "IM": {
    "pcb": "../irulu-ac-motion/irulu_ac_motion_flex.kicad_pcb",
-   "label": "Irulu Ø6.89mm pure V1 disc + two-cut zero-static-leakage AC motion pod (units 28-48 DNP pure V1; units 49-54 AC motion fitted)",
-   "tabs": {
-    "top": [
-     0.5
-    ],
-    "bottom": [
-     0.5
-    ],
-    "sides_at": [
-     0.45,
-     0.89
-    ]
-   },
+   "label": "Irulu Ø6.89mm pure V1 disc + fold-side cuttable 30.5mm flex monopole + compact 5.10x2.95mm AC motion pod (units 31-54 DNP pure V1; units 55-60 AC motion fitted)",
+   "anchors": [
+    {"side": "top", "x": 102.95, "y": 66.85, "w": 0.8},
+    {"side": "bottom", "x": 97.95, "y": 112.57, "w": 1.0},
+    {"side": "bottom", "x": 102.05, "y": 112.57, "w": 1.0}
+   ],
    "labels": [
-    {
-     "text": "{n:02d}",
-     "layer": "F.SilkS",
-     "at": [
-      100.0,
-      95.1
-     ],
-     "size": 0.8,
-     "thickness": 0.13,
-     "angle": 90
-    }
+    {"text": "{n:02d}", "layer": "F.SilkS", "at": [100.0, 95.1], "size": 0.8, "thickness": 0.13, "angle": 90}
    ],
-   "above": {
-    "text": "V1 {n:02d}",
-    "size": 1.1
-   },
-   "drop_texts": [
-    "ANT"
-   ],
+   "above": {"text": "V1 {n:02d}", "size": 0.92},
+   "above_fitted": {"text": "IM {n:02d}", "size": 0.92},
+   "drop_texts": ["ANT"],
    "symbols": [
-    {
-     "layer": "F.SilkS",
-     "at": [
-      102.65,
-      98.75
-     ],
-     "size": 0.75
-    }
+    {"layer": "B.SilkS", "at": [102.95, 98.00], "size": 0.75}
    ]
   }
  },
  "rows": [
-  [
-   "F2",
-   "F2",
-   "F2",
-   "F2",
-   "F2",
-   "F2",
-   "F2",
-   "F2",
-   "F2"
-  ],
-  [
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3",
-   "Z3"
-  ],
-  [
-   "X3",
-   "X3",
-   "X3",
-   "X3",
-   "X3",
-   "X3",
-   "X3",
-   "X3",
-   "X3"
-  ],
-  [
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM"
-  ],
-  [
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM"
-  ],
-  [
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM",
-   "IM"
-  ]
+  ["F2", "F2", "F2", "F2", "F2", "Z3", "Z3", "Z3", "Z3", "Z3", "X3", "X3", "X3", "X3", "X3"],
+  ["F2", "F2", "F2", "F2", "F2", "Z3", "Z3", "Z3", "Z3", "Z3", "X3", "X3", "X3", "X3", "X3"],
+  ["IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM"],
+  ["IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM"]
+ ],
+ "bands": [
+  {
+   "name": "hagalu_symmetric_pair",
+   "height": 52.4,
+   "rows": [
+    {"units": ["F2", "F2", "F2", "F2", "F2", "Z3", "Z3", "Z3", "Z3", "Z3", "X3", "X3", "X3", "X3", "X3"], "angle": 0, "align": "top", "shift_x": 0.0},
+    {"units": ["F2", "F2", "F2", "F2", "F2", "Z3", "Z3", "Z3", "Z3", "Z3", "X3", "X3", "X3", "X3", "X3"], "angle": 180, "align": "bottom", "shift_x": -4.1}
+   ],
+   "pair_links": [
+    {"mode": "vertical_overlap", "y": 110.86, "x_range": [95.68, 100.62], "w": 1.0}
+   ]
+  },
+  {
+   "name": "irulu_symmetric_pair",
+   "height": 46.4,
+   "rows": [
+    {"units": ["IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM"], "angle": 180, "align": "top", "shift_x": 0.0},
+    {"units": ["IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM", "IM"], "angle": 0, "align": "bottom", "shift_x": 4.3}
+   ],
+   "pair_links": [
+    {"mode": "segment", "at": [100.0, 89.80], "w": 0.8}
+   ]
+  }
  ],
  "optional": {
   "design": "IM",
-  "refs": [
-   "SW1",
-   "R2",
-   "R3",
-   "C3"
-  ],
-  "fit_units": [
-   49,
-   50,
-   51,
-   52,
-   53,
-   54
-  ]
+  "refs": ["SW1", "R2", "R3", "C3"],
+  "fit_units": [55, 56, 57, 58, 59, 60]
  },
  "cpl_rotation_offsets": {
   "C544505": 180.0,
   "C51905234": 180.0
  },
- "size": [
-  109,
-  190
- ],
+ "size": [230, 124],
  "tooling_holes": false,
  "global_fiducials": false,
- "frame_bottom": 9.0,
+ "frame_bottom": 10.6,
  "credits": {
   "qr": "https://github.com/pvnkmrksk/gantu-tag",
-  "qr_size": 6.9,
+  "qr_size": 6.2,
+  "qr_y_offset": 6.2,
   "lines": [
-   {
-    "text": "ಹಗಲು   ಇರುಳು",
-    "y": 2.4,
-    "size": 1.6
-   },
-   {
-    "text": "Hagalu and Irulu tags - made by pvnkmrksk / Pavan Kumar Kaushik",
-    "y": 5.1,
-    "size": 1.0
-   },
-   {
-    "text": "github.com/pvnkmrksk/gantu-tag - flex batch 1 - 2026",
-    "y": 7.2,
-    "size": 1.0
-   }
+   {"text": "ಹಗಲು   ಇರುಳು", "y": 4.2, "size": 1.6},
+   {"text": "Hagalu and Irulu tags - made by pvnkmrksk / Pavan Kumar Kaushik", "y": 6.7, "size": 1.0},
+   {"text": "github.com/pvnkmrksk/gantu-tag - flex batch 1 monopole 60-up (240x134 JLC carrier) - 2026", "y": 8.7, "size": 1.0}
   ]
  }
 }

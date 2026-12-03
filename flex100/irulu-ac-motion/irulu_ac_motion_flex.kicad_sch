@@ -2499,17 +2499,7 @@
     )
     (uuid "7afcb5b9-53c9-422b-9eca-2bf17bcda5d8")
   )
-  (wire
-    (pts
-      (xy 210.82 71.12) (xy 210.82 73.66)
-    )
-    (stroke
-      (width 0)
-      (type default)
-    )
-    (uuid "62771d68-61cc-4e2b-a4dd-10cef3ae0469")
-  )
-  (wire
+    (wire
     (pts
       (xy 223.52 121.92) (xy 223.52 119.38)
     )
@@ -4049,121 +4039,7 @@
       )
     )
   )
-  (symbol
-    (lib_id "Device:Antenna")
-    (at 210.82 66.04 0)
-    (unit 1)
-    (in_bom no)
-    (on_board yes)
-    (dnp no)
-    (uuid "e62e7f8c-2202-4620-b727-57cfaccc9a3c")
-    (property "Reference" "AE2"
-      (at 214.63 64.77 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (justify left)
-      )
-    )
-    (property "Value" "Counterpoise (optional)"
-      (at 214.63 67.31 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-        (justify left)
-      )
-    )
-    (property "Footprint" "insect_tag:WirePad_Edge_0p5x0p9mm"
-      (at 210.82 66.04 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (property "Datasheet" "~"
-      (at 210.82 66.04 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (property "Note" "Optional ~31 mm GND wire leaving opposite AE1: dipole"
-      (at 210.82 66.04 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (pin "1"
-      (uuid c7a4d3be-4069-41cb-90d1-000da1c4f746)
-    )
-    (instances
-      (project "irulu_ac_motion_flex"
-        (path "/523e3932-933e-41bb-96cf-c01f2161134d"
-          (reference "AE2")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
-    (lib_id "power:GND")
-    (at 210.82 73.66 0)
-    (unit 1)
-    (in_bom no)
-    (on_board yes)
-    (dnp no)
-    (uuid "daf82445-88cd-4a18-90b0-2e3b4eb2da67")
-    (property "Reference" "#PWR12"
-      (at 210.82 78.74 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (property "Value" "GND"
-      (at 210.82 77.47 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        )
-      )
-    )
-    (property "Footprint" ""
-      (at 210.82 73.66 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (property "Datasheet" "~"
-      (at 210.82 73.66 0)
-      (effects
-        (font
-          (size 1.27 1.27)
-        ) hide
-      )
-    )
-    (pin "1"
-      (uuid 2edbb06b-31cc-46d9-a2b4-19daacd7e1f2)
-    )
-    (instances
-      (project "irulu_ac_motion_flex"
-        (path "/523e3932-933e-41bb-96cf-c01f2161134d"
-          (reference "#PWR12")
-          (unit 1)
-        )
-      )
-    )
-  )
-  (symbol
+      (symbol
     (lib_id "Device:Battery_Cell")
     (at 223.52 127 0)
     (unit 1)
