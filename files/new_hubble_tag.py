@@ -3,8 +3,9 @@
 # Copyright (C) 2026 Pavan Kumar Kaushik. Part of gantu-tag, https://github.com/pvnkmrksk/gantu-tag (see NOTICE).
 """Make a Hubble Network .cfg for one gantu tag, for InPlay's NanoBeacon Config Tool.
 
-Usage:  python3 tools/new_hubble_tag.py hagalu_002 [--payload sensors|ff] [--interval 4]
-                                        [--period-exponent 15] [--tx 0] [--template FILE]
+Usage:  python3 tools/new_hubble_tag.py hagalu_002 [--payload sensors|ff] [--interval 4 | --interval-ms 19001]
+                                        [--period-exponent 15] [--eid-reset-count COUNT]
+                                        [--tx 0] [--xo-cap 8] [--template FILE]
 
 Register the device with Hubble first (AES-128-EAX, counter mode DEVICE_UPTIME, period exponent 15) and paste
 its key when asked (32 hex characters or base64; it is not echoed). Writes (never overwrites), mode 600, to
@@ -54,16 +55,28 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("name", help="tag name, e.g. hagalu_002")
     ap.add_argument("--payload", choices=PAYLOADS, default="sensors")
-    ap.add_argument("--interval", type=int, default=4, help="seconds (default 4)")
+    interval = ap.add_mutually_exclusive_group()
+    interval.add_argument("--interval", type=int, default=4, help="whole seconds (default 4)")
+    interval.add_argument("--interval-ms", type=int, help="whole milliseconds")
     ap.add_argument("--period-exponent", type=int, default=15, choices=range(10, 16),
                     help="EID rotation 2^n s; must match the Hubble registration (default 15)")
+    ap.add_argument("--eid-reset-count", type=int,
+                    help="preserve the EID reset count from a programmer export with the same interval and period")
     ap.add_argument("--tx", type=int, default=0, choices=range(-4, 5), help="dBm (default 0)")
+    ap.add_argument("--xo-cap", type=int, default=8, choices=range(16), metavar="CODE",
+                    help="internal XO capacitor code (default 8)")
     ap.add_argument("--temp-unit", type=float, default=0.01,
                     help="degC per count of the temperature field (default 0.01). The unit is global on the chip, so "
                          "a tag that also sends temperature in its Find My status byte uses 0.5 here too")
     ap.add_argument("--template", default=TEMPLATE, help="default: configs/hubble-template.cfg")
     ap.add_argument("--out-dir", default=KEYS_DIR, help="default: $GANTU_KEYS or ~/gantu-keys")
     a = ap.parse_args()
+    interval_ms = a.interval_ms if a.interval_ms is not None else a.interval * 1000
+    if not 20 <= interval_ms <= 10_485_759:
+        ap.error("advertising interval must be between 20 and 10485759 ms")
+    if a.eid_reset_count is not None and not 1 <= a.eid_reset_count <= 0xFFFFFF:
+        ap.error("EID reset count must fit in three bytes and be positive")
+    interval_s = f"{interval_ms / 1000:.3f}".rstrip("0").rstrip(".")
 
     key_path = os.path.join(a.out_dir, f"{a.name}.hubble.key")
     cfg_path = os.path.join(a.out_dir, f"{a.name}.hubble.cfg")
@@ -80,12 +93,13 @@ def main():
     tokens, n = PAYLOADS[a.payload]
     adv["payload"][0]["data"] = PREFIX + f"{18 + n:02X}" + HEAD + tokens + TAIL
     adv["payload"][0]["len"] = 23 + n                      # 31-byte advert limit: n <= 8
-    adv["interval"] = a.interval * 1000
+    adv["interval"] = interval_ms
     adv["rot_exp"] = a.period_exponent
-    cfg["txSetting"].update(key0=key.hex(), txPower=a.tx,
-                            xoCap=8)  # cap code that works on the v8.3 boards (Hubble's samples: 7)
+    cfg["txSetting"].update(key0=key.hex(), txPower=a.tx, xoCap=a.xo_cap)
     cfg["tempUnit"] = a.temp_unit
-    count = (2 ** a.period_exponent * 127 * 1000) // (a.interval * 1000)
+    count = a.eid_reset_count
+    if count is None:
+        count = (2 ** a.period_exponent * 127 * 1000) // interval_ms
     regs[next(i for i, r in enumerate(regs) if r.startswith(TIMER))] = TIMER + f"{count:x}"
 
     os.makedirs(a.out_dir, exist_ok=True)
@@ -93,14 +107,14 @@ def main():
     with open(key_path, "w") as f:
         f.write(f"# gantu tag {a.name} - Hubble AES-128 key (AES-128-EAX, DEVICE_UPTIME). KEEP PRIVATE.\n"
                 f"key_hex: {key.hex()}\nkey_b64: {base64.b64encode(key).decode()}\n"
-                f"period_exponent: {a.period_exponent}\ninterval_s: {a.interval}\ntx_dbm: {a.tx}\n"
+                f"period_exponent: {a.period_exponent}\ninterval_s: {interval_s}\ntx_dbm: {a.tx}\n"
                 f"payload: {a.payload}\ntemp_unit: {a.temp_unit:g}\n")
     with open(cfg_path, "w") as f:
         json.dump(cfg, f, indent=4)       # the Config Tool's own layout, so files compare byte for byte
     os.umask(old)
 
     print(f"""
-Tag: {a.name}   payload: {a.payload} ({n} encrypted bytes)   interval {a.interval} s   2^{a.period_exponent} s rotation   {a.tx} dBm
+Tag: {a.name}   payload: {a.payload} ({n} encrypted bytes)   interval {interval_s} s   2^{a.period_exponent} s rotation   {a.tx} dBm
 Key file: {key_path}
 Config:   {cfg_path}
 
